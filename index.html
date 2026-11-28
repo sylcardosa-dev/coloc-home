@@ -80,7 +80,7 @@
       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
       3 chambres disponibles
     </span>
-    <span>Lyon Métropole : à 100 m du Métro D, du Tram T6 et du Tram T2 — Bail individuel, 0 € de frais d'agence.</span>
+    <span>Bron (Métro D Mermoz-Pinel &amp; Tram T6) et Saint-Priest (Tram T2) — Bail individuel, 0 € de frais d'agence.</span>
   </div>
 
   <!-- Navigation principale -->
@@ -154,34 +154,25 @@
             Votre chambre meublée à <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, clé en main.
           </h1>
           <p class="text-base sm:text-lg text-slate-600 font-normal leading-relaxed">
-            Appartements lumineux de 3 colocataires à 100 m du Métro D et du Tram T6 (aux portes immédiates de Lyon 8e — Mermoz-Pinel) ainsi qu'au pied du Tram T2 (Saint-Priest). Bail individuel sans solidarité, éligible APL, 460 € / mois charges comprises et 0 € de frais d'agence.
+            Appartements lumineux de 3 colocataires, idéalement situés au pied des transports : à <strong>Bron</strong> (Métro D Mermoz-Pinel &amp; Tram T6) et à <strong>Saint-Priest</strong> (au pied du Tram T2 Hôtel de Ville). Bail individuel sans solidarité, éligible APL, 460 € / mois charges comprises et 0 € de frais d'agence.
           </p>
         </div>
 
         <!-- Barre de filtres simple et adaptée aux 3 biens -->
-        <div class="bg-white rounded-3xl p-4 sm:p-5 shadow-xl shadow-indigo-900/5 border border-slate-200/80 max-w-4xl mx-auto">
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <!-- Onglets secteur -->
-            <div class="flex flex-wrap items-center gap-2">
-              <button type="button" class="filter-sector-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-2 bg-brand-600 text-white shadow-sm" data-sector="all">
-                <i data-lucide="layout-grid" class="w-4 h-4"></i>
-                Tous les logements (3)
-              </button>
-              <button type="button" class="filter-sector-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition flex items-center gap-2" data-sector="bron">
-                <i data-lucide="train-front" class="w-4 h-4"></i>
-                Bron — Mermoz-Pinel
-              </button>
-              <button type="button" class="filter-sector-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition flex items-center gap-2" data-sector="saint-priest">
-                <i data-lucide="tram-front" class="w-4 h-4"></i>
-                Saint-Priest — Hôtel de Ville
-              </button>
-            </div>
-
-            <!-- Filtre disponibles uniquement -->
-            <label class="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer hover:border-brand-400 transition shrink-0">
-              <input id="filter-available-only" type="checkbox" class="rounded text-brand-600 focus:ring-brand-500 w-4 h-4" />
-              <span class="text-xs font-bold text-slate-700">Disponibles uniquement</span>
-            </label>
+        <div class="bg-white rounded-3xl p-3.5 sm:p-4 shadow-xl shadow-indigo-900/5 border border-slate-200/80 max-w-3xl mx-auto">
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            <button type="button" class="filter-sector-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-2 bg-brand-600 text-white shadow-sm" data-sector="all">
+              <i data-lucide="layout-grid" class="w-4 h-4"></i>
+              Tous les logements (3)
+            </button>
+            <button type="button" class="filter-sector-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition flex items-center gap-2" data-sector="bron">
+              <i data-lucide="train-front" class="w-4 h-4"></i>
+              Bron — Métro D Mermoz-Pinel
+            </button>
+            <button type="button" class="filter-sector-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 transition flex items-center gap-2" data-sector="saint-priest">
+              <i data-lucide="tram-front" class="w-4 h-4"></i>
+              Saint-Priest — Tram T2
+            </button>
           </div>
         </div>
 
@@ -614,7 +605,7 @@
             <span>Coloc<span class="text-brand-500">&amp;</span>Home</span>
           </div>
           <p class="text-slate-400 text-xs leading-relaxed max-w-md">
-            Colocations meublées 100 % femmes à Lyon et ses portes immédiates (Mermoz-Pinel à 100 m de Lyon 8e et Saint-Priest Hôtel de Ville au pied du Tram T2). Location directe propriétaire, bail individuel, éligible APL et 0 € de frais d'agence.
+            Colocations meublées 100 % femmes à Lyon Métropole : Bron (Métro D Mermoz-Pinel &amp; Tram T6) et Saint-Priest (Hôtel de Ville, au pied du Tram T2). Location directe propriétaire, bail individuel, éligible APL et 0 € de frais d'agence.
           </p>
         </div>
 
@@ -880,10 +871,8 @@
     }
 
     function getFilteredListings() {
-      const availableOnly = document.getElementById("filter-available-only").checked;
       return APARTMENTS.filter(item => {
         if (currentSector !== "all" && item.sector !== currentSector) return false;
-        if (availableOnly && !item.available) return false;
         return true;
       });
     }
@@ -1055,7 +1044,7 @@
             <!-- Vue Vidéo -->
             <div id="modal-video-view" class="hidden">
               <div class="rounded-2xl overflow-hidden bg-slate-950 shadow-inner">
-                <video id="modal-video-player" controls playsinline preload="metadata" poster="${item.photos[0].src}" class="w-full max-h-[380px] object-contain bg-black">
+                <video id="modal-video-player" controls muted playsinline preload="metadata" onvolumechange="this.muted=true" poster="${item.photos[0].src}" class="w-full max-h-[380px] object-contain bg-black">
                   <source src="${item.video}" type="video/mp4" />
                   Votre navigateur ne prend pas en charge la lecture vidéo.
                 </video>
@@ -1476,8 +1465,6 @@
           renderListings();
         });
       });
-
-      document.getElementById("filter-available-only").addEventListener("change", renderListings);
 
       // Menu mobile
       const mobBtn = document.getElementById("mobile-menu-btn");
