@@ -3,8 +3,50 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Coloc &amp; Home | Colocations meublées 100 % femmes — Lyon (Métro D, Tram T2 &amp; T6)</title>
-  <meta name="description" content="Chambres meublées en colocation 100 % femmes à Lyon et ses portes immédiates (Mermoz-Pinel et Saint-Priest Hôtel de Ville), à 100 m du Métro D et des Trams T2 &amp; T6. Bail individuel, éligible APL, 460 € charges comprises, sans frais d'agence." />
+  <title>Coloc &amp; Home | Colocations meublées 100 % femmes à Lyon — Bron Métro D &amp; Saint-Priest Tram T2</title>
+  <meta name="description" content="Chambres meublées en colocation 100 % femmes (3 colocataires max, vrai salon) à Bron (Métro D Mermoz-Pinel) et Saint-Priest (Tram T2). Gestion directe par Aurélia, 0 € frais d'agence, bail individuel sans solidarité ni durée min. de 12 mois, éligible APL." />
+  <link rel="canonical" href="https://www.coloc-home.fr/" />
+
+  <!-- OpenGraph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:site_name" content="Coloc &amp; Home" />
+  <meta property="og:url" content="https://www.coloc-home.fr/" />
+  <meta property="og:title" content="Coloc &amp; Home | Colocations 100 % femmes — Bron Métro D &amp; Saint-Priest Tram T2" />
+  <meta property="og:description" content="3 colocataires max, vrai salon lumineux, gestion directe propriétaire (Aurélia), 0 € frais d'agence, rencontre colocataires avant engagement, 460 € CC." />
+  <meta property="og:image" content="https://www.coloc-home.fr/media/appart-34/01-salon.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Données structurées JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Coloc & Home — Colocations meublées 100 % femmes à Lyon (Bron & Saint-Priest)",
+    "url": "https://www.coloc-home.fr/",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Colocation Bron Mermoz-Pinel — Appart 34 (Métro D)",
+        "url": "https://www.coloc-home.fr/colocation-bron-mermoz-pinel-appart-34"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Colocation Saint-Priest — Tram T2 Hôtel de Ville",
+        "url": "https://www.coloc-home.fr/colocation-saint-priest-tram-t2"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Colocation Bron Mermoz-Pinel — Appart 20 (Métro D)",
+        "url": "https://www.coloc-home.fr/colocation-bron-mermoz-pinel-appart-20"
+      }
+    ]
+  }
+  </script>
+
   <!-- Google Fonts: Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,19 +59,12 @@
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-          },
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
           colors: {
             brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              200: '#c7d2fe',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca',
-              800: '#3730a3',
-              900: '#312e81',
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe',
+              500: '#6366f1', 600: '#4f46e5', 700: '#4338ca',
+              800: '#3730a3', 900: '#312e81'
             }
           }
         }
@@ -37,28 +72,12 @@
     }
   </script>
   <style>
-    ::-webkit-scrollbar {
-      width: 8px;
-      height: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #f1f5f9;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #cbd5e1;
-      border-radius: 9999px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #94a3b8;
-    }
-    .badge-blur {
-      backdrop-filter: blur(8px);
-      background-color: rgba(15, 23, 42, 0.72);
-    }
-    .modal-backdrop-blur {
-      backdrop-filter: blur(6px);
-      background-color: rgba(15, 23, 42, 0.65);
-    }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    .badge-blur { backdrop-filter: blur(8px); background-color: rgba(15, 23, 42, 0.72); }
+    .modal-backdrop-blur { backdrop-filter: blur(6px); background-color: rgba(15, 23, 42, 0.65); }
     .hero-gradient {
       background: radial-gradient(circle at 82% 18%, rgba(99, 102, 241, 0.13) 0%, rgba(248, 250, 252, 0) 52%),
                   radial-gradient(circle at 12% 82%, rgba(16, 185, 129, 0.09) 0%, rgba(248, 250, 252, 0) 52%);
@@ -67,12 +86,10 @@
       0%, 100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.35); }
       50% { box-shadow: 0 0 0 8px rgba(79, 70, 229, 0); }
     }
-    .highlight-pulse {
-      animation: ringPulse 1.1s ease-out 2;
-    }
+    .highlight-pulse { animation: ringPulse 1.1s ease-out 2; }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
+<body data-title-key="home_title" class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
 
   <!-- Bandeau d'information supérieur -->
   <div class="bg-slate-900 text-slate-200 text-xs py-2.5 px-4 text-center font-medium flex flex-wrap items-center justify-center gap-2">
@@ -80,15 +97,14 @@
       <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
       <span data-i18n="top_badge">3 chambres disponibles</span>
     </span>
-    <span data-i18n="top_text">Bron (Métro D Mermoz-Pinel &amp; Tram T6) et Saint-Priest (Tram T2) — Bail individuel, 0 € de frais d'agence.</span>
+    <span data-i18n="top_text">Colocations 100 % femmes à Bron (Métro D) et Saint-Priest (Tram T2) — Gestion directe par Aurélia, 0 € frais d'agence.</span>
   </div>
 
   <!-- Navigation principale -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20 gap-2">
-        <!-- Logo -->
-        <a href="#" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+        <a href="/" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
           <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-tr from-brand-600 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-brand-500/25 group-hover:scale-105 transition-transform">
             <i data-lucide="home" class="w-5 h-5 sm:w-6 sm:h-6 stroke-[2.2]"></i>
           </div>
@@ -100,35 +116,34 @@
           </div>
         </a>
 
-        <!-- Liens desktop -->
-        <nav class="hidden lg:flex items-center space-x-7 text-sm font-semibold text-slate-600">
+        <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-slate-600">
           <a href="#logements" class="hover:text-brand-600 transition-colors" data-i18n="nav_listings">Nos Colocations</a>
-          <a href="#atouts" class="hover:text-brand-600 transition-colors" data-i18n="nav_benefits">Les Atouts</a>
-          <a href="#etapes" class="hover:text-brand-600 transition-colors" data-i18n="nav_steps">Comment ça marche</a>
+          <a href="#accompagnement" class="hover:text-brand-600 transition-colors" data-i18n="nav_accompagnement">Accompagnement</a>
+          <a href="#parents" class="hover:text-brand-600 transition-colors" data-i18n="nav_parents">Parents &amp; Garants</a>
           <a href="#faq" class="hover:text-brand-600 transition-colors" data-i18n="nav_faq">FAQ</a>
         </nav>
 
-        <!-- Actions droite -->
-        <div class="flex items-center gap-2 sm:gap-3">
-          <!-- Sélecteur de langue FR / EN (boutons radio) -->
+        <div class="flex items-center gap-2 sm:gap-2.5">
+          <!-- Sélecteur de langue FR / EN -->
           <div role="radiogroup" aria-label="Langue / Language" class="inline-flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200/90 text-[11px] font-extrabold">
-            <button type="button" role="radio" aria-checked="true" data-lang="fr" onclick="setLanguage('fr')" class="lang-btn px-2.5 py-1.5 rounded-lg bg-white text-brand-700 shadow-sm transition cursor-pointer">
-              FR
-            </button>
-            <button type="button" role="radio" aria-checked="false" data-lang="en" onclick="setLanguage('en')" class="lang-btn px-2.5 py-1.5 rounded-lg text-slate-500 hover:text-slate-900 transition cursor-pointer">
-              EN
-            </button>
+            <button type="button" role="radio" aria-checked="true" data-lang="fr" onclick="setLanguage('fr')" class="lang-btn px-2.5 py-1.5 rounded-lg bg-white text-brand-700 shadow-sm transition cursor-pointer">FR</button>
+            <button type="button" role="radio" aria-checked="false" data-lang="en" onclick="setLanguage('en')" class="lang-btn px-2.5 py-1.5 rounded-lg text-slate-500 hover:text-slate-900 transition cursor-pointer">EN</button>
           </div>
 
           <button id="btn-open-favorites" type="button" class="relative p-2.5 rounded-xl border border-slate-200 hover:bg-slate-100 text-slate-700 transition flex items-center gap-2 group" title="Mes Favoris">
             <i data-lucide="heart" class="w-5 h-5 group-hover:text-rose-500 transition-colors"></i>
             <span id="favorites-badge" class="hidden absolute -top-1.5 -right-1.5 bg-rose-500 text-white text-[11px] font-bold w-5 h-5 rounded-full flex items-center justify-center shadow-md">0</span>
-            <span class="hidden md:inline text-xs font-semibold" data-i18n="nav_favorites">Favoris</span>
+            <span class="hidden xl:inline text-xs font-semibold" data-i18n="nav_favorites">Favoris</span>
           </button>
 
-          <a href="#candidater" class="hidden sm:inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-brand-600 hover:bg-brand-700 shadow-md shadow-brand-600/20 transition-all">
+          <button type="button" onclick="openQuickQuestionModal()" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-bold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 transition">
+            <i data-lucide="message-circle-question" class="w-4 h-4"></i>
+            <span data-i18n="nav_quick_q">Question rapide</span>
+          </button>
+
+          <a href="#candidater" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-bold text-white bg-brand-600 hover:bg-brand-700 shadow-md shadow-brand-600/20 transition">
             <i data-lucide="file-check" class="w-4 h-4"></i>
-            <span data-i18n="nav_apply">Déposer mon dossier</span>
+            <span data-i18n="nav_apply">Candidater</span>
           </a>
 
           <button id="mobile-menu-btn" type="button" class="lg:hidden p-2 rounded-xl text-slate-600 hover:bg-slate-100" aria-label="Menu">
@@ -141,13 +156,19 @@
     <!-- Menu mobile -->
     <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-6 space-y-2">
       <a href="#logements" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_listings">Nos Colocations</a>
-      <a href="#atouts" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_benefits">Les Atouts</a>
-      <a href="#etapes" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_steps">Comment ça marche</a>
+      <a href="#accompagnement" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_accompagnement">Accompagnement</a>
+      <a href="#parents" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_parents">Parents &amp; Garants</a>
       <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_faq">FAQ</a>
-      <a href="#candidater" class="mobile-nav-link w-full mt-2 flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-sm font-bold text-white bg-brand-600">
-        <i data-lucide="file-text" class="w-4 h-4"></i>
-        <span data-i18n="nav_apply">Déposer mon dossier</span>
-      </a>
+      <div class="grid grid-cols-2 gap-2 pt-2">
+        <button type="button" onclick="openQuickQuestionModal()" class="mobile-nav-link flex items-center justify-center gap-1.5 px-3 py-3 rounded-xl text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-200">
+          <i data-lucide="message-circle-question" class="w-4 h-4"></i>
+          <span data-i18n="nav_quick_q">Question rapide</span>
+        </button>
+        <a href="#candidater" class="mobile-nav-link flex items-center justify-center gap-1.5 px-3 py-3 rounded-xl text-xs font-bold text-white bg-brand-600">
+          <i data-lucide="file-text" class="w-4 h-4"></i>
+          <span data-i18n="nav_apply">Candidater</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -155,20 +176,32 @@
     <!-- Hero Section -->
     <section class="relative pt-12 pb-16 md:pt-16 md:pb-20 hero-gradient overflow-hidden border-b border-slate-200/60">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div class="text-center max-w-3xl mx-auto mb-10">
+        <div class="text-center max-w-3xl mx-auto mb-9">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-brand-200/80 shadow-sm text-brand-700 text-xs font-bold tracking-wide uppercase mb-5">
             <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-600"></i>
-            <span data-i18n="hero_pill">Colocations meublées 100 % femmes • Direct propriétaire</span>
+            <span data-i18n="hero_pill">Colocations à taille humaine (3 max) • Gestion directe par Aurélia</span>
           </div>
           <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15] mb-5" data-i18n-html="hero_title">
-            Votre chambre meublée à <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, clé en main.
+            Votre chambre meublée à <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, avec un vrai accompagnement.
           </h1>
           <p class="text-base sm:text-lg text-slate-600 font-normal leading-relaxed" data-i18n-html="hero_subtitle">
-            Appartements lumineux de 3 colocataires, idéalement situés au pied des transports : à <strong>Bron</strong> (Métro D Mermoz-Pinel &amp; Tram T6) et à <strong>Saint-Priest</strong> (au pied du Tram T2 Hôtel de Ville). Bail individuel sans solidarité, éligible APL, 460 € / mois charges comprises et 0 € de frais d'agence.
+            Appartements lumineux de <strong>3 colocataires maximum</strong> avec un <strong>vrai salon</strong>, au pied du <strong>Métro D Mermoz-Pinel (Bron)</strong> et du <strong>Tram T2 (Saint-Priest)</strong>. Gestion directe propriétaire (Aurélia, 0 € de frais d'agence), rencontre avec les colocataires avant engagement, et <strong>bail individuel sans solidarité ni durée minimum de 12 mois</strong>.
           </p>
+
+          <!-- Doubles boutons d'action rapides -->
+          <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+            <a href="#candidater" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl text-sm font-bold text-white bg-brand-600 hover:bg-brand-700 shadow-lg shadow-brand-600/25 transition">
+              <i data-lucide="file-check" class="w-4 h-4"></i>
+              <span data-i18n="hero_cta_apply">Déposer mon dossier</span>
+            </a>
+            <button type="button" onclick="openQuickQuestionModal()" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl text-sm font-bold text-emerald-800 bg-white hover:bg-emerald-50 border border-emerald-300 shadow-sm transition">
+              <i data-lucide="message-circle-question" class="w-4 h-4 text-emerald-600"></i>
+              <span data-i18n="hero_cta_question">Poser une question rapide</span>
+            </button>
+          </div>
         </div>
 
-        <!-- Barre de filtres simple et adaptée aux 3 biens -->
+        <!-- Barre de filtres simple -->
         <div class="bg-white rounded-3xl p-3.5 sm:p-4 shadow-xl shadow-indigo-900/5 border border-slate-200/80 max-w-3xl mx-auto">
           <div class="flex flex-wrap items-center justify-center gap-2">
             <button type="button" class="filter-sector-btn active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-2 bg-brand-600 text-white shadow-sm" data-sector="all">
@@ -187,139 +220,234 @@
         </div>
 
         <!-- Badges de confiance -->
-        <div class="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-semibold text-slate-600">
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-x-7 gap-y-3 text-xs font-semibold text-slate-600">
+          <div class="flex items-center gap-2">
+            <i data-lucide="users" class="w-4 h-4 text-brand-600"></i>
+            <span data-i18n="trust_max3">3 colocataires max • Vrai salon</span>
+          </div>
           <div class="flex items-center gap-2">
             <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
-            <span data-i18n="trust_lease">Bail individuel sans solidarité</span>
+            <span data-i18n="trust_lease">Bail individuel sans solidarité ni durée min.</span>
           </div>
           <div class="flex items-center gap-2">
-            <i data-lucide="badge-euro" class="w-4 h-4 text-brand-600"></i>
-            <span data-i18n="trust_nofee">0 € de frais d'agence</span>
+            <i data-lucide="heart-handshake" class="w-4 h-4 text-rose-500"></i>
+            <span data-i18n="trust_meet">Rencontre colocataires avant engagement</span>
           </div>
           <div class="flex items-center gap-2">
-            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600"></i>
-            <span data-i18n="trust_apl">Éligible APL / CAF</span>
-          </div>
-          <div class="flex items-center gap-2">
-            <i data-lucide="video" class="w-4 h-4 text-indigo-600"></i>
-            <span data-i18n="trust_media">Photos réelles &amp; visites vidéo</span>
+            <i data-lucide="badge-euro" class="w-4 h-4 text-indigo-600"></i>
+            <span data-i18n="trust_owner">Direct propriétaire (Aurélia) • 0 € frais</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Grille des 3 Colocations -->
+    <!-- Grille des 3 Colocations (avec liens SSG statiques pré-rendus pour Google) -->
     <section id="logements" class="py-16 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
         <div>
           <span class="text-xs font-bold text-brand-600 uppercase tracking-widest" data-i18n="listings_eyebrow">Nos 3 appartements</span>
           <h2 class="text-3xl font-extrabold text-slate-900 mt-1" data-i18n="listings_title">Découvrez nos colocations au pied du Métro et du Tram</h2>
-          <p class="text-slate-500 text-sm mt-1" data-i18n="listings_sub">Cliquez sur un appartement pour voir toutes les photos, la visite vidéo et le détail complet.</p>
+          <p class="text-slate-500 text-sm mt-1" data-i18n="listings_sub">Chaque appartement dispose de sa page dédiée avec photos, visite vidéo muette, DPE et détail complet.</p>
         </div>
         <span id="results-count-badge" class="self-start sm:self-auto text-xs font-bold text-slate-600 bg-slate-200/70 px-3.5 py-2 rounded-xl">
-          3 logements affichés
+          3 appartements • 3 chambres libres
         </span>
       </div>
 
       <div id="listings-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <!-- Cartes injectées dynamiquement par JS -->
+        <!-- Fallback statique indexable par Google avant hydratation JS -->
+        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200 p-5 space-y-3">
+          <a href="/colocation-bron-mermoz-pinel-appart-34" class="font-extrabold text-lg text-slate-900 hover:text-brand-600 block">Colocation Bron Mermoz-Pinel — Appart 34 (1 chambre disponible)</a>
+          <p class="text-xs text-slate-600">75 m² • 3 colocataires max • Au pied du Métro D Mermoz-Pinel &amp; Tram T6 • 460 € CC • DPE D.</p>
+        </article>
+        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200 p-5 space-y-3">
+          <a href="/colocation-saint-priest-tram-t2" class="font-extrabold text-lg text-slate-900 hover:text-brand-600 block">Colocation Saint-Priest — Tram T2 Hôtel de Ville (2 chambres disponibles)</a>
+          <p class="text-xs text-slate-600">86 m² • Accès PMR • Lit 140×190 • 2 balcons • Lave-vaisselle • Au pied du Tram T2 • 460 € CC • DPE D.</p>
+        </article>
+        <article class="bg-white rounded-3xl overflow-hidden border border-slate-200 p-5 space-y-3">
+          <a href="/colocation-bron-mermoz-pinel-appart-20" class="font-extrabold text-lg text-slate-900 hover:text-brand-600 block">Colocation Bron Mermoz-Pinel — Appart 20 (Liste d'attente)</a>
+          <p class="text-xs text-slate-600">75 m² • 3 colocataires max • Au pied du Métro D Mermoz-Pinel &amp; Tram T6 • 460 € CC • DPE D.</p>
+        </article>
       </div>
     </section>
 
-    <!-- Section Les Atouts -->
-    <section id="atouts" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+    <!-- Section Accompagnement humain & mise en relation sur-mesure (4 étapes) -->
+    <section id="accompagnement" class="py-20 bg-slate-900 text-white relative overflow-hidden">
       <div class="absolute -top-32 -left-32 w-96 h-96 bg-brand-600/20 rounded-full blur-3xl pointer-events-none"></div>
       <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-emerald-600/15 rounded-full blur-3xl pointer-events-none"></div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div class="text-center max-w-3xl mx-auto mb-14">
-          <span class="text-xs font-bold uppercase tracking-widest text-emerald-400" data-i18n="benefits_eyebrow">Location directe &amp; transparente</span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mt-2 text-white" data-i18n="benefits_title">
-            Des colocations pensées pour le calme et la sérénité
+          <span class="text-xs font-bold uppercase tracking-widest text-emerald-400" data-i18n="acc_eyebrow">Accompagnement humain &amp; sur-mesure</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mt-2 text-white" data-i18n="acc_title">
+            Bien plus qu'une chambre : une colocation sereine dès le premier échange
           </h2>
-          <p class="text-slate-400 text-sm sm:text-base mt-3" data-i18n="benefits_sub">
-            Appartements de 3 colocataires uniquement, bien entretenus, à 100 m du métro et du tramway pour rejoindre rapidement les campus et bassins d'emploi lyonnais.
+          <p class="text-slate-400 text-sm sm:text-base mt-3" data-i18n="acc_sub">
+            Parce qu'une colocation réussie repose avant tout sur la bonne entente, Aurélia vous accompagne personnellement à chaque étape.
           </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           <div class="bg-slate-800/80 backdrop-blur border border-slate-700/80 rounded-3xl p-7 hover:border-brand-500/50 transition">
             <div class="w-12 h-12 rounded-2xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 mb-5">
-              <i data-lucide="shield" class="w-6 h-6"></i>
+              <i data-lucide="messages-square" class="w-6 h-6"></i>
             </div>
-            <h3 class="text-lg font-bold text-white mb-2" data-i18n="b1_title">Bail individuel</h3>
-            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="b1_desc">
-              Aucune clause de solidarité financière entre colocataires. Vous signez votre propre contrat meublé (préavis d'1 mois).
+            <h3 class="text-base font-bold text-white mb-2" data-i18n="acc1_title">1. Échange préalable personnalisé</h3>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="acc1_desc">
+              Avant toute démarche lourde, nous échangeons simplement sur vos études ou votre travail, vos horaires et l'ambiance que vous recherchez.
             </p>
           </div>
 
           <div class="bg-slate-800/80 backdrop-blur border border-slate-700/80 rounded-3xl p-7 hover:border-emerald-500/50 transition">
             <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 mb-5">
-              <i data-lucide="receipt" class="w-6 h-6"></i>
+              <i data-lucide="users-round" class="w-6 h-6"></i>
             </div>
-            <h3 class="text-lg font-bold text-white mb-2" data-i18n="b2_title">460 € charges comprises</h3>
-            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="b2_desc">
-              Chauffage, eau, électricité (et gaz à Bron) inclus dans les charges. Transparence totale : Internet reste à partager entre colocataires.
+            <h3 class="text-base font-bold text-white mb-2" data-i18n="acc2_title">2. Rencontre avec les colocataires</h3>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="acc2_desc">
+              Nous organisons une visite sur place ou un appel visio avec les colocataires déjà installées pour valider le feeling avant tout engagement.
             </p>
           </div>
 
           <div class="bg-slate-800/80 backdrop-blur border border-slate-700/80 rounded-3xl p-7 hover:border-amber-500/50 transition">
             <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-5">
-              <i data-lucide="key-round" class="w-6 h-6"></i>
+              <i data-lucide="file-check-2" class="w-6 h-6"></i>
             </div>
-            <h3 class="text-lg font-bold text-white mb-2" data-i18n="b3_title">Meublé &amp; intimité</h3>
-            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="b3_desc">
-              Espace nuit bien séparé du séjour. Chaque chambre dispose d'un lit confortable, d'un bureau, de rangements et ferme à clé.
+            <h3 class="text-base font-bold text-white mb-2" data-i18n="acc3_title">3. Aide administrative concrète</h3>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="acc3_desc">
+              Besoin d'un coup de main pour votre dossier CAF/APL, votre bail individuel ou GarantMe / SmartGarant ? Aurélia vous guide pas à pas.
             </p>
           </div>
 
           <div class="bg-slate-800/80 backdrop-blur border border-slate-700/80 rounded-3xl p-7 hover:border-indigo-500/50 transition">
             <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 border border-indigo-500/30 flex items-center justify-center text-indigo-400 mb-5">
-              <i data-lucide="badge-check" class="w-6 h-6"></i>
+              <i data-lucide="heart-handshake" class="w-6 h-6"></i>
             </div>
-            <h3 class="text-lg font-bold text-white mb-2" data-i18n="b4_title">0 € de frais d'agence</h3>
-            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="b4_desc">
-              Location directe avec le propriétaire, sans frais de dossier. Tous nos logements sont éligibles aux aides au logement (APL / CAF).
+            <h3 class="text-base font-bold text-white mb-2" data-i18n="acc4_title">4. Propriétaire locale &amp; réactive</h3>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="acc4_desc">
+              Pas de plateforme anonyme ni d'agence injoignable : Aurélia vit sur place et reste votre interlocutrice unique tout au long de votre séjour.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Comment ça marche -->
-    <section id="etapes" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="text-xs font-bold uppercase tracking-widest text-brand-600" data-i18n="steps_eyebrow">Parcours simplifié</span>
-        <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1" data-i18n="steps_title">Comment intégrer une colocation en 3 étapes</h2>
-        <p class="text-slate-500 text-sm mt-2" data-i18n="steps_sub">Un seul formulaire clair pour nous présenter votre profil et transmettre votre dossier en toute sécurité.</p>
-      </div>
+    <!-- Encarts : Votre propriétaire (Aurélia) + Parents & Garants -->
+    <section id="parents" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-        <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm relative">
-          <div class="w-10 h-10 rounded-xl bg-brand-600 text-white font-extrabold text-sm flex items-center justify-center mb-5 shadow-md shadow-brand-600/20">1</div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="s1_title">Explorez en photos &amp; vidéo</h3>
-          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s1_desc">
-            Consultez les galeries réelles et la visite vidéo complète de chaque appartement à Bron ou Saint-Priest pour vérifier qu'il correspond à vos critères.
-          </p>
+        <!-- Encart Votre propriétaire (Aurélia) -->
+        <div class="bg-white rounded-3xl p-7 sm:p-9 border border-slate-200/90 shadow-sm flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-600 to-indigo-500 text-white font-extrabold text-xl flex items-center justify-center shadow-md shadow-brand-600/20 shrink-0">
+                A
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-600" data-i18n="owner_badge">Votre propriétaire</span>
+                <h2 class="text-2xl font-extrabold text-slate-900" data-i18n="owner_title">Bonjour, moi c'est Aurélia</h2>
+              </div>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="owner_p1">
+              Propriétaire locale de ces 3 appartements à Bron et Saint-Priest, je gère moi-même chaque colocation avec une priorité simple : offrir un cadre lumineux, calme et bien entretenu où l'on se sent vraiment chez soi.
+            </p>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="owner_p2">
+              J'ai volontairement conservé de vrais salons conviviaux et limité chaque appartement à 3 colocataires pour préserver l'équilibre de vie. Aucun frais d'agence, des réponses rapides et un suivi humain du premier message jusqu'à votre départ.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-100">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-50 text-brand-700 text-xs font-bold">
+              <i data-lucide="badge-euro" class="w-3.5 h-3.5"></i>
+              <span data-i18n="owner_tag1">0 € de frais d'agence</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 text-emerald-700 text-xs font-bold">
+              <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+              <span data-i18n="owner_tag2">Réponse rapide &amp; directe</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-bold">
+              <i data-lucide="user-check" class="w-3.5 h-3.5"></i>
+              <span data-i18n="owner_tag3">Interlocutrice unique</span>
+            </span>
+          </div>
         </div>
 
-        <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm relative">
-          <div class="w-10 h-10 rounded-xl bg-brand-600 text-white font-extrabold text-sm flex items-center justify-center mb-5 shadow-md shadow-brand-600/20">2</div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="s2_title">Déposez votre dossier</h3>
-          <p class="text-sm text-slate-600 leading-relaxed" data-i18n-html="s2_desc">
-            Remplissez le formulaire unique ci-dessous avec une courte présentation et votre lien <strong>DossierFacile</strong> (service gratuit de l'État) pour l'étude de vos pièces.
-          </p>
-        </div>
+        <!-- Encart Parents & Garants -->
+        <div class="bg-gradient-to-br from-emerald-50/70 via-white to-brand-50/60 rounded-3xl p-7 sm:p-9 border border-emerald-200/80 shadow-sm flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold">
+              <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+              <span data-i18n="parents_badge">Parents &amp; Garants</span>
+            </span>
+            <h2 class="text-2xl font-extrabold text-slate-900" data-i18n="parents_title">Un cadre clair et rassurant pour les familles</h2>
+            <p class="text-sm text-slate-600 leading-relaxed" data-i18n="parents_intro">
+              Vous accompagnez votre fille dans sa recherche de logement à Lyon ? Tout est pensé pour votre tranquillité d'esprit :
+            </p>
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                <span data-i18n-html="par1"><strong>Bail individuel sans clause de solidarité</strong> : votre engagement ne porte jamais sur le loyer des autres colocataires.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                <span data-i18n-html="par2"><strong>Souplesse réelle</strong> : aucune durée minimale imposée de 12 mois, préavis légal meublé de 1 mois seulement.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                <span data-i18n-html="par3"><strong>Budget maîtrisé et transparent</strong> : 460 €/mois incluant chauffage, eau et électricité (gaz compris à Bron), 0 € de frais d'agence et éligible APL.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5"></i>
+                <span data-i18n-html="par4"><strong>Interlocutrice directe</strong> : Aurélia répond volontiers aux questions des parents avant la visite ou la signature.</span>
+              </li>
+            </ul>
+          </div>
 
-        <div class="bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm relative">
-          <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-extrabold text-sm flex items-center justify-center mb-5 shadow-md shadow-emerald-600/20">3</div>
-          <h3 class="text-lg font-bold text-slate-900 mb-2" data-i18n="s3_title">Visite &amp; emménagement</h3>
-          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="s3_desc">
-            Nous vous recontactons rapidement après lecture de votre profil pour organiser une visite de l'appartement, puis signer votre bail individuel.
-          </p>
+          <div class="pt-2">
+            <button type="button" onclick="openQuickQuestionModal()" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-md shadow-emerald-600/20 transition">
+              <i data-lucide="message-circle-question" class="w-4 h-4"></i>
+              <span data-i18n="parents_cta">Poser une question à Aurélia</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
+
+    <!--
+      ========================================================================
+      EMPLACEMENT TÉMOIGNAGES D'ANCIENNES COLOCATAIRES (PRÊT À ACTIVER)
+      Dès que vous aurez 3 à 5 vrais témoignages, supprimez les balises de
+      commentaire autour de la section ci-dessous et remplacez les textes.
+      ========================================================================
+    <section id="temoignages" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Témoignages</span>
+        <h2 class="text-3xl font-extrabold text-slate-900 mt-1">Ce que disent nos anciennes colocataires</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm space-y-4">
+          <p class="text-sm text-slate-600 leading-relaxed">« Texte du témoignage 1... »</p>
+          <div class="pt-3 border-t border-slate-100 text-xs">
+            <strong class="text-slate-900 block">Prénom 1</strong>
+            <span class="text-slate-400">Étudiante Lyon II • Bron Mermoz-Pinel</span>
+          </div>
+        </article>
+        <article class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm space-y-4">
+          <p class="text-sm text-slate-600 leading-relaxed">« Texte du témoignage 2... »</p>
+          <div class="pt-3 border-t border-slate-100 text-xs">
+            <strong class="text-slate-900 block">Prénom 2</strong>
+            <span class="text-slate-400">Jeune active • Saint-Priest Tram T2</span>
+          </div>
+        </article>
+        <article class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm space-y-4">
+          <p class="text-sm text-slate-600 leading-relaxed">« Texte du témoignage 3... »</p>
+          <div class="pt-3 border-t border-slate-100 text-xs">
+            <strong class="text-slate-900 block">Prénom 3</strong>
+            <span class="text-slate-400">Étudiante internationale • Bron Mermoz-Pinel</span>
+          </div>
+        </article>
+      </div>
+    </section>
+    -->
 
     <!-- FAQ -->
     <section id="faq" class="py-20 bg-slate-100/70 border-t border-b border-slate-200">
@@ -332,74 +460,78 @@
         <div class="space-y-3.5" id="faq-accordion">
           <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
             <button type="button" class="faq-trigger w-full px-6 py-5 text-left font-bold text-slate-800 flex justify-between items-center text-sm md:text-base hover:text-brand-600 transition">
-              <span data-i18n="faq1_q">Comment fonctionne le bail individuel en colocation ?</span>
+              <span data-i18n="faq1_q">Comment fonctionne le bail individuel ? Y a-t-il une durée minimum de 12 mois ?</span>
               <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon shrink-0 ml-4"></i>
             </button>
             <div class="faq-content px-6 pb-5 pt-0 text-xs md:text-sm text-slate-600 leading-relaxed hidden" data-i18n-html="faq1_a">
-              Chaque colocataire signe son propre contrat de bail meublé pour sa chambre privative ainsi que l'accès aux parties communes (salon, cuisine, salle de bain, WC). Il n'y a <strong>aucune clause de solidarité</strong> : si une colocataire part, votre loyer reste strictement inchangé.
+              Chaque colocataire signe son propre bail meublé pour sa chambre et l'accès aux espaces communs. Il n'y a <strong>aucune clause de solidarité</strong> et <strong>aucune durée minimale imposée de 12 mois</strong> : vous pouvez partir quand vous le souhaitez en respectant le préavis légal meublé d'<strong>1 mois</strong>.
             </div>
           </div>
 
           <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
             <button type="button" class="faq-trigger w-full px-6 py-5 text-left font-bold text-slate-800 flex justify-between items-center text-sm md:text-base hover:text-brand-600 transition">
-              <span data-i18n="faq2_q">Que comprennent les 460 € charges comprises ? Internet est-il inclus ?</span>
+              <span data-i18n="faq2_q">Quelles garanties sont acceptées ? Les logements sont-ils éligibles aux APL ?</span>
               <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon shrink-0 ml-4"></i>
             </button>
             <div class="faq-content px-6 pb-5 pt-0 text-xs md:text-sm text-slate-600 leading-relaxed hidden" data-i18n-html="faq2_a">
-              Les charges comprises incluent le <strong>chauffage, l'eau et l'électricité</strong> (ainsi que le gaz pour les appartements de Bron — détail Bron : 400 € de loyer + 60 € de charges). <strong>L'abonnement Internet n'est pas inclus</strong> dans le loyer : il est géré et partagé librement entre colocataires.
+              Nous acceptons les <strong>garants physiques</strong> (parents ou proche) ainsi que les organismes certifiés <strong>GarantMe</strong> et <strong>SmartGarant</strong> (très pratiques pour les étudiantes internationales ou sans garant en France). <em>À noter de façon transparente : la garantie Visale n'est pas proposée.</em> Toutes nos chambres sont <strong>éligibles aux APL / CAF</strong> et louées avec <strong>0 € de frais d'agence</strong>.
             </div>
           </div>
 
           <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
             <button type="button" class="faq-trigger w-full px-6 py-5 text-left font-bold text-slate-800 flex justify-between items-center text-sm md:text-base hover:text-brand-600 transition">
-              <span data-i18n="faq3_q">Comment transmettre mes pièces justificatives pour l'étude du dossier ?</span>
+              <span data-i18n="faq3_q">Que comprennent les 460 € charges comprises ? Et pour Internet ?</span>
               <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon shrink-0 ml-4"></i>
             </button>
             <div class="faq-content px-6 pb-5 pt-0 text-xs md:text-sm text-slate-600 leading-relaxed hidden" data-i18n-html="faq3_a">
-              Le plus simple et sécurisé est de créer gratuitement votre dossier sur <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (service public officiel qui vérifie et filigrane vos documents) et de coller le lien dans le formulaire ci-dessous. Si vous ne l'avez pas encore, envoyez tout de même votre présentation via le formulaire : nous vous indiquerons l'adresse mail pour transmettre vos justificatifs dès le premier échange.
+              Les 460 €/mois incluent votre loyer ainsi que les charges essentielles : <strong>chauffage, eau et électricité</strong> (plus le gaz à Bron — détail Bron : 400 € + 60 € de charges). Pour garder un loyer accessible, l'abonnement fibre/box est géré et partagé librement entre les 3 colocataires (quelques euros par mois chacune).
             </div>
           </div>
 
           <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
             <button type="button" class="faq-trigger w-full px-6 py-5 text-left font-bold text-slate-800 flex justify-between items-center text-sm md:text-base hover:text-brand-600 transition">
-              <span data-i18n="faq4_q">Quels garants sont acceptés ? Les logements sont-ils éligibles aux APL ?</span>
+              <span data-i18n="faq4_q">Puis-je rencontrer les colocataires déjà présentes avant de m'engager ?</span>
               <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon shrink-0 ml-4"></i>
             </button>
             <div class="faq-content px-6 pb-5 pt-0 text-xs md:text-sm text-slate-600 leading-relaxed hidden" data-i18n-html="faq4_a">
-              Un garant est demandé : nous acceptons les <strong>garants physiques</strong> (parents ou proches), ainsi que <strong>GarantMe</strong> et <strong>SmartGarant</strong>. Toutes nos chambres en bail individuel sont <strong>éligibles aux APL / CAF</strong> et louées sans aucun frais d'agence.
+              <strong>Oui, c'est même au cœur de notre fonctionnement !</strong> Avant toute signature, Aurélia organise une visite sur place ou un échange en visio avec les colocataires en place pour vous assurer que l'ambiance et le rythme de vie vous correspondent.
             </div>
           </div>
 
           <div class="faq-item bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
             <button type="button" class="faq-trigger w-full px-6 py-5 text-left font-bold text-slate-800 flex justify-between items-center text-sm md:text-base hover:text-brand-600 transition">
-              <span data-i18n="faq5_q">Quelles sont les règles de vie en colocation et le préavis ?</span>
+              <span data-i18n="faq5_q">Comment transmettre mon dossier ou simplement poser une question ?</span>
               <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 transition-transform duration-200 faq-icon shrink-0 ml-4"></i>
             </button>
             <div class="faq-content px-6 pb-5 pt-0 text-xs md:text-sm text-slate-600 leading-relaxed hidden" data-i18n-html="faq5_a">
-              Les 3 appartements sont des <strong>colocations 100 % femmes</strong>, destinées à des personnes sérieuses, calmes et respectueuses (logements non-fumeurs, animaux non acceptés). S'agissant de baux meublés individuels, le préavis de départ est de <strong>1 mois</strong>.
+              Pour une simple question, cliquez sur <strong>« Poser une question rapide »</strong>. Pour candidater, utilisez le formulaire ci-dessous : nous vous conseillons le service public gratuit <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (pièces vérifiées et filigranées) ou l'envoi de vos justificatifs par email dès notre premier échange.
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Formulaire UNIQUE de candidature & d'étude de dossier -->
+    <!-- Formulaire de candidature & DossierFacile -->
     <section id="candidater" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
 
-        <!-- Colonne gauche : Guide de constitution du dossier -->
+        <!-- Colonne gauche : Guide de candidature + bouton question rapide -->
         <div class="lg:col-span-5 space-y-6">
           <div>
             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-50 text-brand-700 border border-brand-200 text-xs font-bold mb-3">
               <i data-lucide="folder-check" class="w-3.5 h-3.5"></i>
-              <span data-i18n="form_badge">Formulaire unique</span>
+              <span data-i18n="form_badge">Candidature &amp; Dossier</span>
             </span>
             <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight" data-i18n="form_title">
               Déposez votre dossier ou demandez une visite
             </h2>
             <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="form_intro">
-              Le premier contact se fait exclusivement via ce formulaire. Présentez-vous en quelques lignes et partagez votre lien de dossier : nous étudions chaque demande avec attention et vous recontactons rapidement.
+              Une simple question ? Utilisez le bouton « Poser une question rapide ». Prête à candidater ou à visiter ? Remplissez ce formulaire avec une courte présentation : Aurélia vous répond personnellement.
             </p>
+            <button type="button" onclick="openQuickQuestionModal()" class="mt-4 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold transition">
+              <i data-lucide="message-circle-question" class="w-4 h-4 text-emerald-600"></i>
+              <span data-i18n="hero_cta_question">Poser une question rapide</span>
+            </button>
           </div>
 
           <!-- Encart DossierFacile -->
@@ -409,12 +541,12 @@
                 <i data-lucide="shield-check" class="w-5 h-5"></i>
               </div>
               <div>
-                <h3 class="text-sm font-extrabold text-slate-900" data-i18n="df_title">Transmission sécurisée des pièces</h3>
-                <p class="text-[11px] text-slate-500 font-medium" data-i18n="df_sub">Recommandé : DossierFacile (service public gratuit)</p>
+                <h3 class="text-sm font-extrabold text-slate-900" data-i18n="df_title">Transmission sécurisée via DossierFacile</h3>
+                <p class="text-[11px] text-slate-500 font-medium" data-i18n="df_sub">Service public gratuit — recommandé</p>
               </div>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed" data-i18n-html="df_desc">
-              Pour protéger vos justificatifs, nous vous conseillons d'utiliser <strong>DossierFacile</strong> : l'État vérifie et filigrane vos pièces gratuitement, puis génère un lien unique à coller dans le formulaire.
+              Pour protéger vos justificatifs, nous vous recommandons <strong>DossierFacile</strong> : l'État vérifie et filigrane vos pièces gratuitement, puis crée un lien sécurisé à coller ci-contre.
             </p>
             <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-700 hover:text-brand-800 underline underline-offset-2">
               <span data-i18n="df_link">Créer mon dossier gratuit sur dossierfacile.logement.gouv.fr</span>
@@ -439,24 +571,23 @@
               </li>
               <li class="flex items-start gap-2.5">
                 <i data-lucide="check" class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5 stroke-[3]"></i>
-                <span data-i18n-html="doc_3">Justificatif du garant (garant physique : pièce d'identité + 3 derniers bulletins de salaire + avis d'imposition ; ou attestation <strong>GarantMe</strong> / <strong>SmartGarant</strong>)</span>
+                <span data-i18n-html="doc_3">Garant : <strong>garant physique</strong> (pièce d'identité + 3 derniers bulletins de salaire + avis d'imposition) ou attestation <strong>GarantMe</strong> / <strong>SmartGarant</strong></span>
               </li>
             </ul>
           </div>
         </div>
 
-        <!-- Colonne droite : Le formulaire unique Formspree -->
+        <!-- Colonne droite : Formulaire Formspree -->
         <div class="lg:col-span-7">
           <div id="dossier-card" class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-900/5 border border-slate-200/90 transition">
 
-            <!-- Message de succès après envoi -->
             <div id="form-success-state" class="hidden text-center py-8 space-y-4">
               <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
                 <i data-lucide="check-circle-2" class="w-9 h-9"></i>
               </div>
               <h3 class="text-2xl font-extrabold text-slate-900" data-i18n="success_title">Votre demande a bien été transmise !</h3>
               <p id="form-success-details" class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed" data-i18n="success_default">
-                Merci pour votre présentation. Nous étudions votre dossier et revenons vers vous très rapidement.
+                Merci pour votre message. Aurélia étudie votre demande et revient vers vous rapidement.
               </p>
               <button type="button" onclick="resetUnifiedForm()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-brand-600 text-white text-xs font-bold transition">
                 <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
@@ -464,18 +595,16 @@
               </button>
             </div>
 
-            <!-- Formulaire Formspree -->
             <form id="unified-dossier-form" action="https://formspree.io/f/mvkzqbgr" method="POST" class="space-y-5">
               <input type="hidden" name="_subject" id="form-hidden-subject" value="[Coloc & Home] Nouvelle candidature" />
               <input type="hidden" name="langue_formulaire" id="form-hidden-lang" value="Français" />
 
-              <!-- Choix logement & objet -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label for="field-logement" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_apartment">Logement souhaité *</label>
                   <select id="field-logement" name="logement" required class="w-full text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white font-medium text-slate-800">
                     <option value="Bron Mermoz-Pinel — Appartement 34 (1 ch. dispo)" data-i18n="opt_apt34">Bron Mermoz-Pinel — Appart 34 (1 ch. dispo)</option>
-                    <option value="Saint-Priest Hôtel de Ville — Place Molière (2 ch. dispo)" data-i18n="opt_sp">Saint-Priest — Hôtel de Ville (2 ch. dispo)</option>
+                    <option value="Saint-Priest Hôtel de Ville — Place Molière (2 ch. dispo)" data-i18n="opt_sp">Saint-Priest — Tram T2 Hôtel de Ville (2 ch. dispo)</option>
                     <option value="Bron Mermoz-Pinel — Appartement 20 (Liste d'attente)" data-i18n="opt_apt20">Bron Mermoz-Pinel — Appart 20 (Liste d'attente)</option>
                     <option value="Indifférent (Bron ou Saint-Priest)" data-i18n="opt_any">Indifférent (Bron ou Saint-Priest)</option>
                   </select>
@@ -491,7 +620,6 @@
                 </div>
               </div>
 
-              <!-- Identité -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label for="field-prenom" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_firstname">Prénom *</label>
@@ -503,7 +631,6 @@
                 </div>
               </div>
 
-              <!-- Contact -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label for="field-email" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_email">Adresse email *</label>
@@ -515,7 +642,6 @@
                 </div>
               </div>
 
-              <!-- Date & Durée -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label for="field-date" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_date">Date d'emménagement souhaitée *</label>
@@ -527,12 +653,11 @@
                     <option value="Année universitaire (9-12 mois)" data-i18n="opt_dur_uni">Année universitaire (9 à 12 mois)</option>
                     <option value="Longue durée (1 an et plus)" data-i18n="opt_dur_long">Longue durée (1 an et plus)</option>
                     <option value="Stage / Mobilité (3 à 6 mois)" data-i18n="opt_dur_short">Stage / Mobilité (3 à 6 mois)</option>
-                    <option value="À définir" data-i18n="opt_dur_tbd">À définir</option>
+                    <option value="À définir" data-i18n="opt_dur_tbd">À définir (sans durée min. de 12 mois)</option>
                   </select>
                 </div>
               </div>
 
-              <!-- Situation & Garant -->
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label for="field-situation" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_status">Votre situation *</label>
@@ -545,17 +670,31 @@
                   </select>
                 </div>
                 <div>
-                  <label for="field-garant" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_guarantor">Type de garant *</label>
+                  <label for="field-garant" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_guarantor">Garant envisagé *</label>
                   <select id="field-garant" name="garant" required class="w-full text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white">
                     <option value="Garant physique (parents / proche)" data-i18n="opt_g_phys">Garant physique (parents / proche)</option>
                     <option value="GarantMe">GarantMe</option>
                     <option value="SmartGarant">SmartGarant</option>
-                    <option value="Autre garant (à préciser)" data-i18n="opt_g_other">Autre garant (à préciser)</option>
+                    <option value="Autre / À discuter avec Aurélia" data-i18n="opt_g_other">Autre / À discuter avec Aurélia</option>
                   </select>
                 </div>
               </div>
 
-              <!-- Lien DossierFacile / Pièces justificatives -->
+              <!-- Comment avez-vous connu Coloc & Home ? -->
+              <div>
+                <label for="field-source" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_source">Comment avez-vous connu Coloc &amp; Home ?</label>
+                <select id="field-source" name="source_decouverte" class="w-full text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white">
+                  <option value="" data-i18n="opt_src_choose">Sélectionner une option...</option>
+                  <option value="Leboncoin" data-i18n="opt_src_lbc">Leboncoin</option>
+                  <option value="La Carte des Colocs" data-i18n="opt_src_lcdc">La Carte des Colocs</option>
+                  <option value="Recherche Google" data-i18n="opt_src_google">Recherche Google</option>
+                  <option value="Bouche-à-oreille / Campus" data-i18n="opt_src_word">Bouche-à-oreille / Campus / Amie</option>
+                  <option value="Réseaux sociaux" data-i18n="opt_src_social">Réseaux sociaux (Facebook, Instagram...)</option>
+                  <option value="Autre" data-i18n="opt_src_other">Autre</option>
+                </select>
+              </div>
+
+              <!-- Lien DossierFacile -->
               <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/90 space-y-3">
                 <div>
                   <label for="field-dossier-link" class="block text-xs font-bold text-slate-700 mb-1 flex items-center gap-1.5">
@@ -567,33 +706,31 @@
 
                 <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
                   <input type="checkbox" name="pieces_pretes_par_email" value="Oui" class="mt-0.5 rounded text-brand-600 focus:ring-brand-500" />
-                  <span data-i18n="chk_docs_ready">Je n'ai pas encore de lien DossierFacile, mais mes pièces justificatives sont prêtes à être envoyées par email dès votre réponse.</span>
+                  <span data-i18n="chk_docs_ready">Je n'ai pas encore de lien DossierFacile, mais mes pièces justificatives sont prêtes à être transmises par email dès notre échange.</span>
                 </label>
               </div>
 
               <!-- Présentation -->
               <div>
                 <label for="field-message" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="lbl_message">Courte présentation de votre profil *</label>
-                <textarea id="field-message" name="presentation" rows="4" required placeholder="Bonjour, je m'appelle..., je suis étudiante / salariée à..., je recherche une colocation calme et conviviale à partir du..." data-i18n-placeholder="ph_message" class="w-full text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white"></textarea>
+                <textarea id="field-message" name="presentation" rows="4" required placeholder="Bonjour Aurélia, je m'appelle..., je suis étudiante / salariée à..., je recherche une colocation calme et conviviale à partir du..." data-i18n-placeholder="ph_message" class="w-full text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white"></textarea>
               </div>
 
-              <!-- Confirmation coloc 100% femmes -->
+              <!-- Confirmation colocation 100 % femmes (sans mention bloquante internet) -->
               <label class="flex items-start gap-2.5 text-xs text-slate-600 cursor-pointer">
                 <input type="checkbox" name="confirmation_regles" value="Accepté" required class="mt-0.5 rounded text-brand-600 focus:ring-brand-500" />
-                <span data-i18n-html="chk_rules">Je confirme avoir noté qu'il s'agit de <strong>colocations 100 % femmes</strong> (non-fumeur, sans animaux) et que l'abonnement Internet n'est pas inclus dans les 460 € CC.</span>
+                <span data-i18n-html="chk_rules">Je confirme avoir noté qu'il s'agit de <strong>colocations 100 % femmes</strong> (logements non-fumeurs, sans animaux).</span>
               </label>
 
-              <!-- Message d'erreur éventuel -->
               <div id="form-error-banner" class="hidden p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold"></div>
 
-              <!-- Bouton d'envoi -->
               <button id="form-submit-btn" type="submit" class="w-full py-3.5 px-6 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-lg shadow-brand-600/25 transition flex items-center justify-center gap-2">
                 <i data-lucide="send" class="w-4 h-4"></i>
-                <span id="form-submit-label" data-i18n="btn_submit">Envoyer mon dossier pour étude</span>
+                <span id="form-submit-label" data-i18n="btn_submit">Envoyer mon dossier à Aurélia</span>
               </button>
 
               <p class="text-[11px] text-slate-400 text-center" data-i18n="form_privacy">
-                Vos informations sont utilisées uniquement pour l'étude de votre candidature et ne sont jamais partagées à des tiers.
+                Vos informations servent uniquement à l'étude de votre demande et ne sont jamais partagées à des tiers.
               </p>
             </form>
           </div>
@@ -602,7 +739,7 @@
     </section>
   </main>
 
-  <!-- Pied de page sobre -->
+  <!-- Pied de page -->
   <footer class="bg-slate-900 text-slate-400 text-xs py-12 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
@@ -614,1456 +751,37 @@
             <span>Coloc<span class="text-brand-500">&amp;</span>Home</span>
           </div>
           <p class="text-slate-400 text-xs leading-relaxed max-w-md" data-i18n="footer_desc">
-            Colocations meublées 100 % femmes à Lyon Métropole : Bron (Métro D Mermoz-Pinel &amp; Tram T6) et Saint-Priest (Hôtel de Ville, au pied du Tram T2). Location directe propriétaire, bail individuel, éligible APL et 0 € de frais d'agence.
+            Colocations meublées 100 % femmes (3 colocataires max) à Lyon Métropole : Bron (Métro D Mermoz-Pinel &amp; Tram T6) et Saint-Priest (Tram T2 Hôtel de Ville). Gestion directe propriétaire par Aurélia, 0 € de frais d'agence.
           </p>
         </div>
 
         <div>
           <h4 class="text-white font-bold text-xs uppercase tracking-wider mb-3" data-i18n="footer_apts">Nos appartements</h4>
           <ul class="space-y-2">
-            <li><button type="button" onclick="openListingModal(34)" class="hover:text-white transition text-left" data-i18n="footer_apt34">Bron Mermoz-Pinel — Appart 34</button></li>
-            <li><button type="button" onclick="openListingModal(1)" class="hover:text-white transition text-left" data-i18n="footer_sp">Saint-Priest — Hôtel de Ville</button></li>
-            <li><button type="button" onclick="openListingModal(20)" class="hover:text-white transition text-left" data-i18n="footer_apt20">Bron Mermoz-Pinel — Appart 20</button></li>
+            <li><a href="/colocation-bron-mermoz-pinel-appart-34" class="hover:text-white transition" data-i18n="footer_apt34">Bron Mermoz-Pinel — Appart 34</a></li>
+            <li><a href="/colocation-saint-priest-tram-t2" class="hover:text-white transition" data-i18n="footer_sp">Saint-Priest — Tram T2</a></li>
+            <li><a href="/colocation-bron-mermoz-pinel-appart-20" class="hover:text-white transition" data-i18n="footer_apt20">Bron Mermoz-Pinel — Appart 20</a></li>
           </ul>
         </div>
 
         <div>
           <h4 class="text-white font-bold text-xs uppercase tracking-wider mb-3" data-i18n="footer_links">Liens utiles</h4>
           <ul class="space-y-2">
-            <li><a href="#atouts" class="hover:text-white transition" data-i18n="footer_lease">Bail individuel &amp; charges</a></li>
+            <li><a href="#accompagnement" class="hover:text-white transition" data-i18n="footer_accompagnement">Accompagnement personnalisé</a></li>
             <li><a href="#faq" class="hover:text-white transition" data-i18n="footer_faq">Questions fréquentes</a></li>
             <li><a href="#candidater" class="hover:text-white transition" data-i18n="footer_apply">Déposer un dossier</a></li>
-            <li><a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">DossierFacile (gouv.fr)</a></li>
+            <li><a href="/mentions-legales" class="hover:text-white transition" data-i18n="footer_legal">Mentions légales</a></li>
           </ul>
         </div>
       </div>
 
       <div class="pt-6 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px] text-slate-500">
-        <span data-i18n="footer_copy">© 2026 Coloc &amp; Home — Location directe particulier (Lyon Métropole).</span>
-        <span data-i18n="footer_contact_note">Premier contact uniquement via le formulaire en ligne.</span>
+        <span data-i18n="footer_copy">© 2026 Coloc &amp; Home — Location directe propriétaire (Lyon Métropole).</span>
+        <a href="/mentions-legales" class="hover:text-slate-300 transition" data-i18n="footer_legal">Mentions légales</a>
       </div>
     </div>
   </footer>
 
-  <!-- Modale détaillée d'un logement (Photos + Visite Vidéo) -->
-  <div id="listing-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6">
-    <div class="modal-backdrop-blur fixed inset-0 transition-opacity" onclick="closeListingModal()"></div>
-    <div class="relative bg-white rounded-3xl max-w-5xl w-full max-h-[92vh] overflow-hidden shadow-2xl border border-slate-200 flex flex-col z-10">
-      <button type="button" onclick="closeListingModal()" class="absolute top-4 right-4 z-30 w-10 h-10 rounded-full bg-white/95 backdrop-blur hover:bg-slate-100 text-slate-700 shadow-lg flex items-center justify-center transition" aria-label="Fermer">
-        <i data-lucide="x" class="w-5 h-5"></i>
-      </button>
-      <div id="modal-content" class="overflow-y-auto max-h-[92vh]">
-        <!-- Contenu injecté par JS -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Tiroir Favoris -->
-  <div id="favorites-drawer" class="hidden fixed inset-0 z-50 flex justify-end">
-    <div class="modal-backdrop-blur fixed inset-0" onclick="toggleFavoritesDrawer(false)"></div>
-    <div class="relative bg-white w-full max-w-md h-full shadow-2xl z-10 flex flex-col border-l border-slate-200">
-      <div class="p-6 border-b border-slate-200 flex items-center justify-between">
-        <div>
-          <h3 class="font-extrabold text-lg text-slate-900 flex items-center gap-2">
-            <i data-lucide="heart" class="w-5 h-5 text-rose-500 fill-rose-500"></i>
-            <span data-i18n="fav_title">Mes Favoris</span> (<span id="fav-drawer-count">0</span>)
-          </h3>
-          <p class="text-xs text-slate-500" data-i18n="fav_sub">Vos logements sauvegardés</p>
-        </div>
-        <button type="button" onclick="toggleFavoritesDrawer(false)" class="p-2 text-slate-500 hover:bg-slate-100 rounded-xl transition" aria-label="Fermer les favoris">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-
-      <div id="favorites-items-list" class="flex-grow overflow-y-auto p-5 space-y-3"></div>
-
-      <div class="p-5 border-t border-slate-200 bg-slate-50">
-        <button type="button" onclick="clearAllFavorites()" class="w-full py-2.5 text-xs font-bold text-slate-500 hover:text-rose-600 transition flex items-center justify-center gap-1.5">
-          <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
-          <span data-i18n="fav_clear">Vider mes favoris</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Conteneur Toast -->
-  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
-
-  <script>
-    const TRANSLATIONS = {
-      fr: {
-        page_title: "Coloc & Home | Colocations meublées 100 % femmes — Lyon (Métro D, Tram T2 & T6)",
-        top_badge: "3 chambres disponibles",
-        top_text: "Bron (Métro D Mermoz-Pinel & Tram T6) et Saint-Priest (Tram T2) — Bail individuel, 0 € de frais d'agence.",
-        logo_sub: "Lyon • Métro D, Tram T2 & T6",
-        nav_listings: "Nos Colocations",
-        nav_benefits: "Les Atouts",
-        nav_steps: "Comment ça marche",
-        nav_faq: "FAQ",
-        nav_favorites: "Favoris",
-        nav_apply: "Déposer mon dossier",
-        hero_pill: "Colocations meublées 100 % femmes • Direct propriétaire",
-        hero_title: 'Votre chambre meublée à <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, clé en main.',
-        hero_subtitle: "Appartements lumineux de 3 colocataires, idéalement situés au pied des transports : à <strong>Bron</strong> (Métro D Mermoz-Pinel &amp; Tram T6) et à <strong>Saint-Priest</strong> (au pied du Tram T2 Hôtel de Ville). Bail individuel sans solidarité, éligible APL, 460 € / mois charges comprises et 0 € de frais d'agence.",
-        filter_all: "Tous les logements (3)",
-        filter_bron: "Bron — Métro D Mermoz-Pinel",
-        filter_sp: "Saint-Priest — Tram T2",
-        trust_lease: "Bail individuel sans solidarité",
-        trust_nofee: "0 € de frais d'agence",
-        trust_apl: "Éligible APL / CAF",
-        trust_media: "Photos réelles & visites vidéo",
-        listings_eyebrow: "Nos 3 appartements",
-        listings_title: "Découvrez nos colocations au pied du Métro et du Tram",
-        listings_sub: "Cliquez sur un appartement pour voir toutes les photos, la visite vidéo et le détail complet.",
-        benefits_eyebrow: "Location directe & transparente",
-        benefits_title: "Des colocations pensées pour le calme et la sérénité",
-        benefits_sub: "Appartements de 3 colocataires uniquement, bien entretenus, à 100 m du métro et du tramway pour rejoindre rapidement les campus et bassins d'emploi lyonnais.",
-        b1_title: "Bail individuel",
-        b1_desc: "Aucune clause de solidarité financière entre colocataires. Vous signez votre propre contrat meublé (préavis d'1 mois).",
-        b2_title: "460 € charges comprises",
-        b2_desc: "Chauffage, eau, électricité (et gaz à Bron) inclus dans les charges. Transparence totale : Internet reste à partager entre colocataires.",
-        b3_title: "Meublé & intimité",
-        b3_desc: "Espace nuit bien séparé du séjour. Chaque chambre dispose d'un lit confortable, d'un bureau, de rangements et ferme à clé.",
-        b4_title: "0 € de frais d'agence",
-        b4_desc: "Location directe avec le propriétaire, sans frais de dossier. Tous nos logements sont éligibles aux aides au logement (APL / CAF).",
-        steps_eyebrow: "Parcours simplifié",
-        steps_title: "Comment intégrer une colocation en 3 étapes",
-        steps_sub: "Un seul formulaire clair pour nous présenter votre profil et transmettre votre dossier en toute sécurité.",
-        s1_title: "Explorez en photos & vidéo",
-        s1_desc: "Consultez les galeries réelles et la visite vidéo complète de chaque appartement à Bron ou Saint-Priest pour vérifier qu'il correspond à vos critères.",
-        s2_title: "Déposez votre dossier",
-        s2_desc: "Remplissez le formulaire unique ci-dessous avec une courte présentation et votre lien <strong>DossierFacile</strong> (service gratuit de l'État) pour l'étude de vos pièces.",
-        s3_title: "Visite & emménagement",
-        s3_desc: "Nous vous recontactons rapidement après lecture de votre profil pour organiser une visite de l'appartement, puis signer votre bail individuel.",
-        faq_eyebrow: "Questions fréquentes",
-        faq_title: "Tout ce qu'il faut savoir avant de candidater",
-        faq1_q: "Comment fonctionne le bail individuel en colocation ?",
-        faq1_a: "Chaque colocataire signe son propre contrat de bail meublé pour sa chambre privative ainsi que l'accès aux parties communes (salon, cuisine, salle de bain, WC). Il n'y a <strong>aucune clause de solidarité</strong> : si une colocataire part, votre loyer reste strictement inchangé.",
-        faq2_q: "Que comprennent les 460 € charges comprises ? Internet est-il inclus ?",
-        faq2_a: "Les charges comprises incluent le <strong>chauffage, l'eau et l'électricité</strong> (ainsi que le gaz pour les appartements de Bron — détail Bron : 400 € de loyer + 60 € de charges). <strong>L'abonnement Internet n'est pas inclus</strong> dans le loyer : il est géré et partagé librement entre colocataires.",
-        faq3_q: "Comment transmettre mes pièces justificatives pour l'étude du dossier ?",
-        faq3_a: 'Le plus simple et sécurisé est de créer gratuitement votre dossier sur <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (service public officiel qui vérifie et filigrane vos documents) et de coller le lien dans le formulaire ci-dessous. Si vous ne l\'avez pas encore, envoyez tout de même votre présentation via le formulaire : nous vous indiquerons l\'adresse mail pour transmettre vos justificatifs dès le premier échange.',
-        faq4_q: "Quels garants sont acceptés ? Les logements sont-ils éligibles aux APL ?",
-        faq4_a: "Un garant est demandé : nous acceptons les <strong>garants physiques</strong> (parents ou proches), ainsi que <strong>GarantMe</strong> et <strong>SmartGarant</strong>. Toutes nos chambres en bail individuel sont <strong>éligibles aux APL / CAF</strong> et louées sans aucun frais d'agence.",
-        faq5_q: "Quelles sont les règles de vie en colocation et le préavis ?",
-        faq5_a: "Les 3 appartements sont des <strong>colocations 100 % femmes</strong>, destinées à des personnes sérieuses, calmes et respectueuses (logements non-fumeurs, animaux non acceptés). S'agissant de baux meublés individuels, le préavis de départ est de <strong>1 mois</strong>.",
-        form_badge: "Formulaire unique",
-        form_title: "Déposez votre dossier ou demandez une visite",
-        form_intro: "Le premier contact se fait exclusivement via ce formulaire. Présentez-vous en quelques lignes et partagez votre lien de dossier : nous étudions chaque demande avec attention et vous recontactons rapidement.",
-        df_title: "Transmission sécurisée des pièces",
-        df_sub: "Recommandé : DossierFacile (service public gratuit)",
-        df_desc: "Pour protéger vos justificatifs, nous vous conseillons d'utiliser <strong>DossierFacile</strong> : l'État vérifie et filigrane vos pièces gratuitement, puis génère un lien unique à coller dans le formulaire.",
-        df_link: "Créer mon dossier gratuit sur dossierfacile.logement.gouv.fr",
-        docs_title: "Pièces utiles pour l'étude du dossier",
-        doc_1: "Pièce d'identité en cours de validité",
-        doc_2: "Justificatif de situation (carte étudiante / certificat de scolarité, contrat de travail ou convention de stage)",
-        doc_3: "Justificatif du garant (garant physique : pièce d'identité + 3 derniers bulletins de salaire + avis d'imposition ; ou attestation <strong>GarantMe</strong> / <strong>SmartGarant</strong>)",
-        success_title: "Votre demande a bien été transmise !",
-        success_default: "Merci pour votre présentation. Nous étudions votre dossier et revenons vers vous très rapidement.",
-        success_another: "Envoyer une autre demande",
-        lbl_apartment: "Logement souhaité *",
-        opt_apt34: "Bron Mermoz-Pinel — Appart 34 (1 ch. dispo)",
-        opt_sp: "Saint-Priest — Hôtel de Ville (2 ch. dispo)",
-        opt_apt20: "Bron Mermoz-Pinel — Appart 20 (Liste d'attente)",
-        opt_any: "Indifférent (Bron ou Saint-Priest)",
-        lbl_subject: "Objet de votre demande *",
-        opt_obj_apply: "Étude de dossier & visite",
-        opt_obj_info: "Demande de renseignements",
-        opt_obj_wait: "Inscription sur liste d'attente",
-        lbl_firstname: "Prénom *",
-        lbl_lastname: "Nom *",
-        lbl_email: "Adresse email *",
-        lbl_phone: "Téléphone (pour vous recontacter) *",
-        lbl_date: "Date d'emménagement souhaitée *",
-        lbl_duration: "Durée estimée du séjour",
-        opt_dur_uni: "Année universitaire (9 à 12 mois)",
-        opt_dur_long: "Longue durée (1 an et plus)",
-        opt_dur_short: "Stage / Mobilité (3 à 6 mois)",
-        opt_dur_tbd: "À définir",
-        lbl_status: "Votre situation *",
-        opt_st_student: "Étudiante (Université / École)",
-        opt_st_intern: "Alternante / Stagiaire",
-        opt_st_cdi: "Jeune active (CDI)",
-        opt_st_cdd: "Jeune active (CDD / Intérim)",
-        opt_st_other: "Autre situation",
-        lbl_guarantor: "Type de garant *",
-        opt_g_phys: "Garant physique (parents / proche)",
-        opt_g_other: "Autre garant (à préciser)",
-        lbl_dflink: 'Lien DossierFacile (ou dossier en ligne) <span class="text-slate-400 font-normal">— conseillé</span>',
-        chk_docs_ready: "Je n'ai pas encore de lien DossierFacile, mais mes pièces justificatives sont prêtes à être envoyées par email dès votre réponse.",
-        lbl_message: "Courte présentation de votre profil *",
-        chk_rules: "Je confirme avoir noté qu'il s'agit de <strong>colocations 100 % femmes</strong> (non-fumeur, sans animaux) et que l'abonnement Internet n'est pas inclus dans les 460 € CC.",
-        btn_submit: "Envoyer mon dossier pour étude",
-        btn_sending: "Envoi en cours...",
-        form_privacy: "Vos informations sont utilisées uniquement pour l'étude de votre candidature et ne sont jamais partagées à des tiers.",
-        ph_firstname: "Camille",
-        ph_lastname: "Martin",
-        ph_email: "camille.martin@exemple.fr",
-        ph_phone: "06 12 34 56 78",
-        ph_message: "Bonjour, je m'appelle..., je suis étudiante / salariée à..., je recherche une colocation calme et conviviale à partir du...",
-        footer_desc: "Colocations meublées 100 % femmes à Lyon Métropole : Bron (Métro D Mermoz-Pinel & Tram T6) et Saint-Priest (Hôtel de Ville, au pied du Tram T2). Location directe propriétaire, bail individuel, éligible APL et 0 € de frais d'agence.",
-        footer_apts: "Nos appartements",
-        footer_apt34: "Bron Mermoz-Pinel — Appart 34",
-        footer_sp: "Saint-Priest — Hôtel de Ville",
-        footer_apt20: "Bron Mermoz-Pinel — Appart 20",
-        footer_links: "Liens utiles",
-        footer_lease: "Bail individuel & charges",
-        footer_faq: "Questions fréquentes",
-        footer_apply: "Déposer un dossier",
-        footer_copy: "© 2026 Coloc & Home — Location directe particulier (Lyon Métropole).",
-        footer_contact_note: "Premier contact uniquement via le formulaire en ligne.",
-        fav_title: "Mes Favoris",
-        fav_sub: "Vos logements sauvegardés",
-        fav_clear: "Vider mes favoris",
-        // Dynamic UI labels
-        ui_women_only: "100 % femmes",
-        ui_photos_video: "photos + vidéo",
-        ui_month_cc: "CC / mois",
-        ui_indiv_lease: "Bail individuel",
-        ui_apl_eligible: "Éligible APL",
-        ui_no_internet: "Hors internet",
-        ui_btn_media: "Photos & vidéo",
-        ui_btn_apply: "Candidater",
-        ui_btn_waitlist: "Liste d'attente",
-        ui_fav_add: "Ajouter aux favoris",
-        ui_fav_remove: "Retirer des favoris",
-        ui_tab_photos: "Photos",
-        ui_tab_video: "Visite vidéo",
-        ui_video_note: "Visite vidéo filmée dans l'appartement (sans son). Cliquez sur « Photos » pour revenir à la galerie.",
-        ui_video_unsupported: "Votre navigateur ne prend pas en charge la lecture vidéo.",
-        ui_section_about: "Présentation du logement",
-        ui_section_transports: "Transports & accès",
-        ui_section_amenities: "Points forts & équipements",
-        ui_dpe_label: "Diagnostic de Performance Énergétique (DPE)",
-        ui_rent_per_room: "Loyer par chambre",
-        ui_internet_not_inc: "Internet non inclus (partagé entre colocataires)",
-        ui_deposit_label: "Dépôt de garantie :",
-        ui_nofee_apl: "<strong>0 € de frais d'agence</strong> • Éligible APL",
-        ui_rules_title: "Conditions de la colocation",
-        ui_interested_title: "Intéressée par cet appartement ?",
-        ui_interested_desc: "Envoyez votre courte présentation et votre lien DossierFacile via notre formulaire unique. Ce logement sera automatiquement pré-sélectionné.",
-        ui_modal_cta_apply: "Déposer mon dossier pour ce bien",
-        ui_modal_cta_wait: "M'inscrire en liste d'attente",
-        ui_modal_footer: "Bail individuel meublé — Direct propriétaire",
-        ui_fav_empty_title: "Aucun favori enregistré.",
-        ui_fav_empty_sub: "Cliquez sur le cœur d'un appartement pour le garder de côté.",
-        ui_fav_view: "Voir photos & vidéo",
-        ui_toast_selected: "Logement pré-sélectionné :",
-        ui_toast_fav_added: "Ajouté à vos favoris",
-        ui_toast_fav_removed: "Retiré de vos favoris",
-        ui_toast_fav_cleared: "Favoris vidés",
-        ui_toast_sent: "Dossier envoyé avec succès !",
-        ui_err_generic: "Une erreur est survenue lors de l'envoi. Veuillez vérifier vos champs et réessayer.",
-        ui_err_network: "Impossible d'envoyer le formulaire (problème de connexion). Veuillez réessayer dans quelques instants.",
-        ui_count: (apts, rooms) => `${apts} appartement${apts > 1 ? 's' : ''} • ${rooms} chambre${rooms > 1 ? 's' : ''} libre${rooms > 1 ? 's' : ''}`,
-        ui_success_msg: (prenom, apt) => `Merci ${prenom || ''} ! Votre dossier pour « ${apt} » a bien été transmis. Nous reviendrons vers vous rapidement par email ou téléphone.`
-      },
-      en: {
-        page_title: "Coloc & Home | Furnished Women-Only Shared Flats — Lyon (Metro D, Tram T2 & T6)",
-        top_badge: "3 rooms available now",
-        top_text: "Bron (Metro D Mermoz-Pinel & Tram T6) and Saint-Priest (Tram T2) — Individual lease, €0 agency fees.",
-        logo_sub: "Lyon • Metro D, Tram T2 & T6",
-        nav_listings: "Our Shared Flats",
-        nav_benefits: "Key Benefits",
-        nav_steps: "How It Works",
-        nav_faq: "FAQ",
-        nav_favorites: "Favorites",
-        nav_apply: "Apply Now",
-        hero_pill: "Furnished Women-Only Flatshares • Direct from Landlord",
-        hero_title: 'Your turnkey furnished room in <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>.',
-        hero_subtitle: "Bright 3-roommate apartments ideally located right next to public transit: in <strong>Bron</strong> (Metro D Mermoz-Pinel &amp; Tram T6) and in <strong>Saint-Priest</strong> (right by Tram T2 Hôtel de Ville). Individual non-joint lease, eligible for CAF/APL housing aid, €460/month utilities included, €0 agency fees.",
-        filter_all: "All apartments (3)",
-        filter_bron: "Bron — Metro D Mermoz-Pinel",
-        filter_sp: "Saint-Priest — Tram T2",
-        trust_lease: "Individual lease (no joint liability)",
-        trust_nofee: "€0 agency fees",
-        trust_apl: "CAF / APL eligible",
-        trust_media: "Real photos & video tours",
-        listings_eyebrow: "Our 3 apartments",
-        listings_title: "Discover our shared flats right by the Metro & Tram",
-        listings_sub: "Click any apartment to browse all photos, watch the video tour, and view full details.",
-        benefits_eyebrow: "Direct & transparent rental",
-        benefits_title: "Shared flats designed for calm, comfort & peace of mind",
-        benefits_sub: "Well-maintained 3-roommate apartments only, 100 m from the metro and tramway for quick access to Lyon universities and business hubs.",
-        b1_title: "Individual lease",
-        b1_desc: "No financial joint liability between flatmates. You sign your own furnished rental contract (1-month notice period).",
-        b2_title: "€460 utilities included",
-        b2_desc: "Heating, water, electricity (plus gas in Bron) are included in the charges. Full transparency: Internet is shared separately among flatmates.",
-        b3_title: "Furnished & private",
-        b3_desc: "Sleeping quarters clearly separated from the living area. Every bedroom has a quality bed, desk, storage, and its own lock & key.",
-        b4_title: "€0 agency fees",
-        b4_desc: "Rent directly from the owner with zero agency or admin fees. All rooms are eligible for French housing benefits (APL / CAF).",
-        steps_eyebrow: "Simple process",
-        steps_title: "How to move in — in 3 easy steps",
-        steps_sub: "One single, clear form to introduce yourself and securely share your rental application.",
-        s1_title: "Explore photos & video",
-        s1_desc: "Browse real photo galleries and watch the full video tour of each apartment in Bron or Saint-Priest to make sure it fits your needs.",
-        s2_title: "Submit your application",
-        s2_desc: "Fill out the single form below with a short introduction and your <strong>DossierFacile</strong> link (free French government service) for document review.",
-        s3_title: "Visit & move in",
-        s3_desc: "We get back to you promptly after reviewing your profile to arrange a viewing and sign your individual lease.",
-        faq_eyebrow: "Frequently Asked Questions",
-        faq_title: "Everything you need to know before applying",
-        faq1_q: "How does an individual lease work in a shared flat?",
-        faq1_a: "Each flatmate signs her own furnished lease covering her private bedroom and access to shared spaces (living room, kitchen, bathroom, WC). There is <strong>no joint financial liability</strong>: if a flatmate leaves, your rent never changes.",
-        faq2_q: "What is included in the €460 monthly rent? Is Internet included?",
-        faq2_a: "Charges include <strong>heating, water, and electricity</strong> (plus gas for the Bron apartments — Bron breakdown: €400 base rent + €60 charges). <strong>Internet is not included</strong> in the rent: flatmates set up and split the subscription freely.",
-        faq3_q: "How do I send my supporting documents for application review?",
-        faq3_a: 'The easiest and safest way is to create a free verified file on <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (official French government platform that verifies and watermarks your documents) and paste the link in the form below. If you don\'t have one yet, still submit the form—we will reply with an email address for your documents.',
-        faq4_q: "Which guarantors are accepted? Are international students & CAF/APL welcome?",
-        faq4_a: "A guarantor is required: we accept <strong>individual guarantors</strong> (parents/relatives) as well as <strong>GarantMe</strong> and <strong>SmartGarant</strong> (ideal for international students). Every individual-lease room is <strong>eligible for CAF / APL housing aid</strong> with €0 agency fees.",
-        faq5_q: "What are the house rules and notice period?",
-        faq5_a: "All 3 apartments are <strong>women-only flatshares</strong> for quiet, serious, and respectful tenants (non-smoking apartments, no pets allowed). Under a furnished individual lease, the legal notice period to leave is just <strong>1 month</strong>.",
-        form_badge: "Single application form",
-        form_title: "Submit your application or request a viewing",
-        form_intro: "First contact is exclusively through this form. Introduce yourself in a few lines and share your application link: we carefully review every inquiry and get back to you promptly.",
-        df_title: "Secure document sharing",
-        df_sub: "Recommended: DossierFacile (free government service)",
-        df_desc: "To keep your documents safe, we recommend using <strong>DossierFacile</strong>: the French State verifies and watermarks your file for free, generating a secure link you can paste below.",
-        df_link: "Create my free file on dossierfacile.logement.gouv.fr",
-        docs_title: "Documents needed to review your file",
-        doc_1: "Valid ID card or passport",
-        doc_2: "Proof of status (student ID / enrollment certificate, work contract, or internship agreement)",
-        doc_3: "Guarantor documents (individual guarantor: ID + last 3 payslips + tax notice; or <strong>GarantMe</strong> / <strong>SmartGarant</strong> certificate)",
-        success_title: "Your application has been sent!",
-        success_default: "Thank you for introducing yourself. We will review your application and get back to you shortly.",
-        success_another: "Send another inquiry",
-        lbl_apartment: "Preferred apartment *",
-        opt_apt34: "Bron Mermoz-Pinel — Flat 34 (1 room available)",
-        opt_sp: "Saint-Priest — Hôtel de Ville (2 rooms available)",
-        opt_apt20: "Bron Mermoz-Pinel — Flat 20 (Waitlist)",
-        opt_any: "Flexible (Bron or Saint-Priest)",
-        lbl_subject: "Purpose of your request *",
-        opt_obj_apply: "Application review & viewing",
-        opt_obj_info: "General inquiry",
-        opt_obj_wait: "Join the waitlist",
-        lbl_firstname: "First name *",
-        lbl_lastname: "Last name *",
-        lbl_email: "Email address *",
-        lbl_phone: "Phone number (so we can reach you) *",
-        lbl_date: "Desired move-in date *",
-        lbl_duration: "Estimated length of stay",
-        opt_dur_uni: "Academic year (9–12 months)",
-        opt_dur_long: "Long term (1 year or more)",
-        opt_dur_short: "Internship / Exchange (3–6 months)",
-        opt_dur_tbd: "To be decided",
-        lbl_status: "Current status *",
-        opt_st_student: "Student (University / School)",
-        opt_st_intern: "Work-study / Intern",
-        opt_st_cdi: "Young professional (Permanent contract)",
-        opt_st_cdd: "Young professional (Fixed-term / Temp)",
-        opt_st_other: "Other",
-        lbl_guarantor: "Guarantor type *",
-        opt_g_phys: "Personal guarantor (parents / relative)",
-        opt_g_other: "Other guarantor (please specify)",
-        lbl_dflink: 'DossierFacile link (or online file) <span class="text-slate-400 font-normal">— recommended</span>',
-        chk_docs_ready: "I don't have a DossierFacile link yet, but my documents are ready to send by email as soon as you reply.",
-        lbl_message: "Short introduction about yourself *",
-        chk_rules: "I confirm I have noted these are <strong>women-only flatshares</strong> (non-smoking, no pets) and that Internet is not included in the €460 utilities-included rent.",
-        btn_submit: "Submit my application for review",
-        btn_sending: "Sending...",
-        form_privacy: "Your information is used strictly to review your rental inquiry and is never shared with third parties.",
-        ph_firstname: "Emma",
-        ph_lastname: "Smith",
-        ph_email: "emma.smith@example.com",
-        ph_phone: "+33 6 12 34 56 78",
-        ph_message: "Hello, my name is..., I am a student / young professional at..., and I am looking for a calm, friendly shared flat starting from...",
-        footer_desc: "Furnished women-only shared flats in Greater Lyon: Bron (Metro D Mermoz-Pinel & Tram T6) and Saint-Priest (Hôtel de Ville, right by Tram T2). Direct from landlord, individual lease, CAF/APL eligible, €0 agency fees.",
-        footer_apts: "Our apartments",
-        footer_apt34: "Bron Mermoz-Pinel — Flat 34",
-        footer_sp: "Saint-Priest — Hôtel de Ville",
-        footer_apt20: "Bron Mermoz-Pinel — Flat 20",
-        footer_links: "Useful links",
-        footer_lease: "Individual lease & charges",
-        footer_faq: "FAQ",
-        footer_apply: "Apply now",
-        footer_copy: "© 2026 Coloc & Home — Direct private landlord (Greater Lyon).",
-        footer_contact_note: "First contact exclusively via the online form.",
-        fav_title: "My Favorites",
-        fav_sub: "Your saved apartments",
-        fav_clear: "Clear favorites",
-        // Dynamic UI labels
-        ui_women_only: "Women-only",
-        ui_photos_video: "photos + video",
-        ui_month_cc: "incl. utilities / mo",
-        ui_indiv_lease: "Individual lease",
-        ui_apl_eligible: "CAF / APL eligible",
-        ui_no_internet: "Excl. Internet",
-        ui_btn_media: "Photos & video",
-        ui_btn_apply: "Apply",
-        ui_btn_waitlist: "Waitlist",
-        ui_fav_add: "Add to favorites",
-        ui_fav_remove: "Remove from favorites",
-        ui_tab_photos: "Photos",
-        ui_tab_video: "Video tour",
-        ui_video_note: "Video tour filmed inside the apartment (muted). Click « Photos » to return to the gallery.",
-        ui_video_unsupported: "Your browser does not support video playback.",
-        ui_section_about: "About the apartment",
-        ui_section_transports: "Transit & nearby access",
-        ui_section_amenities: "Highlights & amenities",
-        ui_dpe_label: "Energy Performance Rating (DPE)",
-        ui_rent_per_room: "Rent per room",
-        ui_internet_not_inc: "Internet not included (shared among flatmates)",
-        ui_deposit_label: "Security deposit:",
-        ui_nofee_apl: "<strong>€0 agency fees</strong> • CAF / APL eligible",
-        ui_rules_title: "House rules & conditions",
-        ui_interested_title: "Interested in this apartment?",
-        ui_interested_desc: "Send your short introduction and DossierFacile link via our single form. This apartment will be pre-selected automatically.",
-        ui_modal_cta_apply: "Apply for this apartment",
-        ui_modal_cta_wait: "Join the waitlist",
-        ui_modal_footer: "Furnished individual lease — Direct from landlord",
-        ui_fav_empty_title: "No favorites saved yet.",
-        ui_fav_empty_sub: "Click the heart icon on any apartment to bookmark it here.",
-        ui_fav_view: "View photos & video",
-        ui_toast_selected: "Apartment pre-selected:",
-        ui_toast_fav_added: "Added to favorites",
-        ui_toast_fav_removed: "Removed from favorites",
-        ui_toast_fav_cleared: "Favorites cleared",
-        ui_toast_sent: "Application sent successfully!",
-        ui_err_generic: "An error occurred while sending your request. Please check your entries and try again.",
-        ui_err_network: "Could not submit the form (connection error). Please try again in a moment.",
-        ui_count: (apts, rooms) => `${apts} apartment${apts > 1 ? 's' : ''} • ${rooms} available room${rooms > 1 ? 's' : ''}`,
-        ui_success_msg: (prenom, apt) => `Thank you ${prenom || ''}! Your application for “${apt}” has been received. We will get back to you shortly by email or phone.`
-      }
-    };
-
-    const APARTMENTS = [
-      {
-        id: 34,
-        sector: "bron",
-        available: true,
-        availableRooms: 1,
-        formOptionValue: "Bron Mermoz-Pinel — Appartement 34 (1 ch. dispo)",
-        city: "Bron",
-        neighborhood: "Mermoz-Pinel",
-        totalSize: "75 m²",
-        price: 460,
-        dpe: null,
-        badgeColor: "bg-emerald-600",
-        video: "media/appart-34/visite.mp4",
-        i18n: {
-          fr: {
-            title: "Colocation Bron Mermoz-Pinel — Appart 34",
-            shortTitle: "Bron Mermoz-Pinel #34",
-            roomsCount: "3 colocataires",
-            priceDetail: "400 € loyer + 60 € charges",
-            chargesIncluded: "Chauffage, eau, gaz et électricité inclus",
-            deposit: "800 €",
-            badge: "1 chambre disponible",
-            transportShort: "Au pied du Métro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
-            transports: [
-              "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence",
-              "Bus C15 Express (accès direct Campus Lyon II Bron) & station de covoiturage",
-              "Accès rapide : Lyon II, Lyon III, Fac de Médecine, Écoles d'infirmières, Hôpitaux Est",
-              "Commerces à deux pas : Galeries Lafayette, Intermarché, Auchan",
-              "Proximité immédiate du Parc de Parilly et du Bois des Essarts"
-            ],
-            description: "Chambre meublée à louer au sein d'un appartement lumineux de 75 m² (3 colocataires au total, 100 % femmes), situé dans un secteur recherché et proche de toutes commodités. Grand salon très lumineux et espace nuit bien séparé pour le calme de chacune. La chambre est équipée d'un lit simple de qualité, d'un bureau, de rangements et ferme à clé.",
-            amenities: [
-              "Colocation 100 % femmes (3 pers.)",
-              "Bail individuel • Éligible APL",
-              "0 € de frais d'agence",
-              "Chambre fermant à clé",
-              "Lit simple de qualité + bureau + rangements",
-              "Grand salon lumineux",
-              "Espace nuit bien séparé",
-              "Vue dégagée sur espaces verts",
-              "Chauffage, eau, gaz & électricité inclus",
-              "Garant physique, GarantMe ou SmartGarant"
-            ],
-            rules: [
-              "Colocation exclusivement féminine",
-              "Internet non inclus (partagé entre colocataires)",
-              "Garant physique, GarantMe ou SmartGarant demandé"
-            ]
-          },
-          en: {
-            title: "Shared Flat Bron Mermoz-Pinel — Flat 34",
-            shortTitle: "Bron Mermoz-Pinel #34",
-            roomsCount: "3 flatmates",
-            priceDetail: "€400 base rent + €60 charges",
-            chargesIncluded: "Heating, water, gas & electricity included",
-            deposit: "€800",
-            badge: "1 room available",
-            transportShort: "Steps from Metro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
-            transports: [
-              "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep",
-              "Bus C15 Express (direct access to Lyon II Bron Campus) & carpool stop",
-              "Quick access to Lyon II, Lyon III, Medical School, Nursing Schools, East Hospitals",
-              "Shops within walking distance: Galeries Lafayette, Intermarché, Auchan",
-              "Right next to Parc de Parilly & Bois des Essarts parks"
-            ],
-            description: "Furnished bedroom for rent in a bright 75 m² apartment (3 flatmates total, women-only) located in a sought-after neighborhood close to all amenities. Features a spacious, sunlit living room and well-separated sleeping quarters for everyone's peace and quiet. The bedroom includes a quality single bed, desk, storage, and private door lock.",
-            amenities: [
-              "Women-only flatshare (3 people)",
-              "Individual lease • CAF / APL eligible",
-              "€0 agency fees",
-              "Lockable private bedroom",
-              "Quality single bed + desk + storage",
-              "Large sunlit living room",
-              "Separate quiet sleeping area",
-              "Open view over green spaces",
-              "Heating, water, gas & electricity included",
-              "Individual guarantor, GarantMe or SmartGarant"
-            ],
-            rules: [
-              "Women-only shared apartment",
-              "Internet not included (shared among flatmates)",
-              "Individual guarantor, GarantMe or SmartGarant required"
-            ]
-          }
-        },
-        photos: [
-          { src: "media/appart-34/01-salon.jpg", caption: { fr: "Grand salon lumineux", en: "Spacious sunlit living room" } },
-          { src: "media/appart-34/02-salon-vue.jpg", caption: { fr: "Salon et accès cuisine", en: "Living room & kitchen access" } },
-          { src: "media/appart-34/03-cuisine.jpg", caption: { fr: "Cuisine équipée", en: "Equipped kitchen" } },
-          { src: "media/appart-34/04-chambre-2.jpg", caption: { fr: "Chambre équipée", en: "Furnished bedroom" } },
-          { src: "media/appart-34/05-chambre-3.jpg", caption: { fr: "Chambre lumineuse avec bureau", en: "Bright bedroom with desk" } },
-          { src: "media/appart-34/06-chambre-3-angle.jpg", caption: { fr: "Chambre — autre angle", en: "Bedroom — alternate view" } },
-          { src: "media/appart-34/07-salle-de-bain.jpg", caption: { fr: "Salle de bain", en: "Bathroom" } },
-          { src: "media/appart-34/08-exterieur.jpg", caption: { fr: "Vue dégagée sur la verdure", en: "Open view over greenery" } }
-        ]
-      },
-      {
-        id: 1,
-        sector: "saint-priest",
-        available: true,
-        availableRooms: 2,
-        formOptionValue: "Saint-Priest Hôtel de Ville — Place Molière (2 ch. dispo)",
-        city: "Saint-Priest",
-        neighborhood: "Place Molière (Hôtel de Ville)",
-        totalSize: "86 m²",
-        price: 460,
-        dpe: { letter: "D", value: "181 – 250 kWhEP/m².an" },
-        badgeColor: "bg-emerald-600",
-        video: "media/saint-priest/visite.mp4",
-        i18n: {
-          fr: {
-            title: "Colocation Saint-Priest — Hôtel de Ville",
-            shortTitle: "Saint-Priest Hôtel de Ville",
-            roomsCount: "3 colocataires",
-            priceDetail: "460 € charges comprises",
-            chargesIncluded: "Chauffage, eau et électricité inclus",
-            deposit: "Sur bail meublé (sans frais d'agence)",
-            badge: "2 chambres disponibles",
-            transportShort: "Au pied du Tram T2 (Hôtel de Ville) — Bron 15 min, Grange Blanche 20 min",
-            transports: [
-              "Au pied du Tramway T2 (arrêt Hôtel de Ville)",
-              "Parc Technologique de Bron - Saint-Priest à 10 min",
-              "Campus de Bron (Lyon II) à 15 min",
-              "Grange Blanche (Fac de Médecine / Hôpitaux) à 20 min",
-              "Gare de Lyon Perrache en direct en 40 min"
-            ],
-            description: "Deux chambres meublées disponibles dans un grand appartement T4 de 86 m² (colocation 100 % femmes pour 3 personnes), situé Place Molière dans un quartier résidentiel calme à côté de l'Hôtel de Ville. Nombreux rangements, 3 chambres qui ferment à clé, grand salon, cuisine équipée, grand cellier, salle de bain, WC séparé et deux balcons (dont un privatif). L'espace nuit est bien séparé de l'espace jour. Chaque chambre comprend une literie 140 × 190 cm, un bureau, une table de nuit et une commode.",
-            amenities: [
-              "Colocation 100 % femmes (3 pers.)",
-              "Bail individuel • Éligible APL",
-              "0 € de frais d'agence",
-              "Literie 140 × 190 cm + bureau + commode",
-              "3 chambres fermant à clé",
-              "2 balcons (dont 1 privatif)",
-              "Grand cellier & nombreux rangements",
-              "Salle de bain + WC séparé",
-              "Espace nuit séparé de l'espace jour",
-              "Chauffage, eau & électricité inclus"
-            ],
-            rules: [
-              "Colocation exclusivement féminine (personnes sérieuses et respectueuses)",
-              "Logement non-fumeur • Animaux non acceptés",
-              "Internet non inclus (partagé entre colocataires)",
-              "Bail individuel avec garant obligatoire"
-            ]
-          },
-          en: {
-            title: "Shared Flat Saint-Priest — Hôtel de Ville",
-            shortTitle: "Saint-Priest Hôtel de Ville",
-            roomsCount: "3 flatmates",
-            priceDetail: "€460 utilities included",
-            chargesIncluded: "Heating, water & electricity included",
-            deposit: "Standard furnished lease (zero agency fees)",
-            badge: "2 rooms available",
-            transportShort: "Right by Tram T2 (Hôtel de Ville) — Bron 15 min, Grange Blanche 20 min",
-            transports: [
-              "Right at the foot of Tram T2 (Hôtel de Ville stop)",
-              "Bron – Saint-Priest Technology Park in 10 min",
-              "Lyon II Bron Campus in 15 min",
-              "Grange Blanche (Medical Faculty / Hospitals) in 20 min",
-              "Direct to Lyon Perrache train station in 40 min"
-            ],
-            description: "Two furnished rooms available in a spacious 86 m² 3-bedroom apartment (women-only flatshare for 3 people), located on Place Molière in a quiet residential area right next to Saint-Priest City Hall. Plenty of storage, 3 lockable bedrooms, large living room, equipped kitchen, large pantry/utility room, bathroom, separate WC, and two balconies (including a private one). Sleeping quarters are well separated from the living space. Each bedroom includes a double bed (140 × 190 cm), desk, nightstand, and chest of drawers.",
-            amenities: [
-              "Women-only flatshare (3 people)",
-              "Individual lease • CAF / APL eligible",
-              "€0 agency fees",
-              "Double bed 140 × 190 cm + desk + dresser",
-              "3 lockable private bedrooms",
-              "2 balconies (including 1 private)",
-              "Large pantry & abundant storage",
-              "Bathroom + separate WC",
-              "Separate living & sleeping areas",
-              "Heating, water & electricity included"
-            ],
-            rules: [
-              "Women-only flatshare (serious and respectful tenants)",
-              "Non-smoking apartment • No pets allowed",
-              "Internet not included (shared among flatmates)",
-              "Individual lease with mandatory guarantor"
-            ]
-          }
-        },
-        photos: [
-          { src: "media/saint-priest/01-salon.jpg", caption: { fr: "Grand séjour lumineux & accès balcon", en: "Bright living room & balcony access" } },
-          { src: "media/saint-priest/02-salon-sejour.jpg", caption: { fr: "Salon et coin repas", en: "Living & dining area" } },
-          { src: "media/saint-priest/03-salon-angle.jpg", caption: { fr: "Salon — vue d'ensemble", en: "Living room — overview" } },
-          { src: "media/saint-priest/04-salon-detail.jpg", caption: { fr: "Espace détente", en: "Lounge corner" } },
-          { src: "media/saint-priest/05-cuisine.jpg", caption: { fr: "Cuisine équipée", en: "Equipped kitchen" } },
-          { src: "media/saint-priest/06-cuisine-angle.jpg", caption: { fr: "Cuisine — rangements", en: "Kitchen storage" } },
-          { src: "media/saint-priest/07-cuisine-equipement.jpg", caption: { fr: "Équipements cuisine", en: "Kitchen appliances" } },
-          { src: "media/saint-priest/08-chambre-1.jpg", caption: { fr: "Chambre 1 — lit 140×190, dressing & bureau", en: "Bedroom 1 — 140×190 bed, wardrobe & desk" } },
-          { src: "media/saint-priest/09-chambre-1-bureau.jpg", caption: { fr: "Chambre 1 — espace bureau & balcon", en: "Bedroom 1 — desk area & balcony" } },
-          { src: "media/saint-priest/10-chambre-2.jpg", caption: { fr: "Chambre 2 équipée", en: "Furnished Bedroom 2" } },
-          { src: "media/saint-priest/11-salle-de-bain.jpg", caption: { fr: "Salle de bain", en: "Bathroom" } },
-          { src: "media/saint-priest/12-entree.jpg", caption: { fr: "Entrée et rangements", en: "Hallway & storage" } }
-        ]
-      },
-      {
-        id: 20,
-        sector: "bron",
-        available: false,
-        availableRooms: 0,
-        formOptionValue: "Bron Mermoz-Pinel — Appartement 20 (Liste d'attente)",
-        city: "Bron",
-        neighborhood: "Mermoz-Pinel",
-        totalSize: "75 m²",
-        price: 460,
-        dpe: null,
-        badgeColor: "bg-slate-700",
-        video: "media/appart-20/visite.mp4",
-        i18n: {
-          fr: {
-            title: "Colocation Bron Mermoz-Pinel — Appart 20",
-            shortTitle: "Bron Mermoz-Pinel #20",
-            roomsCount: "3 colocataires",
-            priceDetail: "400 € loyer + 60 € charges",
-            chargesIncluded: "Chauffage, eau, gaz et électricité inclus",
-            deposit: "800 €",
-            badge: "Complet • Liste d'attente",
-            transportShort: "Même résidence que l'Appart 34 — Métro D, Tram T6 & Bus C15 Express",
-            transports: [
-              "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence",
-              "Bus C15 Express (accès direct Campus Lyon II Bron) & station de covoiturage",
-              "Accès rapide : Lyon II, Lyon III, Fac de Médecine, Écoles d'infirmières, Hôpitaux Est",
-              "Commerces à deux pas : Galeries Lafayette, Intermarché, Auchan",
-              "Parc arboré de la résidence, Parc de Parilly & Bois des Essarts à proximité"
-            ],
-            description: "Appartement de configuration identique à l'Appart 34 (75 m², 3 colocataires 100 % femmes) situé à la même adresse à Bron / Mermoz-Pinel. Grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit bien séparé et chambres équipées fermant à clé. Actuellement complet : vous pouvez déposer votre dossier pour être prévenue en priorité dès qu'une chambre se libère (ou candidater sur l'Appart 34 disponible dès maintenant).",
-            amenities: [
-              "Colocation 100 % femmes (3 pers.)",
-              "Bail individuel • Éligible APL",
-              "0 € de frais d'agence",
-              "Grand salon avec verrière & coin repas",
-              "Cuisine moderne équipée",
-              "Chambres équipées fermant à clé",
-              "Espace nuit bien séparé",
-              "Parc arboré au pied de la résidence",
-              "Chauffage, eau, gaz & électricité inclus",
-              "Garant physique, GarantMe ou SmartGarant"
-            ],
-            rules: [
-              "Actuellement complet — inscription en liste d'attente ouverte",
-              "Colocation exclusivement féminine",
-              "Internet non inclus (partagé entre colocataires)",
-              "Garant physique, GarantMe ou SmartGarant demandé"
-            ]
-          },
-          en: {
-            title: "Shared Flat Bron Mermoz-Pinel — Flat 20",
-            shortTitle: "Bron Mermoz-Pinel #20",
-            roomsCount: "3 flatmates",
-            priceDetail: "€400 base rent + €60 charges",
-            chargesIncluded: "Heating, water, gas & electricity included",
-            deposit: "€800",
-            badge: "Full • Waitlist",
-            transportShort: "Same building as Flat 34 — Metro D, Tram T6 & Bus C15 Express",
-            transports: [
-              "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep",
-              "Bus C15 Express (direct access to Lyon II Bron Campus) & carpool stop",
-              "Quick access to Lyon II, Lyon III, Medical School, Nursing Schools, East Hospitals",
-              "Shops within walking distance: Galeries Lafayette, Intermarché, Auchan",
-              "Wooded residence park, Parc de Parilly & Bois des Essarts nearby"
-            ],
-            description: "Identical layout to Flat 34 (75 m², 3 flatmates, women-only) located at the exact same address in Bron / Mermoz-Pinel. Bright living room with glass partition, modern equipped kitchen, well-separated sleeping quarters, and lockable furnished bedrooms. Currently full: you can join our waitlist to be notified first when a room opens up (or apply for Flat 34 available right now).",
-            amenities: [
-              "Women-only flatshare (3 people)",
-              "Individual lease • CAF / APL eligible",
-              "€0 agency fees",
-              "Bright living room with glass partition",
-              "Modern equipped kitchen",
-              "Lockable furnished bedrooms",
-              "Separate quiet sleeping area",
-              "Wooded park at the residence",
-              "Heating, water, gas & electricity included",
-              "Individual guarantor, GarantMe or SmartGarant"
-            ],
-            rules: [
-              "Currently full — waitlist registration open",
-              "Women-only shared apartment",
-              "Internet not included (shared among flatmates)",
-              "Individual guarantor, GarantMe or SmartGarant required"
-            ]
-          }
-        },
-        photos: [
-          { src: "media/appart-20/01-salon.jpg", caption: { fr: "Salon lumineux avec verrière", en: "Bright living room with glass partition" } },
-          { src: "media/appart-20/02-cuisine.jpg", caption: { fr: "Cuisine moderne équipée", en: "Modern equipped kitchen" } },
-          { src: "media/appart-20/03-cuisine-angle.jpg", caption: { fr: "Cuisine — espace repas & rangements", en: "Kitchen — dining area & storage" } },
-          { src: "media/appart-20/04-chambre-1.jpg", caption: { fr: "Chambre 1 équipée", en: "Furnished Bedroom 1" } },
-          { src: "media/appart-20/05-chambre-2.jpg", caption: { fr: "Chambre 2 équipée", en: "Furnished Bedroom 2" } },
-          { src: "media/appart-20/06-parc-residence.jpg", caption: { fr: "Parc arboré de la résidence", en: "Wooded residence park" } }
-        ]
-      }
-    ];
-
-    let currentLang = "fr";
-    let currentSector = "all";
-    let favoritesList = [];
-    let activeModalApartment = null;
-    let activePhotoIndex = 0;
-
-    try {
-      const storedFavs = localStorage.getItem("coloc_home_favorites_v2");
-      if (storedFavs) favoritesList = JSON.parse(storedFavs);
-      const storedLang = localStorage.getItem("coloc_home_lang");
-      if (storedLang === "fr" || storedLang === "en") currentLang = storedLang;
-    } catch (e) {}
-
-    function t(key) {
-      return TRANSLATIONS[currentLang][key] ?? TRANSLATIONS.fr[key] ?? key;
-    }
-
-    function aptText(item) {
-      return item.i18n[currentLang] || item.i18n.fr;
-    }
-
-    function setLanguage(lang, save = true) {
-      if (lang !== "fr" && lang !== "en") return;
-      currentLang = lang;
-
-      if (save) {
-        try { localStorage.setItem("coloc_home_lang", lang); } catch (e) {}
-      }
-
-      document.documentElement.lang = lang;
-      document.title = t("page_title");
-
-      // Mettre à jour le champ caché de langue pour Formspree
-      const hiddenLang = document.getElementById("form-hidden-lang");
-      if (hiddenLang) hiddenLang.value = lang === "en" ? "English" : "Français";
-
-      // Mettre à jour l'état visuel du bouton radio FR / EN
-      document.querySelectorAll(".lang-btn").forEach(btn => {
-        const isActive = btn.getAttribute("data-lang") === lang;
-        btn.setAttribute("aria-checked", isActive ? "true" : "false");
-        if (isActive) {
-          btn.className = "lang-btn px-2.5 py-1.5 rounded-lg bg-white text-brand-700 shadow-sm transition cursor-pointer";
-        } else {
-          btn.className = "lang-btn px-2.5 py-1.5 rounded-lg text-slate-500 hover:text-slate-900 transition cursor-pointer";
-        }
-      });
-
-      // Appliquer les traductions texte simple
-      document.querySelectorAll("[data-i18n]").forEach(el => {
-        const key = el.getAttribute("data-i18n");
-        const val = t(key);
-        if (typeof val === "string") el.textContent = val;
-      });
-
-      // Appliquer les traductions HTML
-      document.querySelectorAll("[data-i18n-html]").forEach(el => {
-        const key = el.getAttribute("data-i18n-html");
-        const val = t(key);
-        if (typeof val === "string") el.innerHTML = val;
-      });
-
-      // Appliquer les placeholders
-      document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
-        const key = el.getAttribute("data-i18n-placeholder");
-        const val = t(key);
-        if (typeof val === "string") el.setAttribute("placeholder", val);
-      });
-
-      // Titre bouton favoris
-      const favBtn = document.getElementById("btn-open-favorites");
-      if (favBtn) favBtn.setAttribute("title", t("fav_title"));
-
-      // Re-rendre les composants dynamiques
-      renderListings();
-      updateFavoritesUI();
-
-      // Si une modale est ouverte, la rafraîchir dans la nouvelle langue
-      if (activeModalApartment) {
-        const savedIdx = activePhotoIndex;
-        openListingModal(activeModalApartment.id, savedIdx);
-      }
-    }
-
-    function getFilteredListings() {
-      return APARTMENTS.filter(item => {
-        if (currentSector !== "all" && item.sector !== currentSector) return false;
-        return true;
-      });
-    }
-
-    function renderListings() {
-      const container = document.getElementById("listings-grid");
-      const badge = document.getElementById("results-count-badge");
-      const filtered = getFilteredListings();
-
-      const totalRooms = filtered.reduce((acc, a) => acc + a.availableRooms, 0);
-      badge.textContent = TRANSLATIONS[currentLang].ui_count(filtered.length, totalRooms);
-
-      container.innerHTML = filtered.map((item, idx) => {
-        const isFav = favoritesList.includes(item.id);
-        const loc = aptText(item);
-        return `
-          <article class="bg-white rounded-3xl overflow-hidden border border-slate-200/90 hover:border-brand-500/50 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group ${!item.available ? 'opacity-95' : ''}">
-            <!-- Image principale -->
-            <div class="relative h-64 overflow-hidden cursor-pointer bg-slate-200" onclick="openListingModal(${item.id})">
-              <img src="${item.photos[0].src}"
-                   alt="${loc.title}"
-                   ${idx > 0 ? 'loading="lazy"' : ''}
-                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-
-              <!-- Badges haut gauche -->
-              <div class="absolute top-3.5 left-3.5 flex flex-col gap-1.5 items-start">
-                <span class="${item.badgeColor} text-white text-[11px] font-extrabold px-3 py-1 rounded-full shadow-md uppercase tracking-wide">
-                  ${loc.badge}
-                </span>
-                <span class="badge-blur text-white text-[11px] font-semibold px-2.5 py-0.5 rounded-full">
-                  ${t("ui_women_only")} • ${loc.roomsCount}
-                </span>
-              </div>
-
-              <!-- Favoris -->
-              <button type="button" onclick="toggleFavorite(${item.id}, event)"
-                      class="absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-white/95 backdrop-blur hover:bg-white text-slate-600 hover:text-rose-500 shadow-md flex items-center justify-center transition active:scale-90"
-                      title="${isFav ? t('ui_fav_remove') : t('ui_fav_add')}">
-                <i data-lucide="heart" class="w-5 h-5 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"></i>
-              </button>
-
-              <!-- Bas d'image : médias + prix -->
-              <div class="absolute bottom-3 left-3.5 right-3.5 flex items-center justify-between gap-2 pointer-events-none">
-                <span class="badge-blur text-white text-[11px] font-bold px-2.5 py-1.5 rounded-xl shadow-lg flex items-center gap-1.5">
-                  <i data-lucide="video" class="w-3.5 h-3.5 text-emerald-400"></i>
-                  ${item.photos.length} ${t("ui_photos_video")}
-                </span>
-                <div class="bg-white/95 backdrop-blur px-3 py-1.5 rounded-xl shadow-lg text-slate-900 font-extrabold text-sm">
-                  ${item.price} € <span class="text-[10px] text-slate-500 font-semibold">${t("ui_month_cc")}</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Corps de carte -->
-            <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
-              <div>
-                <div class="flex items-center gap-1.5 text-[11px] font-bold text-brand-600 uppercase tracking-wider mb-1">
-                  <i data-lucide="map-pin" class="w-3.5 h-3.5 shrink-0"></i>
-                  <span>${item.city} • ${item.neighborhood}</span>
-                </div>
-
-                <h3 class="font-extrabold text-lg text-slate-900 group-hover:text-brand-600 transition-colors cursor-pointer" onclick="openListingModal(${item.id})">
-                  ${loc.title}
-                </h3>
-
-                <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
-                  ${loc.transportShort}
-                </p>
-
-                <!-- Caractéristiques clés -->
-                <div class="flex flex-wrap items-center gap-2 mt-3.5 text-[11px] font-semibold text-slate-600">
-                  <span class="inline-flex items-center gap-1 bg-slate-100 px-2.5 py-1 rounded-lg">
-                    <i data-lucide="maximize-2" class="w-3 h-3 text-slate-400"></i>
-                    ${item.totalSize}
-                  </span>
-                  <span class="inline-flex items-center gap-1 bg-slate-100 px-2.5 py-1 rounded-lg">
-                    <i data-lucide="shield-check" class="w-3 h-3 text-emerald-600"></i>
-                    ${t("ui_indiv_lease")}
-                  </span>
-                  <span class="inline-flex items-center gap-1 bg-slate-100 px-2.5 py-1 rounded-lg">
-                    ${t("ui_apl_eligible")}
-                  </span>
-                  ${item.dpe ? `<span class="inline-flex items-center gap-1 bg-amber-50 text-amber-800 border border-amber-200 px-2 py-1 rounded-lg font-bold">DPE ${item.dpe.letter}</span>` : ''}
-                </div>
-              </div>
-
-              <div class="pt-3 border-t border-slate-100 text-[11px] text-slate-500 flex items-center justify-between">
-                <span>${loc.chargesIncluded}</span>
-                <span class="font-semibold text-slate-400 shrink-0 ml-2">${t("ui_no_internet")}</span>
-              </div>
-
-              <!-- Boutons d'action -->
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                <button type="button" onclick="openListingModal(${item.id})" class="py-2.5 px-3.5 rounded-xl text-xs font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 transition flex items-center justify-center gap-1.5">
-                  <i data-lucide="images" class="w-4 h-4"></i>
-                  ${t("ui_btn_media")}
-                </button>
-                <button type="button" onclick="selectApartmentForForm(${item.id})" class="py-2.5 px-3.5 rounded-xl text-xs font-bold text-white ${item.available ? 'bg-brand-600 hover:bg-brand-700 shadow-md shadow-brand-600/20' : 'bg-slate-800 hover:bg-slate-900'} transition flex items-center justify-center gap-1.5">
-                  <span>${item.available ? t('ui_btn_apply') : t('ui_btn_waitlist')}</span>
-                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </button>
-              </div>
-            </div>
-          </article>
-        `;
-      }).join('');
-
-      lucide.createIcons();
-    }
-
-    function openListingModal(id, startIndex = 0) {
-      const item = APARTMENTS.find(a => a.id === id);
-      if (!item) return;
-
-      activeModalApartment = item;
-      activePhotoIndex = startIndex;
-      const loc = aptText(item);
-      const firstPhoto = item.photos[activePhotoIndex] || item.photos[0];
-      const firstCap = firstPhoto.caption[currentLang] || firstPhoto.caption.fr;
-
-      const modal = document.getElementById("listing-modal");
-      const content = document.getElementById("modal-content");
-
-      content.innerHTML = `
-        <div class="grid grid-cols-1 lg:grid-cols-12">
-          <!-- Colonne gauche : Galerie photos + vidéo + détails -->
-          <div class="lg:col-span-7 p-5 sm:p-8 space-y-6 border-b lg:border-b-0 lg:border-r border-slate-200">
-            <!-- Sélecteur Photos / Visite Vidéo -->
-            <div class="flex items-center justify-between gap-2 pr-10">
-              <div class="inline-flex bg-slate-100 p-1 rounded-xl text-xs font-bold">
-                <button type="button" id="media-tab-photos" onclick="switchMediaTab('photos')" class="px-3.5 py-2 rounded-lg bg-white text-slate-900 shadow-sm flex items-center gap-1.5 transition">
-                  <i data-lucide="images" class="w-3.5 h-3.5 text-brand-600"></i>
-                  ${t("ui_tab_photos")} (${item.photos.length})
-                </button>
-                <button type="button" id="media-tab-video" onclick="switchMediaTab('video')" class="px-3.5 py-2 rounded-lg text-slate-600 hover:text-slate-900 flex items-center gap-1.5 transition">
-                  <i data-lucide="play-circle" class="w-3.5 h-3.5 text-emerald-600"></i>
-                  ${t("ui_tab_video")}
-                </button>
-              </div>
-              <span id="modal-photo-counter" class="text-xs font-bold text-slate-500">${activePhotoIndex + 1} / ${item.photos.length}</span>
-            </div>
-
-            <!-- Vue Photos -->
-            <div id="modal-photos-view">
-              <div class="relative h-64 sm:h-80 rounded-2xl overflow-hidden bg-slate-900 mb-3 group">
-                <img id="modal-main-img" src="${firstPhoto.src}" alt="${firstCap}" class="w-full h-full object-cover transition-opacity duration-200" />
-                <span class="absolute top-3 left-3 ${item.badgeColor} text-white text-[11px] font-extrabold px-3 py-1 rounded-full shadow">
-                  ${loc.badge}
-                </span>
-                <div id="modal-photo-caption" class="absolute bottom-3 left-3 badge-blur text-white text-xs font-semibold px-3 py-1 rounded-lg">
-                  ${firstCap}
-                </div>
-
-                <!-- Navigation Précédent / Suivant -->
-                <button type="button" onclick="stepModalPhoto(-1)" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-slate-800 shadow-lg flex items-center justify-center transition" aria-label="Previous">
-                  <i data-lucide="chevron-left" class="w-5 h-5"></i>
-                </button>
-                <button type="button" onclick="stepModalPhoto(1)" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/90 hover:bg-white text-slate-800 shadow-lg flex items-center justify-center transition" aria-label="Next">
-                  <i data-lucide="chevron-right" class="w-5 h-5"></i>
-                </button>
-              </div>
-
-              <!-- Vignettes -->
-              <div class="flex gap-2 overflow-x-auto pb-1.5">
-                ${item.photos.map((p, idx) => {
-                  const cap = p.caption[currentLang] || p.caption.fr;
-                  return `
-                    <button type="button" data-thumb-idx="${idx}" onclick="setModalPhoto(${idx})" class="modal-thumb shrink-0 w-20 h-14 rounded-xl overflow-hidden border-2 ${idx === activePhotoIndex ? 'border-brand-600' : 'border-transparent opacity-75 hover:opacity-100'} transition">
-                      <img src="${p.src}" alt="${cap}" class="w-full h-full object-cover" />
-                    </button>
-                  `;
-                }).join('')}
-              </div>
-            </div>
-
-            <!-- Vue Vidéo -->
-            <div id="modal-video-view" class="hidden">
-              <div class="rounded-2xl overflow-hidden bg-slate-950 shadow-inner">
-                <video id="modal-video-player" controls muted playsinline preload="metadata" onvolumechange="this.muted=true" poster="${item.photos[0].src}" class="w-full max-h-[380px] object-contain bg-black">
-                  <source src="${item.video}" type="video/mp4" />
-                  ${t("ui_video_unsupported")}
-                </video>
-              </div>
-              <p class="text-[11px] text-slate-500 mt-2 flex items-center gap-1.5">
-                <i data-lucide="info" class="w-3.5 h-3.5 text-brand-600"></i>
-                ${t("ui_video_note")}
-              </p>
-            </div>
-
-            <!-- Titre & adresse -->
-            <div>
-              <div class="flex items-center gap-1.5 text-xs font-bold text-brand-600 uppercase tracking-wider">
-                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
-                <span>${item.city} — ${item.neighborhood}</span>
-              </div>
-              <h2 class="text-2xl font-extrabold text-slate-900 mt-1">${loc.title}</h2>
-              <p class="text-xs text-slate-500 mt-1 font-semibold">${item.totalSize} • ${loc.roomsCount} • ${t("ui_women_only")}</p>
-            </div>
-
-            <!-- Description -->
-            <div>
-              <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">${t("ui_section_about")}</h4>
-              <p class="text-sm text-slate-600 leading-relaxed">${loc.description}</p>
-            </div>
-
-            <!-- Transports & commodités -->
-            <div>
-              <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2.5">${t("ui_section_transports")}</h4>
-              <ul class="space-y-2">
-                ${loc.transports.map(tr => `
-                  <li class="flex items-start gap-2.5 text-xs text-slate-700">
-                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600 shrink-0 mt-0.5"></i>
-                    <span>${tr}</span>
-                  </li>
-                `).join('')}
-              </ul>
-            </div>
-
-            <!-- Équipements -->
-            <div>
-              <h4 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2.5">${t("ui_section_amenities")}</h4>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                ${loc.amenities.map(a => `
-                  <div class="flex items-center gap-2 text-xs font-semibold text-slate-700 bg-slate-50 px-3 py-2 rounded-xl border border-slate-200/70">
-                    <i data-lucide="check" class="w-3.5 h-3.5 text-emerald-600 stroke-[3] shrink-0"></i>
-                    <span>${a}</span>
-                  </div>
-                `).join('')}
-              </div>
-            </div>
-
-            ${item.dpe ? `
-              <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200 flex items-center justify-between gap-4">
-                <div>
-                  <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800 block">${t("ui_dpe_label")}</span>
-                  <span class="text-xs text-amber-900 font-medium">${item.dpe.value}</span>
-                </div>
-                <div class="w-11 h-11 rounded-xl bg-amber-400 text-slate-900 font-black text-xl flex items-center justify-center shrink-0 shadow-sm">
-                  ${item.dpe.letter}
-                </div>
-              </div>
-            ` : ''}
-          </div>
-
-          <!-- Colonne droite : Résumé financier + bouton vers le formulaire unique -->
-          <div class="lg:col-span-5 p-5 sm:p-8 bg-slate-50/80 flex flex-col justify-between gap-6">
-            <div class="space-y-5">
-              <!-- Carte tarif -->
-              <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3">
-                <div class="flex items-center justify-between">
-                  <span class="text-[11px] uppercase font-bold text-slate-400">${t("ui_rent_per_room")}</span>
-                  <span class="${item.badgeColor} text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">${loc.badge}</span>
-                </div>
-                <div class="text-3xl font-extrabold text-slate-900">
-                  ${item.price} € <span class="text-xs font-semibold text-slate-500">${t("ui_month_cc")}</span>
-                </div>
-                <div class="space-y-1.5 pt-2 border-t border-slate-100 text-xs text-slate-600">
-                  <div class="flex items-center gap-2">
-                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
-                    <span><strong>${loc.priceDetail}</strong> (${loc.chargesIncluded})</span>
-                  </div>
-                  <div class="flex items-center gap-2">
-                    <i data-lucide="wifi-off" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i>
-                    <span>${t("ui_internet_not_inc")}</span>
-                  </div>
-                  <div class="flex items-center gap-2">
-                    <i data-lucide="wallet" class="w-3.5 h-3.5 text-brand-600 shrink-0"></i>
-                    <span>${t("ui_deposit_label")} <strong>${loc.deposit}</strong></span>
-                  </div>
-                  <div class="flex items-center gap-2">
-                    <i data-lucide="badge-check" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
-                    <span>${t("ui_nofee_apl")}</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Règles & profil recherché -->
-              <div class="bg-white p-5 rounded-2xl border border-slate-200 space-y-2.5">
-                <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-500">${t("ui_rules_title")}</h4>
-                <ul class="space-y-2 text-xs text-slate-600">
-                  ${loc.rules.map(r => `
-                    <li class="flex items-start gap-2">
-                      <i data-lucide="info" class="w-3.5 h-3.5 text-brand-600 shrink-0 mt-0.5"></i>
-                      <span>${r}</span>
-                    </li>
-                  `).join('')}
-                </ul>
-              </div>
-
-              <!-- CTA principal vers le formulaire unique -->
-              <div class="bg-brand-50/70 border border-brand-200 rounded-2xl p-5 space-y-3">
-                <h4 class="text-sm font-extrabold text-slate-900">${t("ui_interested_title")}</h4>
-                <p class="text-xs text-slate-600 leading-relaxed">
-                  ${t("ui_interested_desc")}
-                </p>
-                <button type="button" onclick="selectApartmentForForm(${item.id})" class="w-full py-3.5 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs shadow-lg shadow-brand-600/20 transition flex items-center justify-center gap-2">
-                  <i data-lucide="file-check" class="w-4 h-4"></i>
-                  <span>${item.available ? t('ui_modal_cta_apply') : t('ui_modal_cta_wait')}</span>
-                </button>
-              </div>
-            </div>
-
-            <div class="pt-4 border-t border-slate-200/70 text-[11px] text-slate-400 text-center flex items-center justify-center gap-1.5">
-              <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600"></i>
-              ${t("ui_modal_footer")}
-            </div>
-          </div>
-        </div>
-      `;
-
-      modal.classList.remove("hidden");
-      document.body.classList.add("overflow-hidden");
-      lucide.createIcons();
-    }
-
-    function setModalPhoto(idx) {
-      if (!activeModalApartment) return;
-      const total = activeModalApartment.photos.length;
-      activePhotoIndex = (idx + total) % total;
-      const photo = activeModalApartment.photos[activePhotoIndex];
-      const cap = photo.caption[currentLang] || photo.caption.fr;
-
-      const img = document.getElementById("modal-main-img");
-      const caption = document.getElementById("modal-photo-caption");
-      const counter = document.getElementById("modal-photo-counter");
-
-      if (img) {
-        img.src = photo.src;
-        img.alt = cap;
-      }
-      if (caption) caption.textContent = cap;
-      if (counter) counter.textContent = `${activePhotoIndex + 1} / ${total}`;
-
-      document.querySelectorAll(".modal-thumb").forEach(btn => {
-        const i = parseInt(btn.getAttribute("data-thumb-idx"), 10);
-        if (i === activePhotoIndex) {
-          btn.classList.add("border-brand-600");
-          btn.classList.remove("border-transparent", "opacity-75");
-        } else {
-          btn.classList.remove("border-brand-600");
-          btn.classList.add("border-transparent", "opacity-75");
-        }
-      });
-    }
-
-    function stepModalPhoto(delta) {
-      setModalPhoto(activePhotoIndex + delta);
-    }
-
-    function switchMediaTab(tab) {
-      const photosView = document.getElementById("modal-photos-view");
-      const videoView = document.getElementById("modal-video-view");
-      const btnPhotos = document.getElementById("media-tab-photos");
-      const btnVideo = document.getElementById("media-tab-video");
-      const counter = document.getElementById("modal-photo-counter");
-      const player = document.getElementById("modal-video-player");
-
-      if (tab === "video") {
-        photosView.classList.add("hidden");
-        videoView.classList.remove("hidden");
-        if (counter) counter.classList.add("invisible");
-        btnVideo.className = "px-3.5 py-2 rounded-lg bg-white text-slate-900 shadow-sm flex items-center gap-1.5 transition";
-        btnPhotos.className = "px-3.5 py-2 rounded-lg text-slate-600 hover:text-slate-900 flex items-center gap-1.5 transition";
-      } else {
-        if (player) player.pause();
-        videoView.classList.add("hidden");
-        photosView.classList.remove("hidden");
-        if (counter) counter.classList.remove("invisible");
-        btnPhotos.className = "px-3.5 py-2 rounded-lg bg-white text-slate-900 shadow-sm flex items-center gap-1.5 transition";
-        btnVideo.className = "px-3.5 py-2 rounded-lg text-slate-600 hover:text-slate-900 flex items-center gap-1.5 transition";
-      }
-    }
-
-    function closeListingModal() {
-      const player = document.getElementById("modal-video-player");
-      if (player) player.pause();
-      document.getElementById("listing-modal").classList.add("hidden");
-      document.body.classList.remove("overflow-hidden");
-      activeModalApartment = null;
-    }
-
-    function selectApartmentForForm(id) {
-      const item = APARTMENTS.find(a => a.id === id);
-      closeListingModal();
-      toggleFavoritesDrawer(false);
-
-      const selectLogement = document.getElementById("field-logement");
-      const selectObjet = document.getElementById("field-objet");
-      const hiddenSubject = document.getElementById("form-hidden-subject");
-
-      if (item && selectLogement) {
-        const loc = aptText(item);
-        selectLogement.value = item.formOptionValue;
-        if (hiddenSubject) {
-          hiddenSubject.value = `[Coloc & Home] Dossier — ${loc.shortTitle}`;
-        }
-        if (selectObjet) {
-          selectObjet.value = item.available
-            ? "Étude de dossier & demande de visite"
-            : "Inscription sur liste d'attente";
-        }
-        showToast(`${t("ui_toast_selected")} ${loc.shortTitle}`, "success");
-      }
-
-      document.getElementById("form-success-state").classList.add("hidden");
-      document.getElementById("unified-dossier-form").classList.remove("hidden");
-
-      const section = document.getElementById("candidater");
-      section.scrollIntoView({ behavior: "smooth", block: "start" });
-
-      const card = document.getElementById("dossier-card");
-      card.classList.remove("highlight-pulse");
-      void card.offsetWidth;
-      card.classList.add("highlight-pulse");
-    }
-
-    // Favoris
-    function toggleFavorite(id, event) {
-      if (event) event.stopPropagation();
-      const idx = favoritesList.indexOf(id);
-      if (idx === -1) {
-        favoritesList.push(id);
-        showToast(t("ui_toast_fav_added"), "success");
-      } else {
-        favoritesList.splice(idx, 1);
-        showToast(t("ui_toast_fav_removed"), "neutral");
-      }
-      try {
-        localStorage.setItem("coloc_home_favorites_v2", JSON.stringify(favoritesList));
-      } catch (e) {}
-      updateFavoritesUI();
-      renderListings();
-    }
-
-    function updateFavoritesUI() {
-      const badge = document.getElementById("favorites-badge");
-      const drawerCount = document.getElementById("fav-drawer-count");
-      const listEl = document.getElementById("favorites-items-list");
-      const count = favoritesList.length;
-
-      if (count > 0) {
-        badge.classList.remove("hidden");
-        badge.textContent = count;
-      } else {
-        badge.classList.add("hidden");
-      }
-      if (drawerCount) drawerCount.textContent = count;
-      if (!listEl) return;
-
-      if (count === 0) {
-        listEl.innerHTML = `
-          <div class="text-center py-12 text-slate-400">
-            <i data-lucide="heart-off" class="w-10 h-10 mx-auto mb-2 text-slate-300"></i>
-            <p class="text-xs font-bold">${t("ui_fav_empty_title")}</p>
-            <p class="text-[11px] text-slate-400 mt-1">${t("ui_fav_empty_sub")}</p>
-          </div>
-        `;
-      } else {
-        const items = APARTMENTS.filter(a => favoritesList.includes(a.id));
-        listEl.innerHTML = items.map(item => {
-          const loc = aptText(item);
-          return `
-            <div class="flex items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-2xl">
-              <img src="${item.photos[0].src}" class="w-16 h-16 rounded-xl object-cover shrink-0" alt="${loc.title}" />
-              <div class="flex-grow min-w-0">
-                <h4 class="text-xs font-bold text-slate-900 truncate">${loc.shortTitle}</h4>
-                <p class="text-[11px] text-slate-500">${item.city} • ${item.price} € ${t("ui_month_cc")}</p>
-                <button type="button" onclick="openListingModal(${item.id}); toggleFavoritesDrawer(false);" class="text-[11px] font-bold text-brand-600 hover:underline mt-1 block">
-                  ${t("ui_fav_view")}
-                </button>
-              </div>
-              <button type="button" onclick="toggleFavorite(${item.id})" class="p-1.5 text-slate-400 hover:text-rose-500 transition" title="${t('ui_fav_remove')}">
-                <i data-lucide="trash-2" class="w-4 h-4"></i>
-              </button>
-            </div>
-          `;
-        }).join('');
-      }
-      lucide.createIcons();
-    }
-
-    function toggleFavoritesDrawer(open) {
-      const drawer = document.getElementById("favorites-drawer");
-      if (open) {
-        drawer.classList.remove("hidden");
-        updateFavoritesUI();
-      } else {
-        drawer.classList.add("hidden");
-      }
-    }
-
-    function clearAllFavorites() {
-      favoritesList = [];
-      try { localStorage.removeItem("coloc_home_favorites_v2"); } catch (e) {}
-      updateFavoritesUI();
-      renderListings();
-      showToast(t("ui_toast_fav_cleared"), "neutral");
-    }
-
-    // Soumission AJAX Formspree (reste sur la page sur le site en ligne + fallback natif en file://)
-    async function handleUnifiedFormSubmit(e) {
-      const form = e.target;
-      const selectEl = document.getElementById("field-logement");
-      const selectedLogement = selectEl.value;
-      const selectedLabel = selectEl.options[selectEl.selectedIndex].text;
-      document.getElementById("form-hidden-subject").value = `[Coloc & Home] Candidature — ${selectedLogement}`;
-
-      if (window.location.protocol === "file:") {
-        return;
-      }
-
-      e.preventDefault();
-      const submitBtn = document.getElementById("form-submit-btn");
-      const submitLabel = document.getElementById("form-submit-label");
-      const errorBanner = document.getElementById("form-error-banner");
-
-      errorBanner.classList.add("hidden");
-      submitBtn.disabled = true;
-      submitBtn.classList.add("opacity-75", "cursor-not-allowed");
-      submitLabel.textContent = t("btn_sending");
-
-      try {
-        const response = await fetch(form.action, {
-          method: "POST",
-          body: new FormData(form),
-          headers: { Accept: "application/json" }
-        });
-
-        if (response.ok) {
-          const prenom = document.getElementById("field-prenom").value.trim();
-          document.getElementById("form-success-details").textContent =
-            TRANSLATIONS[currentLang].ui_success_msg(prenom, selectedLabel);
-          form.reset();
-          setDefaultMoveInDate();
-          form.classList.add("hidden");
-          document.getElementById("form-success-state").classList.remove("hidden");
-          lucide.createIcons();
-          showToast(t("ui_toast_sent"), "success");
-        } else {
-          const data = await response.json().catch(() => null);
-          const msg = (data && data.errors)
-            ? data.errors.map(err => err.message).join(", ")
-            : t("ui_err_generic");
-          errorBanner.textContent = msg;
-          errorBanner.classList.remove("hidden");
-        }
-      } catch (err) {
-        errorBanner.textContent = t("ui_err_network");
-        errorBanner.classList.remove("hidden");
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.classList.remove("opacity-75", "cursor-not-allowed");
-        submitLabel.textContent = t("btn_submit");
-      }
-    }
-
-    function resetUnifiedForm() {
-      document.getElementById("form-success-state").classList.add("hidden");
-      document.getElementById("unified-dossier-form").classList.remove("hidden");
-    }
-
-    function setDefaultMoveInDate() {
-      const dateInput = document.getElementById("field-date");
-      if (dateInput && !dateInput.value) {
-        dateInput.value = new Date().toISOString().split("T")[0];
-      }
-    }
-
-    function showToast(message, type = "success") {
-      const container = document.getElementById("toast-container");
-      const toast = document.createElement("div");
-      toast.className = `pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-2xl shadow-xl text-xs font-bold text-white transition-all duration-300 translate-y-2 ${
-        type === "success" ? "bg-slate-900 border border-emerald-500/40" : "bg-slate-800"
-      }`;
-      const iconName = type === "success" ? "check-circle" : "info";
-      const iconColor = type === "success" ? "text-emerald-400" : "text-brand-400";
-      toast.innerHTML = `<i data-lucide="${iconName}" class="w-4 h-4 ${iconColor}"></i><span>${message}</span>`;
-      container.appendChild(toast);
-      lucide.createIcons();
-
-      setTimeout(() => toast.classList.remove("translate-y-2"), 10);
-      setTimeout(() => {
-        toast.classList.add("opacity-0", "translate-y-2");
-        setTimeout(() => toast.remove(), 300);
-      }, 3200);
-    }
-
-    function setupEventListeners() {
-      // Filtres secteur
-      document.querySelectorAll(".filter-sector-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll(".filter-sector-btn").forEach(b => {
-            b.classList.remove("active", "bg-brand-600", "text-white", "shadow-sm");
-            b.classList.add("text-slate-600");
-          });
-          btn.classList.add("active", "bg-brand-600", "text-white", "shadow-sm");
-          btn.classList.remove("text-slate-600");
-          currentSector = btn.getAttribute("data-sector");
-          renderListings();
-        });
-      });
-
-      // Menu mobile
-      const mobBtn = document.getElementById("mobile-menu-btn");
-      const mobMenu = document.getElementById("mobile-menu");
-      if (mobBtn && mobMenu) {
-        mobBtn.addEventListener("click", () => mobMenu.classList.toggle("hidden"));
-        document.querySelectorAll(".mobile-nav-link").forEach(link => {
-          link.addEventListener("click", () => mobMenu.classList.add("hidden"));
-        });
-      }
-
-      // Favoris
-      document.getElementById("btn-open-favorites").addEventListener("click", () => toggleFavoritesDrawer(true));
-
-      // FAQ Accordéon
-      document.querySelectorAll(".faq-trigger").forEach(btn => {
-        btn.addEventListener("click", () => {
-          const content = btn.nextElementSibling;
-          const icon = btn.querySelector(".faq-icon");
-          const isOpen = !content.classList.contains("hidden");
-
-          document.querySelectorAll(".faq-content").forEach(c => c.classList.add("hidden"));
-          document.querySelectorAll(".faq-icon").forEach(i => i.classList.remove("rotate-180"));
-
-          if (!isOpen) {
-            content.classList.remove("hidden");
-            icon.classList.add("rotate-180");
-          }
-        });
-      });
-
-      // Formulaire unique
-      document.getElementById("unified-dossier-form").addEventListener("submit", handleUnifiedFormSubmit);
-
-      // Clavier (Échap + flèches dans la galerie)
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape") {
-          closeListingModal();
-          toggleFavoritesDrawer(false);
-        } else if (activeModalApartment) {
-          const photosVisible = !document.getElementById("modal-photos-view").classList.contains("hidden");
-          if (photosVisible && e.key === "ArrowLeft") stepModalPhoto(-1);
-          if (photosVisible && e.key === "ArrowRight") stepModalPhoto(1);
-        }
-      });
-    }
-
-    window.addEventListener("DOMContentLoaded", () => {
-      setDefaultMoveInDate();
-      setupEventListeners();
-      setLanguage(currentLang, false);
-      lucide.createIcons();
-    });
-  </script>
+  <script src="assets/app.js"></script>
 </body>
 </html>

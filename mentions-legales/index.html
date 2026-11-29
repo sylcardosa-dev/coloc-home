@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentions légales &amp; Confidentialité | Coloc &amp; Home</title>
+  <meta name="description" content="Mentions légales, informations éditeur (SIREN 840 967 632), hébergement Vercel et politique de protection des données personnelles (RGPD) du site Coloc &amp; Home." />
+  <link rel="canonical" href="https://www.coloc-home.fr/mentions-legales" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          colors: { brand: { 50:'#eef2ff',100:'#e0e7ff',200:'#c7d2fe',500:'#6366f1',600:'#4f46e5',700:'#4338ca',800:'#3730a3',900:'#312e81' } }
+        }
+      }
+    };
+    window.PAGE_I18N = {
+      fr: {
+        page_title: "Mentions légales & Confidentialité | Coloc & Home",
+        ml_eyebrow: "Informations réglementaires",
+        ml_title: "Mentions légales & politique de confidentialité",
+        ml_s1_t: "1. Éditeur du site",
+        ml_s1_p: "Le site <strong>www.coloc-home.fr</strong> présente des chambres en colocation meublée proposées en location directe par leur propriétaire bailleur : <strong>Aurélia Cardosa</strong> — Activité de location meublée (SIREN : <strong>840 967 632</strong>), secteur Lyon Métropole (Bron &amp; Saint-Priest, France).<br/>Contact : via le formulaire de candidature ou le bouton « Poser une question rapide » disponibles sur le site.",
+        ml_s2_t: "2. Hébergement",
+        ml_s2_p: "Le site est hébergé par <strong>Vercel Inc.</strong>, 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (<a href=\"https://vercel.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-brand-600 underline font-semibold\">vercel.com</a>). Le nom de domaine <strong>coloc-home.fr</strong> est enregistré auprès de Hostinger International Ltd.",
+        ml_s3_t: "3. Propriété intellectuelle",
+        ml_s3_p: "L'ensemble des textes, photographies et vidéos publiés sur ce site sont la propriété exclusive de l'éditeur. Toute reproduction ou diffusion sans autorisation préalable est interdite.",
+        ml_s4_t: "4. Protection des données personnelles (RGPD)",
+        ml_s4_p: "Les informations recueillies via les formulaires de contact et d'étude de dossier sont transmises via le prestataire technique <strong>Formspree</strong> et utilisées uniquement par le propriétaire pour répondre à vos questions, organiser une visite ou étudier votre dossier locatif. Elles ne sont jamais vendues ni cédées à des tiers.<br/>Les données des candidatures non retenues sont supprimées dans un délai maximal de 3 mois après le dernier échange. Conformément au RGPD et à la loi Informatique et Libertés, vous pouvez demander l'accès, la rectification ou la suppression de vos données à tout moment via le formulaire du site.",
+        ml_s5_t: "5. Cookies & stockage local",
+        ml_s5_p: "Ce site n'utilise <strong>aucun cookie publicitaire ni outil de pistage marketing</strong>. Seul le stockage local de votre navigateur (<code>localStorage</code>) est utilisé de façon strictement technique pour mémoriser votre préférence de langue (FR/EN) et vos logements favoris."
+      },
+      en: {
+        page_title: "Legal Notice & Privacy Policy | Coloc & Home",
+        ml_eyebrow: "Regulatory information",
+        ml_title: "Legal notice & privacy policy",
+        ml_s1_t: "1. Website publisher",
+        ml_s1_p: "The website <strong>www.coloc-home.fr</strong> presents furnished flatshare rooms rented directly by their private landlord: <strong>Aurélia Cardosa</strong> — Furnished rental activity (French SIREN: <strong>840 967 632</strong>), Greater Lyon (Bron &amp; Saint-Priest, France).<br/>Contact: via the application form or the “Ask a quick question” button available on the website.",
+        ml_s2_t: "2. Hosting",
+        ml_s2_p: "This website is hosted by <strong>Vercel Inc.</strong>, 440 N Barranca Ave #4133, Covina, CA 91723, USA (<a href=\"https://vercel.com\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-brand-600 underline font-semibold\">vercel.com</a>). The domain name <strong>coloc-home.fr</strong> is registered with Hostinger International Ltd.",
+        ml_s3_t: "3. Intellectual property",
+        ml_s3_p: "All texts, photographs, and videos published on this website are the exclusive property of the publisher. Any reproduction or redistribution without prior permission is prohibited.",
+        ml_s4_t: "4. Personal data & GDPR",
+        ml_s4_p: "Information submitted through the quick-question and rental application forms is routed via <strong>Formspree</strong> and used strictly by the landlord to answer your inquiry, arrange a viewing, or review your rental application. It is never sold or shared with third parties.<br/>Data from unsuccessful applications is deleted within a maximum of 3 months after the last exchange. Under the EU GDPR, you may request access, correction, or deletion of your data at any time via the website's contact form.",
+        ml_s5_t: "5. Cookies & local storage",
+        ml_s5_p: "This website uses <strong>zero advertising cookies or marketing trackers</strong>. Your browser's local storage (<code>localStorage</code>) is used solely for strictly technical preferences: remembering your chosen language (FR/EN) and saved favorite apartments."
+      }
+    };
+  </script>
+  <style>
+    .modal-backdrop-blur { backdrop-filter: blur(6px); background-color: rgba(15, 23, 42, 0.65); }
+  </style>
+</head>
+<body data-subpage="true" data-title-key="page_title" class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col selection:bg-brand-500 selection:text-white">
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-2">
+        <a href="/" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-brand-600 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-brand-500/25">
+            <i data-lucide="home" class="w-5 h-5 stroke-[2.2]"></i>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-extrabold text-xl sm:text-2xl tracking-tight text-slate-900 flex items-center gap-1">Coloc<span class="text-brand-600">&amp;</span>Home</span>
+            <span class="text-[10px] tracking-wider uppercase font-semibold text-slate-400 -mt-1" data-i18n="logo_sub">Lyon • Métro D, Tram T2 &amp; T6</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-2.5">
+          <div role="radiogroup" aria-label="Langue / Language" class="inline-flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200/90 text-[11px] font-extrabold">
+            <button type="button" role="radio" aria-checked="true" data-lang="fr" onclick="setLanguage('fr')" class="lang-btn px-2.5 py-1.5 rounded-lg bg-white text-brand-700 shadow-sm transition cursor-pointer">FR</button>
+            <button type="button" role="radio" aria-checked="false" data-lang="en" onclick="setLanguage('en')" class="lang-btn px-2.5 py-1.5 rounded-lg text-slate-500 hover:text-slate-900 transition cursor-pointer">EN</button>
+          </div>
+          <a href="/" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition" data-i18n="back_home">← Tous les logements</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-4xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <div class="mb-10">
+      <span class="text-xs font-bold uppercase tracking-widest text-brand-600" data-i18n="ml_eyebrow">Informations réglementaires</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1" data-i18n="ml_title">Mentions légales &amp; politique de confidentialité</h1>
+    </div>
+
+    <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-sm space-y-8 text-sm text-slate-600 leading-relaxed">
+      <section class="space-y-2">
+        <h2 class="text-lg font-extrabold text-slate-900" data-i18n="ml_s1_t">1. Éditeur du site</h2>
+        <p data-i18n-html="ml_s1_p">
+          Le site <strong>www.coloc-home.fr</strong> présente des chambres en colocation meublée proposées en location directe par leur propriétaire bailleur : <strong>Aurélia Cardosa</strong> — Activité de location meublée (SIREN : <strong>840 967 632</strong>), secteur Lyon Métropole (Bron &amp; Saint-Priest, France).<br/>
+          Contact : via le formulaire de candidature ou le bouton « Poser une question rapide » disponibles sur le site.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-extrabold text-slate-900" data-i18n="ml_s2_t">2. Hébergement</h2>
+        <p data-i18n-html="ml_s2_p">
+          Le site est hébergé par <strong>Vercel Inc.</strong>, 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (<a href="https://vercel.com" target="_blank" rel="noopener noreferrer" class="text-brand-600 underline font-semibold">vercel.com</a>). Le nom de domaine <strong>coloc-home.fr</strong> est enregistré auprès de Hostinger International Ltd.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-extrabold text-slate-900" data-i18n="ml_s3_t">3. Propriété intellectuelle</h2>
+        <p data-i18n="ml_s3_p">
+          L'ensemble des textes, photographies et vidéos publiés sur ce site sont la propriété exclusive de l'éditeur. Toute reproduction ou diffusion sans autorisation préalable est interdite.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-extrabold text-slate-900" data-i18n="ml_s4_t">4. Protection des données personnelles (RGPD)</h2>
+        <p data-i18n-html="ml_s4_p">
+          Les informations recueillies via les formulaires de contact et d'étude de dossier sont transmises via le prestataire technique <strong>Formspree</strong> et utilisées uniquement par le propriétaire pour répondre à vos questions, organiser une visite ou étudier votre dossier locatif. Elles ne sont jamais vendues ni cédées à des tiers.<br/>
+          Les données des candidatures non retenues sont supprimées dans un délai maximal de 3 mois après le dernier échange. Conformément au RGPD et à la loi Informatique et Libertés, vous pouvez demander l'accès, la rectification ou la suppression de vos données à tout moment via le formulaire du site.
+        </p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-lg font-extrabold text-slate-900" data-i18n="ml_s5_t">5. Cookies &amp; stockage local</h2>
+        <p data-i18n-html="ml_s5_p">
+          Ce site n'utilise <strong>aucun cookie publicitaire ni outil de pistage marketing</strong>. Seul le stockage local de votre navigateur (<code>localStorage</code>) est utilisé de façon strictement technique pour mémoriser votre préférence de langue (FR/EN) et vos logements favoris.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 text-xs py-10 border-t border-slate-800 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <span data-i18n="footer_copy">© 2026 Coloc &amp; Home — Location directe propriétaire (Lyon Métropole).</span>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="/" class="hover:text-white transition" data-i18n="nav_listings">Nos Colocations</a>
+        <a href="/#candidater" class="hover:text-white transition" data-i18n="footer_apply">Déposer un dossier</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js"></script>
+</body>
+</html>
