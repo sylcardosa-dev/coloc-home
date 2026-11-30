@@ -52,7 +52,7 @@
           deposit: "800 €",
           badge: "1 chambre disponible",
           transportShort: "Au pied du Métro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
-          description: "Chambre meublée à louer au sein d'un appartement lumineux de 75 m² (3 colocataires maximum, 100 % femmes), géré directement par Aurélia sans aucun frais d'agence. Vrai salon spacieux et lumineux, espace nuit bien séparé pour le calme de chacune, et rencontre préalable organisée avec les colocataires avant tout engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
+          description: "Chambre meublée à louer au sein d'un appartement lumineux de 75 m² (3 colocataires maximum, 100 % femmes), géré directement par ses propriétaires sans aucun frais d'agence. Vrai salon spacieux et lumineux, espace nuit bien séparé pour le calme de chacune, et rencontre préalable organisée avec les colocataires avant tout engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
           transports: [
             "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence",
             "Bus C15 Express (accès direct Campus Lyon II Bron) & station de covoiturage",
@@ -89,7 +89,7 @@
           deposit: "€800",
           badge: "1 room available",
           transportShort: "Steps from Metro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
-          description: "Furnished bedroom in a bright 75 m² apartment (3 flatmates max, women-only), managed directly by Aurélia with €0 agency fees. Features a real sunlit living room, well-separated sleeping area for peace and quiet, and a personal meet-and-greet with current flatmates before committing. Bedroom includes a quality single bed, desk, storage, and private lock.",
+          description: "Furnished bedroom in a bright 75 m² apartment (3 flatmates max, women-only), managed directly by the owners with €0 agency fees. Features a real sunlit living room, well-separated sleeping area for peace and quiet, and a personal meet-and-greet with current flatmates before committing. Bedroom includes a quality single bed, desk, storage, and private lock.",
           transports: [
             "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep",
             "Bus C15 Express (direct to Lyon II Bron Campus) & carpool stop",
@@ -258,7 +258,7 @@
           deposit: "800 €",
           badge: "Complet • Liste d'attente",
           transportShort: "Même résidence que l'Appart 34 — Métro D, Tram T6 & Bus C15 Express",
-          description: "Appartement de 75 m² (configuration identique à l'Appart 34, 3 colocataires maximum, 100 % femmes) situé au pied du Métro D Mermoz-Pinel et du Tram T6. Grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit séparé et chambres fermant à clé. Actuellement complet : inscrivez-vous sur liste d'attente auprès d'Aurélia pour être prévenue en priorité dès qu'une chambre se libère (ou découvrez l'Appart 34 disponible immédiatement dans la même résidence).",
+          description: "Appartement de 75 m² (configuration identique à l'Appart 34, 3 colocataires maximum, 100 % femmes) situé au pied du Métro D Mermoz-Pinel et du Tram T6. Grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit séparé et chambres fermant à clé. Actuellement complet : inscrivez-vous sur liste d'attente pour être prévenue en priorité dès qu'une chambre se libère (ou découvrez l'Appart 34 disponible immédiatement dans la même résidence).",
           transports: [
             "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence",
             "Bus C15 Express (accès direct Campus Lyon II Bron) & station de covoiturage",
@@ -295,7 +295,7 @@
           deposit: "€800",
           badge: "Full • Waitlist",
           transportShort: "Same residence as Flat 34 — Metro D, Tram T6 & Bus C15 Express",
-          description: "Bright 75 m² apartment (identical layout to Flat 34, 3 flatmates max, women-only) steps from Metro D Mermoz-Pinel and Tram T6. Large sunlit living room with glass partition, modern equipped kitchen, separated sleeping area, and lockable bedrooms. Currently full: join Aurélia's priority waitlist to be notified first when a room opens up (or explore Flat 34 available right now in the same building).",
+          description: "Bright 75 m² apartment (identical layout to Flat 34, 3 flatmates max, women-only) steps from Metro D Mermoz-Pinel and Tram T6. Large sunlit living room with glass partition, modern equipped kitchen, separated sleeping area, and lockable bedrooms. Currently full: join our priority waitlist to be notified first when a room opens up (or explore Flat 34 available right now in the same building).",
           transports: [
             "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep",
             "Bus C15 Express (direct to Lyon II Bron Campus) & carpool stop",
@@ -338,7 +338,7 @@
     fr: {
       // Global nav & header
       top_badge: "3 chambres disponibles",
-      top_text: "Colocations 100 % femmes à Bron (Métro D) et Saint-Priest (Tram T2) — Gestion directe par Aurélia, 0 € frais d'agence.",
+      top_text: "Colocations 100 % femmes à Bron (Métro D) et Saint-Priest (Tram T2) — Location directe propriétaire, 0 € frais d'agence.",
       logo_sub: "Lyon • Métro D, Tram T2 & T6",
       nav_listings: "Nos Colocations",
       nav_accompagnement: "Accompagnement",
@@ -349,9 +349,9 @@
       nav_apply: "Candidater",
       // Home Hero
       home_title: "Coloc & Home | Colocations meublées 100 % femmes à Lyon — Bron Métro D & Saint-Priest Tram T2",
-      hero_pill: "Colocations à taille humaine (3 max) • Gestion directe par Aurélia",
+      hero_pill: "Colocations à taille humaine (3 max) • Location directe propriétaire",
       hero_title: 'Votre chambre meublée à <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, avec un vrai accompagnement.',
-      hero_subtitle: "Appartements lumineux de <strong>3 colocataires maximum</strong> avec un <strong>vrai salon</strong>, au pied du <strong>Métro D Mermoz-Pinel (Bron)</strong> et du <strong>Tram T2 (Saint-Priest)</strong>. Gestion directe propriétaire (Aurélia, 0 € de frais d'agence), rencontre avec les colocataires avant engagement, et <strong>bail individuel sans solidarité ni durée minimum de 12 mois</strong>.",
+      hero_subtitle: "Appartements lumineux de <strong>3 colocataires maximum</strong> avec un <strong>vrai salon</strong>, au pied du <strong>Métro D Mermoz-Pinel (Bron)</strong> et du <strong>Tram T2 (Saint-Priest)</strong>. Gestion directe par vos propriétaires (0 € de frais d'agence), rencontre avec les colocataires avant engagement, et <strong>bail individuel sans solidarité ni durée minimum de 12 mois</strong>.",
       hero_cta_apply: "Déposer mon dossier",
       hero_cta_question: "Poser une question rapide",
       filter_all: "Tous les logements (3)",
@@ -360,7 +360,7 @@
       trust_max3: "3 colocataires max • Vrai salon",
       trust_lease: "Bail individuel sans solidarité ni durée min.",
       trust_meet: "Rencontre colocataires avant engagement",
-      trust_owner: "Direct propriétaire (Aurélia) • 0 € frais",
+      trust_owner: "Direct propriétaire • 0 € frais d'agence",
       // Listings section
       listings_eyebrow: "Nos 3 appartements",
       listings_title: "Découvrez nos colocations au pied du Métro et du Tram",
@@ -368,31 +368,31 @@
       // Accompagnement 4 steps
       acc_eyebrow: "Accompagnement humain & sur-mesure",
       acc_title: "Bien plus qu'une chambre : une colocation sereine dès le premier échange",
-      acc_sub: "Parce qu'une colocation réussie repose avant tout sur la bonne entente, Aurélia vous accompagne personnellement à chaque étape.",
+      acc_sub: "Parce qu'une colocation réussie repose avant tout sur la bonne entente, nous vous accompagnons personnellement à chaque étape.",
       acc1_title: "1. Échange préalable personnalisé",
       acc1_desc: "Avant toute démarche lourde, nous échangeons simplement sur vos études ou votre travail, vos horaires et l'ambiance que vous recherchez.",
       acc2_title: "2. Rencontre avec les colocataires",
       acc2_desc: "Nous organisons une visite sur place ou un appel visio avec les colocataires déjà installées pour valider le feeling avant tout engagement.",
       acc3_title: "3. Aide administrative concrète",
-      acc3_desc: "Besoin d'un coup de main pour votre dossier CAF/APL, votre bail individuel ou GarantMe / SmartGarant ? Aurélia vous guide pas à pas.",
-      acc4_title: "4. Propriétaire locale & réactive",
-      acc4_desc: "Pas de plateforme anonyme ni d'agence injoignable : Aurélia vit sur place et reste votre interlocutrice unique tout au long de votre séjour.",
-      // Owner Aurélia + Parents & Garants
-      owner_badge: "Votre propriétaire",
-      owner_title: "Bonjour, moi c'est Aurélia",
-      owner_p1: "Propriétaire locale de ces 3 appartements à Bron et Saint-Priest, je gère moi-même chaque colocation avec une priorité simple : offrir un cadre lumineux, calme et bien entretenu où l'on se sent vraiment chez soi.",
-      owner_p2: "J'ai volontairement conservé de vrais salons conviviaux et limité chaque appartement à 3 colocataires pour préserver l'équilibre de vie. Aucun frais d'agence, des réponses rapides et un suivi humain du premier message jusqu'à votre départ.",
+      acc3_desc: "Besoin d'un coup de main pour votre dossier CAF/APL, votre bail individuel ou GarantMe / SmartGarant ? Nous vous guidons pas à pas.",
+      acc4_title: "4. Propriétaires locaux & réactifs",
+      acc4_desc: "Pas de plateforme anonyme ni d'agence injoignable : nous habitons sur place et restons vos interlocuteurs directs tout au long de votre séjour.",
+      // Vos propriétaires + Parents & Garants
+      owner_badge: "Vos propriétaires",
+      owner_title: "Une gestion directe, locale et familiale",
+      owner_p1: "Propriétaires locaux de ces 3 appartements à Bron et Saint-Priest, nous gérons nous-mêmes chaque colocation (Aurélia assure notamment le suivi des échanges et des visites) avec une priorité simple : offrir un cadre lumineux, calme et bien entretenu où l'on se sent vraiment chez soi.",
+      owner_p2: "Nous avons volontairement conservé de vrais salons conviviaux et limité chaque appartement à 3 colocataires pour préserver l'équilibre de vie. Aucun frais d'agence, des réponses rapides et un suivi humain du premier message jusqu'à votre départ.",
       owner_tag1: "0 € de frais d'agence",
       owner_tag2: "Réponse rapide & directe",
-      owner_tag3: "Interlocutrice unique",
+      owner_tag3: "Gestion familiale locale",
       parents_badge: "Parents & Garants",
       parents_title: "Un cadre clair et rassurant pour les familles",
       parents_intro: "Vous accompagnez votre fille dans sa recherche de logement à Lyon ? Tout est pensé pour votre tranquillité d'esprit :",
       par1: "<strong>Bail individuel sans clause de solidarité</strong> : votre engagement ne porte jamais sur le loyer des autres colocataires.",
       par2: "<strong>Souplesse réelle</strong> : aucune durée minimale imposée de 12 mois, préavis légal meublé de 1 mois seulement.",
       par3: "<strong>Budget maîtrisé et transparent</strong> : 460 €/mois incluant chauffage, eau et électricité (gaz compris à Bron), 0 € de frais d'agence et éligible APL.",
-      par4: "<strong>Interlocutrice directe</strong> : Aurélia répond volontiers aux questions des parents avant la visite ou la signature.",
-      parents_cta: "Poser une question à Aurélia",
+      par4: "<strong>Interlocuteurs directs</strong> : nous répondons volontiers aux questions des parents avant la visite ou la signature.",
+      parents_cta: "Nous poser une question",
       // FAQ
       faq_eyebrow: "Questions fréquentes",
       faq_title: "Tout ce qu'il faut savoir avant de candidater",
@@ -403,13 +403,13 @@
       faq3_q: "Que comprennent les 460 € charges comprises ? Et pour Internet ?",
       faq3_a: "Les 460 €/mois incluent votre loyer ainsi que les charges essentielles : <strong>chauffage, eau et électricité</strong> (plus le gaz à Bron — détail Bron : 400 € + 60 € de charges). Pour garder un loyer accessible, l'abonnement fibre/box est géré et partagé librement entre les 3 colocataires (quelques euros par mois chacune).",
       faq4_q: "Puis-je rencontrer les colocataires déjà présentes avant de m'engager ?",
-      faq4_a: "<strong>Oui, c'est même au cœur de notre fonctionnement !</strong> Avant toute signature, Aurélia organise une visite sur place ou un échange en visio avec les colocataires en place pour vous assurer que l'ambiance et le rythme de vie vous correspondent.",
+      faq4_a: "<strong>Oui, c'est même au cœur de notre fonctionnement !</strong> Avant toute signature, nous organisons une visite sur place ou un échange en visio avec les colocataires en place pour vous assurer que l'ambiance et le rythme de vie vous correspondent.",
       faq5_q: "Comment transmettre mon dossier ou simplement poser une question ?",
       faq5_a: 'Pour une simple question, cliquez sur <strong>« Poser une question rapide »</strong>. Pour candidater, utilisez le formulaire ci-dessous : nous vous conseillons le service public gratuit <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (pièces vérifiées et filigranées) ou l\'envoi de vos justificatifs par email dès notre premier échange.',
       // Form section
       form_badge: "Candidature & Dossier",
       form_title: "Déposez votre dossier ou demandez une visite",
-      form_intro: "Une simple question ? Utilisez le bouton « Poser une question rapide ». Prête à candidater ou à visiter ? Remplissez ce formulaire avec une courte présentation : Aurélia vous répond personnellement.",
+      form_intro: "Une simple question ? Utilisez le bouton « Poser une question rapide ». Prête à candidater ou à visiter ? Remplissez ce formulaire avec une courte présentation : nous vous répondons personnellement.",
       df_title: "Transmission sécurisée via DossierFacile",
       df_sub: "Service public gratuit — recommandé",
       df_desc: "Pour protéger vos justificatifs, nous vous recommandons <strong>DossierFacile</strong> : l'État vérifie et filigrane vos pièces gratuitement, puis crée un lien sécurisé à coller ci-contre.",
@@ -419,7 +419,7 @@
       doc_2: "Justificatif de situation (carte étudiante / certificat de scolarité, contrat de travail ou convention de stage)",
       doc_3: "Garant : <strong>garant physique</strong> (pièce d'identité + 3 derniers bulletins de salaire + avis d'imposition) ou attestation <strong>GarantMe</strong> / <strong>SmartGarant</strong>",
       success_title: "Votre demande a bien été transmise !",
-      success_default: "Merci pour votre message. Aurélia étudie votre demande et revient vers vous rapidement.",
+      success_default: "Merci pour votre message. Nous étudions votre demande et revenons vers vous rapidement.",
       success_another: "Envoyer une autre demande",
       lbl_apartment: "Logement souhaité *",
       opt_apt34: "Bron Mermoz-Pinel — Appart 34 (1 ch. dispo)",
@@ -448,7 +448,7 @@
       opt_st_other: "Autre situation",
       lbl_guarantor: "Garant envisagé *",
       opt_g_phys: "Garant physique (parents / proche)",
-      opt_g_other: "Autre / À discuter avec Aurélia",
+      opt_g_other: "Autre / À discuter ensemble",
       lbl_source: "Comment avez-vous connu Coloc & Home ?",
       opt_src_choose: "Sélectionner une option...",
       opt_src_lbc: "Leboncoin",
@@ -461,16 +461,16 @@
       chk_docs_ready: "Je n'ai pas encore de lien DossierFacile, mais mes pièces justificatives sont prêtes à être transmises par email dès notre échange.",
       lbl_message: "Courte présentation de votre profil *",
       chk_rules: "Je confirme avoir noté qu'il s'agit de <strong>colocations 100 % femmes</strong> (logements non-fumeurs, sans animaux).",
-      btn_submit: "Envoyer mon dossier à Aurélia",
+      btn_submit: "Envoyer mon dossier pour étude",
       btn_sending: "Envoi en cours...",
       form_privacy: "Vos informations servent uniquement à l'étude de votre demande et ne sont jamais partagées à des tiers.",
       ph_firstname: "Camille",
       ph_lastname: "Martin",
       ph_email: "camille.martin@exemple.fr",
       ph_phone: "06 12 34 56 78",
-      ph_message: "Bonjour Aurélia, je m'appelle..., je suis étudiante / salariée à..., je recherche une colocation calme et conviviale à partir du...",
+      ph_message: "Bonjour, je m'appelle..., je suis étudiante / salariée à..., je recherche une colocation calme et conviviale à partir du...",
       // Footer
-      footer_desc: "Colocations meublées 100 % femmes (3 colocataires max) à Lyon Métropole : Bron (Métro D Mermoz-Pinel & Tram T6) et Saint-Priest (Tram T2 Hôtel de Ville). Gestion directe propriétaire par Aurélia, 0 € de frais d'agence.",
+      footer_desc: "Colocations meublées 100 % femmes (3 colocataires max) à Lyon Métropole : Bron (Métro D Mermoz-Pinel & Tram T6) et Saint-Priest (Tram T2 Hôtel de Ville). Gestion directe par vos propriétaires, 0 € de frais d'agence.",
       footer_apts: "Nos appartements",
       footer_apt34: "Bron Mermoz-Pinel — Appart 34",
       footer_sp: "Saint-Priest — Tram T2",
@@ -482,16 +482,16 @@
       footer_legal: "Mentions légales",
       footer_copy: "© 2026 Coloc & Home — Location directe propriétaire (Lyon Métropole).",
       // Quick Question Modal
-      qq_title: "Poser une question rapide à Aurélia",
-      qq_sub: "Une question sur un appartement, les transports, les garanties ou les dates ? Réponse rapide par email.",
+      qq_title: "Poser une question rapide",
+      qq_sub: "Une question sur un appartement, les transports, les garanties ou les dates ? Nous vous répondons rapidement par email.",
       qq_apt_lbl: "Appartement concerné (facultatif)",
       qq_name_lbl: "Votre prénom *",
       qq_email_lbl: "Votre email *",
       qq_msg_lbl: "Votre question *",
-      qq_msg_ph: "Bonjour Aurélia, j'aimerais savoir si...",
+      qq_msg_ph: "Bonjour, j'aimerais savoir si...",
       qq_send: "Envoyer ma question",
       qq_success_title: "Question envoyée !",
-      qq_success_desc: "Merci ! Aurélia a bien reçu votre question et vous répondra rapidement par email.",
+      qq_success_desc: "Merci ! Nous avons bien reçu votre question et vous répondrons rapidement par email.",
       qq_close: "Fermer",
       // Dedicated apartment page labels
       back_home: "← Tous les logements",
@@ -509,11 +509,11 @@
       card_flex: "Bail individuel sans solidarité ni durée min. de 12 mois",
       card_rules_title: "Conditions & garanties",
       card_cta_title: "Intéressée par cet appartement ?",
-      card_cta_desc: "Échangez avec Aurélia, rencontrez les colocataires et déposez votre dossier sans frais d'agence.",
+      card_cta_desc: "Échangez directement avec nous, rencontrez les colocataires et déposez votre dossier sans frais d'agence.",
       card_cta_apply: "Déposer mon dossier pour ce bien",
       card_cta_wait: "M'inscrire en liste d'attente",
       card_cta_question: "Poser une question rapide",
-      card_footer_note: "Gestion directe propriétaire (Aurélia)",
+      card_footer_note: "Gestion directe propriétaire",
       // Cards & Favorites
       ui_women_only: "100 % femmes",
       ui_photos_video: "photos + vidéo",
@@ -539,11 +539,11 @@
       ui_err_generic: "Une erreur est survenue lors de l'envoi. Veuillez vérifier vos champs et réessayer.",
       ui_err_network: "Impossible d'envoyer le formulaire (problème de connexion). Veuillez réessayer.",
       ui_count: (apts, rooms) => `${apts} appartement${apts > 1 ? "s" : ""} • ${rooms} chambre${rooms > 1 ? "s" : ""} libre${rooms > 1 ? "s" : ""}`,
-      ui_success_msg: (prenom, apt) => `Merci ${prenom || ""} ! Votre dossier pour « ${apt} » a bien été transmis à Aurélia. Elle reviendra vers vous rapidement.`
+      ui_success_msg: (prenom, apt) => `Merci ${prenom || ""} ! Votre dossier pour « ${apt} » a bien été transmis. Nous reviendrons vers vous rapidement.`
     },
     en: {
       top_badge: "3 rooms available now",
-      top_text: "Women-only flatshares in Bron (Metro D) & Saint-Priest (Tram T2) — Managed directly by Aurélia, €0 agency fees.",
+      top_text: "Women-only flatshares in Bron (Metro D) & Saint-Priest (Tram T2) — Direct from owners, €0 agency fees.",
       logo_sub: "Lyon • Metro D, Tram T2 & T6",
       nav_listings: "Our Flatshares",
       nav_accompagnement: "Personal Support",
@@ -554,9 +554,9 @@
       nav_apply: "Apply",
       // Home Hero
       home_title: "Coloc & Home | Furnished Women-Only Flatshares in Lyon — Bron Metro D & Saint-Priest Tram T2",
-      hero_pill: "Human-scale flatshares (3 max) • Managed directly by Aurélia",
+      hero_pill: "Human-scale flatshares (3 max) • Direct from owners",
       hero_title: 'Your furnished room in <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, with personal support.',
-      hero_subtitle: "Bright apartments for <strong>3 flatmates max</strong> with a <strong>real living room</strong>, right by <strong>Metro D Mermoz-Pinel (Bron)</strong> and <strong>Tram T2 (Saint-Priest)</strong>. Managed directly by the owner (Aurélia, €0 agency fees), personal introduction to flatmates before committing, and <strong>individual non-joint lease with no 12-month minimum</strong>.",
+      hero_subtitle: "Bright apartments for <strong>3 flatmates max</strong> with a <strong>real living room</strong>, right by <strong>Metro D Mermoz-Pinel (Bron)</strong> and <strong>Tram T2 (Saint-Priest)</strong>. Managed directly by the owners (€0 agency fees), personal introduction to flatmates before committing, and <strong>individual non-joint lease with no 12-month minimum</strong>.",
       hero_cta_apply: "Submit my application",
       hero_cta_question: "Ask a quick question",
       filter_all: "All apartments (3)",
@@ -565,7 +565,7 @@
       trust_max3: "3 flatmates max • Real living room",
       trust_lease: "Individual lease, no joint liability or 12-mo min.",
       trust_meet: "Meet flatmates before committing",
-      trust_owner: "Direct landlord (Aurélia) • €0 fees",
+      trust_owner: "Direct from owners • €0 agency fees",
       // Listings section
       listings_eyebrow: "Our 3 apartments",
       listings_title: "Discover our shared flats right by the Metro & Tram",
@@ -573,31 +573,31 @@
       // Accompagnement 4 steps
       acc_eyebrow: "Human & tailored support",
       acc_title: "More than a room: a peaceful flatshare from the very first chat",
-      acc_sub: "Because a great flatshare starts with great harmony, Aurélia guides you personally every step of the way.",
+      acc_sub: "Because a great flatshare starts with great harmony, we guide you personally every step of the way.",
       acc1_title: "1. Personal initial chat",
       acc1_desc: "Before heavy paperwork, we chat simply about your studies or work, your daily rhythm, and the flatshare atmosphere you're looking for.",
       acc2_title: "2. Meet your future flatmates",
       acc2_desc: "We arrange an in-person viewing or video call with the flatmates already living there so everyone feels confident before committing.",
       acc3_title: "3. Hands-on admin guidance",
-      acc3_desc: "Need help navigating French CAF/APL housing aid, your individual lease, or GarantMe / SmartGarant? Aurélia walks you through it.",
-      acc4_title: "4. Local, responsive landlord",
-      acc4_desc: "No faceless agency or call center: Aurélia lives locally and remains your single, reliable point of contact throughout your stay.",
-      // Owner Aurélia + Parents & Garants
-      owner_badge: "Your landlord",
-      owner_title: "Hi, I'm Aurélia",
-      owner_p1: "As the local owner of these 3 apartments in Bron and Saint-Priest, I manage every flatshare myself with one clear goal: providing a bright, calm, well-kept home where you truly feel settled.",
-      owner_p2: "I intentionally kept real shared living rooms and capped each apartment at 3 flatmates for a harmonious everyday life. Zero agency fees, prompt replies, and genuine human care from day one.",
+      acc3_desc: "Need help navigating French CAF/APL housing aid, your individual lease, or GarantMe / SmartGarant? We walk you through it step by step.",
+      acc4_title: "4. Local, responsive owners",
+      acc4_desc: "No faceless agency or call center: we live locally and remain your direct, reliable contacts throughout your stay.",
+      // Your landlords + Parents & Garants
+      owner_badge: "Your landlords",
+      owner_title: "Direct, local & family-run management",
+      owner_p1: "As the local owners of these 3 apartments in Bron and Saint-Priest, we manage every flatshare ourselves (with Aurélia notably handling viewings and day-to-day exchanges) with one clear goal: providing a bright, calm, well-kept home where you truly feel settled.",
+      owner_p2: "We intentionally kept real shared living rooms and capped each apartment at 3 flatmates for a harmonious everyday life. Zero agency fees, prompt replies, and genuine human care from day one.",
       owner_tag1: "€0 agency fees",
       owner_tag2: "Fast, direct replies",
-      owner_tag3: "Single local contact",
+      owner_tag3: "Local family management",
       parents_badge: "Parents & Guarantors",
       parents_title: "A clear, reassuring framework for families",
       parents_intro: "Helping your daughter find safe housing in Lyon? Everything is set up for your peace of mind:",
       par1: "<strong>Individual lease with zero joint liability</strong>: your guarantee never covers another flatmate's rent.",
       par2: "<strong>Genuine flexibility</strong>: no mandatory 12-month lock-in, and just a 1-month legal furnished notice period.",
       par3: "<strong>Clear, predictable budget</strong>: €460/month including heating, water & electricity (plus gas in Bron), €0 agency fees, CAF/APL eligible.",
-      par4: "<strong>Direct human contact</strong>: Aurélia gladly answers parents' questions before any viewing or contract signing.",
-      parents_cta: "Ask Aurélia a question",
+      par4: "<strong>Direct human contact</strong>: we gladly answer parents' questions before any viewing or contract signing.",
+      parents_cta: "Ask us a question",
       // FAQ
       faq_eyebrow: "Frequently Asked Questions",
       faq_title: "Everything you need to know before applying",
@@ -608,13 +608,13 @@
       faq3_q: "What is included in the €460 rent? How does Internet work?",
       faq3_a: "The €460 monthly total includes rent plus essential utilities: <strong>heating, water, and electricity</strong> (plus gas in Bron — Bron breakdown: €400 + €60 charges). To keep rent affordable, high-speed Internet is managed and split freely among the 3 flatmates (just a few euros each per month).",
       faq4_q: "Can I meet the current flatmates before committing?",
-      faq4_a: "<strong>Yes—it's a core part of how we do things!</strong> Before signing anything, Aurélia arranges an in-person visit or video call with the current flatmates so you can make sure the vibe and lifestyle are a great match.",
+      faq4_a: "<strong>Yes—it's a core part of how we do things!</strong> Before signing anything, we arrange an in-person visit or video call with the current flatmates so you can make sure the vibe and lifestyle are a great match.",
       faq5_q: "How do I send my application or ask a quick question?",
       faq5_a: 'For a quick question, click <strong>“Ask a quick question”</strong>. To apply, fill out the form below: we recommend the free French government service <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (verified, watermarked files), or you can email your documents after our first exchange.',
       // Form section
       form_badge: "Application & File Review",
       form_title: "Submit your application or request a viewing",
-      form_intro: "Just have a question? Click “Ask a quick question”. Ready to apply or visit? Fill out this form with a short introduction and Aurélia will reply personally.",
+      form_intro: "Just have a question? Click “Ask a quick question”. Ready to apply or visit? Fill out this form with a short introduction and we will reply personally.",
       df_title: "Secure document sharing via DossierFacile",
       df_sub: "Free government service — recommended",
       df_desc: "To keep your documents protected, we recommend <strong>DossierFacile</strong>: the French State verifies and watermarks your file for free and generates a secure link to paste here.",
@@ -624,7 +624,7 @@
       doc_2: "Proof of status (student ID / enrollment letter, employment contract, or internship agreement)",
       doc_3: "Guarantor: <strong>personal guarantor</strong> (ID + last 3 payslips + tax notice) or <strong>GarantMe</strong> / <strong>SmartGarant</strong> certificate",
       success_title: "Your application has been sent!",
-      success_default: "Thank you for your message. Aurélia is reviewing your request and will get back to you shortly.",
+      success_default: "Thank you for your message. We are reviewing your request and will get back to you shortly.",
       success_another: "Send another inquiry",
       lbl_apartment: "Preferred apartment *",
       opt_apt34: "Bron Mermoz-Pinel — Flat 34 (1 room available)",
@@ -653,7 +653,7 @@
       opt_st_other: "Other",
       lbl_guarantor: "Planned guarantor *",
       opt_g_phys: "Personal guarantor (parents / relative)",
-      opt_g_other: "Other / To discuss with Aurélia",
+      opt_g_other: "Other / To discuss together",
       lbl_source: "How did you hear about Coloc & Home?",
       opt_src_choose: "Select an option...",
       opt_src_lbc: "Leboncoin",
@@ -666,16 +666,16 @@
       chk_docs_ready: "I don't have a DossierFacile link yet, but my supporting documents are ready to send by email after our first chat.",
       lbl_message: "Short introduction about yourself *",
       chk_rules: "I confirm I have noted these are <strong>women-only flatshares</strong> (non-smoking, no pets).",
-      btn_submit: "Send my application to Aurélia",
+      btn_submit: "Send my application for review",
       btn_sending: "Sending...",
       form_privacy: "Your information is used strictly to review your request and is never shared with third parties.",
       ph_firstname: "Emma",
       ph_lastname: "Smith",
       ph_email: "emma.smith@example.com",
       ph_phone: "+33 6 12 34 56 78",
-      ph_message: "Hi Aurélia, my name is..., I'm a student / young professional at..., and I'm looking for a calm, friendly shared flat starting from...",
+      ph_message: "Hello, my name is..., I'm a student / young professional at..., and I'm looking for a calm, friendly shared flat starting from...",
       // Footer
-      footer_desc: "Furnished women-only flatshares (3 flatmates max) in Greater Lyon: Bron (Metro D Mermoz-Pinel & Tram T6) and Saint-Priest (Tram T2 Hôtel de Ville). Managed directly by Aurélia, €0 agency fees.",
+      footer_desc: "Furnished women-only flatshares (3 flatmates max) in Greater Lyon: Bron (Metro D Mermoz-Pinel & Tram T6) and Saint-Priest (Tram T2 Hôtel de Ville). Managed directly by the owners, €0 agency fees.",
       footer_apts: "Our apartments",
       footer_apt34: "Bron Mermoz-Pinel — Flat 34",
       footer_sp: "Saint-Priest — Tram T2",
@@ -687,16 +687,16 @@
       footer_legal: "Legal notice",
       footer_copy: "© 2026 Coloc & Home — Direct private landlord (Greater Lyon).",
       // Quick Question Modal
-      qq_title: "Ask Aurélia a quick question",
-      qq_sub: "Have a question about an apartment, public transit, guarantors, or dates? Quick reply by email.",
+      qq_title: "Ask a quick question",
+      qq_sub: "Have a question about an apartment, public transit, guarantors, or dates? We will reply quickly by email.",
       qq_apt_lbl: "Apartment (optional)",
       qq_name_lbl: "Your first name *",
       qq_email_lbl: "Your email *",
       qq_msg_lbl: "Your question *",
-      qq_msg_ph: "Hi Aurélia, I wanted to ask whether...",
+      qq_msg_ph: "Hello, I wanted to ask whether...",
       qq_send: "Send my question",
       qq_success_title: "Question sent!",
-      qq_success_desc: "Thank you! Aurélia received your question and will reply shortly by email.",
+      qq_success_desc: "Thank you! We received your question and will reply shortly by email.",
       qq_close: "Close",
       // Dedicated apartment page labels
       back_home: "← All apartments",
@@ -714,11 +714,11 @@
       card_flex: "Individual lease — no joint liability, no 12-month minimum",
       card_rules_title: "Conditions & guarantors",
       card_cta_title: "Interested in this apartment?",
-      card_cta_desc: "Chat with Aurélia, meet the flatmates, and submit your application with €0 agency fees.",
+      card_cta_desc: "Chat directly with us, meet the flatmates, and submit your application with €0 agency fees.",
       card_cta_apply: "Apply for this apartment",
       card_cta_wait: "Join the waitlist",
       card_cta_question: "Ask a quick question",
-      card_footer_note: "Managed directly by Aurélia",
+      card_footer_note: "Managed directly by the owners",
       // Cards & Favorites
       ui_women_only: "Women-only",
       ui_photos_video: "photos + video",
@@ -744,7 +744,7 @@
       ui_err_generic: "An error occurred while sending your request. Please check your entries and try again.",
       ui_err_network: "Could not submit the form (connection error). Please try again.",
       ui_count: (apts, rooms) => `${apts} apartment${apts > 1 ? "s" : ""} • ${rooms} available room${rooms > 1 ? "s" : ""}`,
-      ui_success_msg: (prenom, apt) => `Thank you ${prenom || ""}! Your application for “${apt}” has been sent to Aurélia. She will get back to you shortly.`
+      ui_success_msg: (prenom, apt) => `Thank you ${prenom || ""}! Your application for “${apt}” has been sent. We will get back to you shortly.`
     }
   };
 
@@ -829,7 +829,7 @@
               <i data-lucide="check-circle-2" class="w-8 h-8"></i>
             </div>
             <h3 class="text-xl font-extrabold text-slate-900" data-i18n="qq_success_title">Question envoyée !</h3>
-            <p class="text-sm text-slate-600" data-i18n="qq_success_desc">Merci ! Aurélia a bien reçu votre question et vous répondra rapidement par email.</p>
+            <p class="text-sm text-slate-600" data-i18n="qq_success_desc">Merci ! Nous avons bien reçu votre question et vous répondrons rapidement par email.</p>
             <button type="button" onclick="closeQuickQuestionModal()" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-brand-600 text-white text-xs font-bold transition" data-i18n="qq_close">Fermer</button>
           </div>
 
@@ -839,8 +839,8 @@
                 <i data-lucide="message-circle-question" class="w-5 h-5"></i>
               </div>
               <div>
-                <h3 class="text-lg font-extrabold text-slate-900" data-i18n="qq_title">Poser une question rapide à Aurélia</h3>
-                <p class="text-xs text-slate-500" data-i18n="qq_sub">Une question sur un appartement, les transports, les garanties ou les dates ? Réponse rapide par email.</p>
+                <h3 class="text-lg font-extrabold text-slate-900" data-i18n="qq_title">Poser une question rapide</h3>
+                <p class="text-xs text-slate-500" data-i18n="qq_sub">Une question sur un appartement, les transports, les garanties ou les dates ? Nous vous répondons rapidement par email.</p>
               </div>
             </div>
 
@@ -872,7 +872,7 @@
 
               <div>
                 <label for="qq-msg" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="qq_msg_lbl">Votre question *</label>
-                <textarea id="qq-msg" name="question" rows="3" required placeholder="Bonjour Aurélia, j'aimerais savoir si..." data-i18n-placeholder="qq_msg_ph" class="w-full text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+                <textarea id="qq-msg" name="question" rows="3" required placeholder="Bonjour, j'aimerais savoir si..." data-i18n-placeholder="qq_msg_ph" class="w-full text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
               </div>
 
               <div id="qq-error" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-xs font-semibold"></div>
