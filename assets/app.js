@@ -334,6 +334,75 @@
     }
   ];
 
+  const MAP_LOCATIONS = {
+    bron: {
+      originQuery: "Métro Mermoz-Pinel, 69500 Bron, France",
+      embedUrl: "https://maps.google.com/maps?q=M%C3%A9tro%20Mermoz-Pinel,%2069500%20Bron,%20France&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      openUrl: "https://www.google.com/maps/search/?api=1&query=M%C3%A9tro%20Mermoz-Pinel,%2069500%20Bron,%20France",
+      i18n: {
+        fr: {
+          tabLabel: "Bron — Métro D & Tram T6",
+          badge: "À 100 m du Métro D (Mermoz-Pinel) & Tram T6",
+          originDisplay: "Bron — Mermoz-Pinel (Apparts 34 & 20)",
+          subtitle: "Au pied de la station Mermoz-Pinel (Métro D direct vers Bellecour / Grange Blanche, Tram T6 et Bus C15 Express).",
+          shortcuts: [
+            { label: "Campus Lyon II — Porte des Alpes", tag: "Bus C15 / Tram", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
+            { label: "Grange Blanche (Médecine / Hôpitaux Est)", tag: "Métro D • 2 arrêts", dest: "Grange Blanche, Lyon" },
+            { label: "Université Lyon III — Manufacture", tag: "Métro D direct", dest: "Université Jean Moulin Lyon 3 Manufacture des Tabacs, Lyon" },
+            { label: "Place Bellecour (Centre de Lyon)", tag: "Métro D direct", dest: "Place Bellecour, Lyon" },
+            { label: "Gare Lyon Part-Dieu", tag: "Transports TCL", dest: "Gare de Lyon Part-Dieu, Lyon" }
+          ]
+        },
+        en: {
+          tabLabel: "Bron — Metro D & Tram T6",
+          badge: "100 m from Metro D (Mermoz-Pinel) & Tram T6",
+          originDisplay: "Bron — Mermoz-Pinel (Flats 34 & 20)",
+          subtitle: "Steps from Mermoz-Pinel station (direct Metro D to Bellecour / Grange Blanche, Tram T6 & Bus C15 Express).",
+          shortcuts: [
+            { label: "Lyon II Campus — Porte des Alpes", tag: "Bus C15 / Tram", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
+            { label: "Grange Blanche (Medical / East Hospitals)", tag: "Metro D • 2 stops", dest: "Grange Blanche, Lyon" },
+            { label: "Lyon III University — Manufacture", tag: "Direct Metro D", dest: "Université Jean Moulin Lyon 3 Manufacture des Tabacs, Lyon" },
+            { label: "Place Bellecour (Lyon City Center)", tag: "Direct Metro D", dest: "Place Bellecour, Lyon" },
+            { label: "Lyon Part-Dieu Train Station", tag: "TCL Transit", dest: "Gare de Lyon Part-Dieu, Lyon" }
+          ]
+        }
+      }
+    },
+    "saint-priest": {
+      originQuery: "Place Molière, 69800 Saint-Priest, France",
+      embedUrl: "https://maps.google.com/maps?q=Place%20Moli%C3%A8re,%2069800%20Saint-Priest,%20France&t=&z=16&ie=UTF8&iwloc=&output=embed",
+      openUrl: "https://www.google.com/maps/search/?api=1&query=Place%20Moli%C3%A8re,%2069800%20Saint-Priest,%20France",
+      i18n: {
+        fr: {
+          tabLabel: "Saint-Priest — Tram T2",
+          badge: "À 100 m du Tram T2 (Saint-Priest Hôtel de Ville)",
+          originDisplay: "Saint-Priest — Place Molière (Hôtel de Ville)",
+          subtitle: "Au pied de l'arrêt Tram T2 Saint-Priest Hôtel de Ville : accès direct Parc Technologique, Campus Bron, Grange Blanche et Perrache.",
+          shortcuts: [
+            { label: "Parc Technologique Bron – St-Priest", tag: "Tram T2 • 10 min", dest: "Parc Technologique de Lyon, Saint-Priest" },
+            { label: "Campus Lyon II — Porte des Alpes", tag: "Tram T2 • 15 min", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
+            { label: "Grange Blanche (Médecine / Hôpitaux)", tag: "Tram T2 • 20 min", dest: "Grange Blanche, Lyon" },
+            { label: "Gare Lyon Perrache", tag: "Tram T2 direct • 40 min", dest: "Gare de Lyon Perrache, Lyon" },
+            { label: "Place Bellecour (Centre de Lyon)", tag: "Transports TCL", dest: "Place Bellecour, Lyon" }
+          ]
+        },
+        en: {
+          tabLabel: "Saint-Priest — Tram T2",
+          badge: "100 m from Tram T2 (Saint-Priest Hôtel de Ville)",
+          originDisplay: "Saint-Priest — Place Molière (Hôtel de Ville)",
+          subtitle: "Right at Tram T2 Saint-Priest Hôtel de Ville stop: direct access to Tech Park, Bron Campus, Grange Blanche & Perrache.",
+          shortcuts: [
+            { label: "Bron – St-Priest Technology Park", tag: "Tram T2 • 10 min", dest: "Parc Technologique de Lyon, Saint-Priest" },
+            { label: "Lyon II Campus — Porte des Alpes", tag: "Tram T2 • 15 min", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
+            { label: "Grange Blanche (Medical / Hospitals)", tag: "Tram T2 • 20 min", dest: "Grange Blanche, Lyon" },
+            { label: "Lyon Perrache Train Station", tag: "Direct Tram T2 • 40 min", dest: "Gare de Lyon Perrache, Lyon" },
+            { label: "Place Bellecour (Lyon City Center)", tag: "TCL Transit", dest: "Place Bellecour, Lyon" }
+          ]
+        }
+      }
+    }
+  };
+
   const I18N = {
     fr: {
       // Global nav & header
@@ -341,6 +410,7 @@
       top_text: "Colocations 100 % femmes à Bron (Métro D) et Saint-Priest (Tram T2) — Location directe propriétaire, 0 € frais d'agence.",
       logo_sub: "Lyon • Métro D, Tram T2 & T6",
       nav_listings: "Nos Colocations",
+      nav_map: "Carte & Transports",
       nav_accompagnement: "Accompagnement",
       nav_parents: "Parents & Garants",
       nav_faq: "FAQ",
@@ -539,13 +609,31 @@
       ui_err_generic: "Une erreur est survenue lors de l'envoi. Veuillez vérifier vos champs et réessayer.",
       ui_err_network: "Impossible d'envoyer le formulaire (problème de connexion). Veuillez réessayer.",
       ui_count: (apts, rooms) => `${apts} appartement${apts > 1 ? "s" : ""} • ${rooms} chambre${rooms > 1 ? "s" : ""} libre${rooms > 1 ? "s" : ""}`,
-      ui_success_msg: (prenom, apt) => `Merci ${prenom || ""} ! Votre dossier pour « ${apt} » a bien été transmis. Nous reviendrons vers vous rapidement.`
+      ui_success_msg: (prenom, apt) => `Merci ${prenom || ""} ! Votre dossier pour « ${apt} » a bien été transmis. Nous reviendrons vers vous rapidement.`,
+      // Map & Route Calculator
+      map_eyebrow: "Localisation & Temps de trajet",
+      map_title: "À 100 mètres du Métro D et du Tramway",
+      map_sub: "Visualisez immédiatement la proximité des transports et calculez votre itinéraire réel vers votre campus ou lieu de travail.",
+      map_open_gmaps: "Ouvrir dans Google Maps",
+      map_calc_title: "Calculer votre itinéraire",
+      map_origin_lbl: "Départ depuis la colocation",
+      map_dest_lbl: "Votre destination (campus, hôpital, travail...)",
+      map_dest_ph: "Ex : Campus Lyon 2 Bron, Part-Dieu, Bellecour...",
+      map_mode_transit: "TCL",
+      map_mode_walk: "À pied",
+      map_mode_bike: "Vélo",
+      map_mode_car: "Voiture",
+      map_calc_btn: "Calculer le trajet sur Google Maps",
+      map_shortcuts_lbl: "Trajets fréquents en 1 clic (Google Maps TCL)",
+      map_privacy_note: "La carte est centrée sur l'arrêt à 100 m (l'adresse exacte est communiquée lors de la prise de visite).",
+      map_err_dest: "Saisissez une destination ou cliquez sur un trajet rapide ci-dessous."
     },
     en: {
       top_badge: "3 rooms available now",
       top_text: "Women-only flatshares in Bron (Metro D) & Saint-Priest (Tram T2) — Direct from owners, €0 agency fees.",
       logo_sub: "Lyon • Metro D, Tram T2 & T6",
       nav_listings: "Our Flatshares",
+      nav_map: "Map & Transit",
       nav_accompagnement: "Personal Support",
       nav_parents: "Parents & Guarantors",
       nav_faq: "FAQ",
@@ -744,12 +832,32 @@
       ui_err_generic: "An error occurred while sending your request. Please check your entries and try again.",
       ui_err_network: "Could not submit the form (connection error). Please try again.",
       ui_count: (apts, rooms) => `${apts} apartment${apts > 1 ? "s" : ""} • ${rooms} available room${rooms > 1 ? "s" : ""}`,
-      ui_success_msg: (prenom, apt) => `Thank you ${prenom || ""}! Your application for “${apt}” has been sent. We will get back to you shortly.`
+      ui_success_msg: (prenom, apt) => `Thank you ${prenom || ""}! Your application for “${apt}” has been sent. We will get back to you shortly.`,
+      // Map & Route Calculator
+      map_eyebrow: "Location & Commute Calculator",
+      map_title: "Just 100 meters from Metro D & Tramways",
+      map_sub: "See the exact transit proximity at a glance and calculate your live commute to your university or workplace.",
+      map_open_gmaps: "Open in Google Maps",
+      map_calc_title: "Calculate your commute",
+      map_origin_lbl: "Starting from the shared flat",
+      map_dest_lbl: "Your destination (campus, hospital, office...)",
+      map_dest_ph: "e.g., Lyon 2 Bron Campus, Part-Dieu, Bellecour...",
+      map_mode_transit: "Transit",
+      map_mode_walk: "Walk",
+      map_mode_bike: "Bike",
+      map_mode_car: "Drive",
+      map_calc_btn: "Calculate route on Google Maps",
+      map_shortcuts_lbl: "Popular commutes in 1 click (Google Maps Transit)",
+      map_privacy_note: "Map is centered on the transit stop 100 m away (exact building number shared when scheduling a visit).",
+      map_err_dest: "Please enter a destination or click a quick route below."
     }
   };
 
   let currentLang = "fr";
   let currentSector = "all";
+  let currentMapKey = "bron";
+  let currentTravelMode = "transit";
+  let lastLoadedMapKey = null;
   let favoritesList = [];
   let galleryApt = null;
   let galleryIndex = 0;
@@ -1016,6 +1124,7 @@
 
     renderHomeListings();
     renderApartmentPageDynamic();
+    renderMapWidget(false);
     updateFavoritesUI();
     adaptLocalFileLinks();
     lucide.createIcons();
@@ -1490,6 +1599,94 @@
     }, 3200);
   }
 
+  function selectMapLocation(key) {
+    if (!MAP_LOCATIONS[key]) return;
+    currentMapKey = key;
+    renderMapWidget(true);
+    lucide.createIcons();
+  }
+
+  function selectTravelMode(mode) {
+    currentTravelMode = mode;
+    document.querySelectorAll(".map-mode-btn").forEach(btn => {
+      const isActive = btn.getAttribute("data-mode") === mode;
+      btn.className = isActive
+        ? "map-mode-btn flex-1 py-2 px-2.5 rounded-xl text-xs font-bold bg-brand-600 text-white shadow-sm flex items-center justify-center gap-1.5 transition"
+        : "map-mode-btn flex-1 py-2 px-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1.5 transition";
+    });
+  }
+
+  function openGoogleMapsRoute(destOverride, modeOverride) {
+    const loc = MAP_LOCATIONS[currentMapKey] || MAP_LOCATIONS.bron;
+    const input = document.getElementById("map-dest-input");
+    const dest = (destOverride !== undefined ? destOverride : (input ? input.value.trim() : ""));
+    if (!dest) {
+      if (input) input.focus();
+      showToast(t("map_err_dest"), "neutral");
+      return;
+    }
+    const mode = modeOverride || currentTravelMode || "transit";
+    const url = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(loc.originQuery)}&destination=${encodeURIComponent(dest)}&travelmode=${encodeURIComponent(mode)}`;
+    window.open(url, "_blank", "noopener,noreferrer");
+  }
+
+  function renderMapWidget(forceIframeUpdate = false) {
+    const mapRoot = document.getElementById("map-widget-root");
+    if (!mapRoot) return;
+
+    const defaultKey = mapRoot.getAttribute("data-map-default");
+    if (defaultKey && MAP_LOCATIONS[defaultKey] && lastLoadedMapKey === null) {
+      currentMapKey = defaultKey;
+    }
+
+    const loc = MAP_LOCATIONS[currentMapKey] || MAP_LOCATIONS.bron;
+    const txt = loc.i18n[currentLang] || loc.i18n.fr;
+
+    // Update location switch tabs (on homepage)
+    document.querySelectorAll(".map-loc-tab").forEach(btn => {
+      const key = btn.getAttribute("data-map-loc");
+      const isActive = key === currentMapKey;
+      const tabTxt = (MAP_LOCATIONS[key].i18n[currentLang] || MAP_LOCATIONS[key].i18n.fr).tabLabel;
+      const labelSpan = btn.querySelector(".map-tab-label");
+      if (labelSpan) labelSpan.textContent = tabTxt;
+      btn.className = isActive
+        ? "map-loc-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white shadow-sm flex items-center gap-2 transition"
+        : "map-loc-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 flex items-center gap-2 transition";
+    });
+
+    const iframe = document.getElementById("gmaps-iframe");
+    if (iframe && (forceIframeUpdate || lastLoadedMapKey !== currentMapKey)) {
+      iframe.src = loc.embedUrl;
+      lastLoadedMapKey = currentMapKey;
+    }
+
+    const badgeEl = document.getElementById("map-proximity-badge");
+    if (badgeEl) badgeEl.textContent = txt.badge;
+
+    const originEl = document.getElementById("map-origin-display");
+    if (originEl) originEl.textContent = txt.originDisplay;
+
+    const subEl = document.getElementById("map-loc-subtitle");
+    if (subEl) subEl.textContent = txt.subtitle;
+
+    const openLink = document.getElementById("map-open-external");
+    if (openLink) openLink.href = loc.openUrl;
+
+    const shortcutsEl = document.getElementById("map-shortcuts-list");
+    if (shortcutsEl) {
+      shortcutsEl.innerHTML = txt.shortcuts.map(s => `
+        <button type="button" onclick="openGoogleMapsRoute('${s.dest.replace(/'/g, "\\'")}', 'transit')"
+                class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-brand-50 border border-slate-200/90 hover:border-brand-300 transition flex items-center justify-between gap-2 group">
+          <span class="text-xs font-bold text-slate-800 group-hover:text-brand-700 truncate">${s.label}</span>
+          <span class="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-2 py-0.5 rounded-lg shrink-0">
+            ${s.tag}
+            <i data-lucide="external-link" class="w-3 h-3"></i>
+          </span>
+        </button>
+      `).join("");
+    }
+  }
+
   function setupListeners() {
     document.querySelectorAll(".filter-sector-btn").forEach(btn => {
       btn.addEventListener("click", () => {
@@ -1501,9 +1698,22 @@
         btn.classList.remove("text-slate-600");
         currentSector = btn.getAttribute("data-sector");
         renderHomeListings();
+        if (currentSector === "bron" || currentSector === "saint-priest") {
+          selectMapLocation(currentSector);
+        } else {
+          selectMapLocation("bron");
+        }
         lucide.createIcons();
       });
     });
+
+    const routeForm = document.getElementById("map-route-form");
+    if (routeForm) {
+      routeForm.addEventListener("submit", e => {
+        e.preventDefault();
+        openGoogleMapsRoute();
+      });
+    }
 
     const mobBtn = document.getElementById("mobile-menu-btn");
     const mobMenu = document.getElementById("mobile-menu");
@@ -1583,6 +1793,9 @@
   window.setGalleryPhoto = setGalleryPhoto;
   window.stepGalleryPhoto = stepGalleryPhoto;
   window.switchGalleryTab = switchGalleryTab;
+  window.selectMapLocation = selectMapLocation;
+  window.selectTravelMode = selectTravelMode;
+  window.openGoogleMapsRoute = openGoogleMapsRoute;
 
   window.addEventListener("DOMContentLoaded", () => {
     injectSharedOverlays();

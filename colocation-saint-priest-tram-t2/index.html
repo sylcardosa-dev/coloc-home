@@ -223,6 +223,46 @@
           </ul>
         </div>
 
+        <!-- Carte Google Maps & Calcul d'itinéraire -->
+        <div id="map-widget-root" data-map-default="saint-priest" class="bg-white rounded-3xl p-5 sm:p-6 border border-slate-200/90 shadow-sm space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-xs font-extrabold text-brand-600 uppercase tracking-wider" data-i18n="map_eyebrow">Localisation &amp; Temps de trajet</h2>
+              <p id="map-proximity-badge" class="text-sm font-extrabold text-slate-900 mt-0.5">À 100 m du Tram T2 (Saint-Priest Hôtel de Ville)</p>
+            </div>
+            <a id="map-open-external" href="https://www.google.com/maps/search/?api=1&amp;query=Place%20Moli%C3%A8re,%2069800%20Saint-Priest,%20France" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 hover:underline">
+              <span data-i18n="map_open_gmaps">Ouvrir dans Google Maps</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+
+          <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 h-72 sm:h-80">
+            <iframe id="gmaps-iframe" title="Carte Google Maps Saint-Priest Place Molière Tram T2" src="https://maps.google.com/maps?q=Place%20Moli%C3%A8re,%2069800%20Saint-Priest,%20France&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+
+          <form id="map-route-form" class="space-y-3">
+            <label for="map-dest-input" class="block text-xs font-bold text-slate-700" data-i18n="map_dest_lbl">Votre destination (campus, hôpital, travail...)</label>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input id="map-dest-input" type="text" placeholder="Ex : Campus Lyon 2 Bron, Part-Dieu, Bellecour..." data-i18n-placeholder="map_dest_ph" class="flex-grow text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500 focus:bg-white" />
+              <button type="submit" class="px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs transition flex items-center justify-center gap-1.5 shrink-0">
+                <i data-lucide="navigation" class="w-4 h-4"></i>
+                <span data-i18n="map_calc_btn">Calculer le trajet sur Google Maps</span>
+              </button>
+            </div>
+            <div class="grid grid-cols-4 gap-1.5">
+              <button type="button" data-mode="transit" onclick="selectTravelMode('transit')" class="map-mode-btn flex-1 py-2 px-2 rounded-xl text-xs font-bold bg-brand-600 text-white shadow-sm flex items-center justify-center gap-1 transition"><i data-lucide="train-front" class="w-3.5 h-3.5"></i><span data-i18n="map_mode_transit">TCL</span></button>
+              <button type="button" data-mode="walking" onclick="selectTravelMode('walking')" class="map-mode-btn flex-1 py-2 px-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1 transition"><i data-lucide="footprints" class="w-3.5 h-3.5"></i><span data-i18n="map_mode_walk">À pied</span></button>
+              <button type="button" data-mode="bicycling" onclick="selectTravelMode('bicycling')" class="map-mode-btn flex-1 py-2 px-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1 transition"><i data-lucide="bike" class="w-3.5 h-3.5"></i><span data-i18n="map_mode_bike">Vélo</span></button>
+              <button type="button" data-mode="driving" onclick="selectTravelMode('driving')" class="map-mode-btn flex-1 py-2 px-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1 transition"><i data-lucide="car" class="w-3.5 h-3.5"></i><span data-i18n="map_mode_car">Voiture</span></button>
+            </div>
+          </form>
+
+          <div class="space-y-1.5 pt-2 border-t border-slate-100">
+            <span class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400" data-i18n="map_shortcuts_lbl">Trajets fréquents en 1 clic (Google Maps TCL)</span>
+            <div id="map-shortcuts-list" class="space-y-1.5"></div>
+          </div>
+        </div>
+
         <div>
           <h2 class="text-xs font-extrabold text-slate-400 uppercase tracking-wider mb-3" data-i18n="sec_amenities">Équipements &amp; points forts</h2>
           <div id="apt-amenities" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">

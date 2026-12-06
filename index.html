@@ -119,6 +119,7 @@
 
         <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-slate-600">
           <a href="#logements" class="hover:text-brand-600 transition-colors" data-i18n="nav_listings">Nos Colocations</a>
+          <a href="#localisation" class="hover:text-brand-600 transition-colors" data-i18n="nav_map">Carte &amp; Transports</a>
           <a href="#accompagnement" class="hover:text-brand-600 transition-colors" data-i18n="nav_accompagnement">Accompagnement</a>
           <a href="#parents" class="hover:text-brand-600 transition-colors" data-i18n="nav_parents">Parents &amp; Garants</a>
           <a href="#faq" class="hover:text-brand-600 transition-colors" data-i18n="nav_faq">FAQ</a>
@@ -157,6 +158,7 @@
     <!-- Menu mobile -->
     <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-6 space-y-2">
       <a href="#logements" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_listings">Nos Colocations</a>
+      <a href="#localisation" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_map">Carte &amp; Transports</a>
       <a href="#accompagnement" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_accompagnement">Accompagnement</a>
       <a href="#parents" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_parents">Parents &amp; Garants</a>
       <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-xl font-semibold text-slate-700 hover:bg-slate-50" data-i18n="nav_faq">FAQ</a>
@@ -269,6 +271,125 @@
           <a href="/colocation-bron-mermoz-pinel-appart-20" class="font-extrabold text-lg text-slate-900 hover:text-brand-600 block">Colocation Bron Mermoz-Pinel — Appart 20 (Liste d'attente)</a>
           <p class="text-xs text-slate-600">75 m² • 3 colocataires max • Au pied du Métro D Mermoz-Pinel &amp; Tram T6 • 460 € CC • DPE D.</p>
         </article>
+      </div>
+    </section>
+
+    <!-- Section Carte Google Maps & Calcul d'itinéraire (par défaut : Bron Mermoz-Pinel) -->
+    <section id="localisation" class="py-16 md:py-20 bg-white border-t border-b border-slate-200/80">
+      <div id="map-widget-root" data-map-default="bron" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold text-brand-600 uppercase tracking-widest" data-i18n="map_eyebrow">Localisation &amp; Temps de trajet</span>
+            <h2 class="text-3xl font-extrabold text-slate-900 mt-1" data-i18n="map_title">À 100 mètres du Métro D et du Tramway</h2>
+            <p class="text-slate-500 text-sm mt-1.5" data-i18n="map_sub">Visualisez immédiatement la proximité des transports et calculez votre itinéraire réel vers votre campus ou lieu de travail.</p>
+          </div>
+
+          <!-- Onglets Bron (par défaut) / Saint-Priest -->
+          <div class="inline-flex flex-wrap items-center gap-2 bg-slate-100 p-1.5 rounded-2xl border border-slate-200/80 self-start lg:self-auto">
+            <button type="button" data-map-loc="bron" onclick="selectMapLocation('bron')" class="map-loc-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-brand-600 text-white shadow-sm flex items-center gap-2 transition">
+              <i data-lucide="train-front" class="w-4 h-4"></i>
+              <span class="map-tab-label">Bron — Métro D &amp; Tram T6</span>
+            </button>
+            <button type="button" data-map-loc="saint-priest" onclick="selectMapLocation('saint-priest')" class="map-loc-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:bg-slate-100 flex items-center gap-2 transition">
+              <i data-lucide="tram-front" class="w-4 h-4"></i>
+              <span class="map-tab-label">Saint-Priest — Tram T2</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+          <!-- Colonne gauche : Carte Google Maps intégrée -->
+          <div class="lg:col-span-7 flex flex-col">
+            <div class="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg shadow-slate-900/5 bg-slate-100 flex-grow min-h-[360px] sm:min-h-[430px]">
+              <iframe
+                id="gmaps-iframe"
+                title="Carte Google Maps Coloc & Home — Bron Mermoz-Pinel Métro D & Tram T6"
+                src="https://maps.google.com/maps?q=M%C3%A9tro%20Mermoz-Pinel,%2069500%20Bron,%20France&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                class="w-full h-full min-h-[360px] sm:min-h-[430px] border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+              <div class="absolute top-3.5 left-3.5 right-3.5 sm:right-auto pointer-events-none">
+                <span class="inline-flex items-center gap-2 bg-slate-900/90 backdrop-blur text-white text-xs font-bold px-3.5 py-2 rounded-2xl shadow-lg">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+                  <span id="map-proximity-badge">À 100 m du Métro D (Mermoz-Pinel) &amp; Tram T6</span>
+                </span>
+              </div>
+              <a id="map-open-external" href="https://www.google.com/maps/search/?api=1&amp;query=M%C3%A9tro%20Mermoz-Pinel,%2069500%20Bron,%20France" target="_blank" rel="noopener noreferrer" class="absolute bottom-3.5 right-3.5 inline-flex items-center gap-1.5 bg-white/95 hover:bg-white text-slate-800 text-xs font-bold px-3.5 py-2 rounded-xl shadow-md border border-slate-200 transition">
+                <span data-i18n="map_open_gmaps">Ouvrir dans Google Maps</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 text-brand-600"></i>
+              </a>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-2.5 flex items-center gap-1.5">
+              <i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+              <span data-i18n="map_privacy_note">La carte est centrée sur l'arrêt à 100 m (l'adresse exacte est communiquée lors de la prise de visite).</span>
+            </p>
+          </div>
+
+          <!-- Colonne droite : Calculateur d'itinéraire -->
+          <div class="lg:col-span-5 bg-slate-50 rounded-3xl p-6 border border-slate-200/90 flex flex-col justify-between space-y-5">
+            <div class="space-y-4">
+              <div>
+                <h3 class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
+                  <i data-lucide="route" class="w-5 h-5 text-brand-600"></i>
+                  <span data-i18n="map_calc_title">Calculer votre itinéraire</span>
+                </h3>
+                <p id="map-loc-subtitle" class="text-xs text-slate-500 mt-1 leading-relaxed">
+                  Au pied de la station Mermoz-Pinel (Métro D direct vers Bellecour / Grange Blanche, Tram T6 et Bus C15 Express).
+                </p>
+              </div>
+
+              <form id="map-route-form" class="space-y-3">
+                <div class="bg-white rounded-2xl p-3 border border-slate-200">
+                  <span class="block text-[10px] font-extrabold uppercase tracking-wider text-slate-400" data-i18n="map_origin_lbl">Départ depuis la colocation</span>
+                  <div class="text-xs font-bold text-slate-800 mt-0.5 flex items-center gap-1.5">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-600 shrink-0"></i>
+                    <span id="map-origin-display">Bron — Mermoz-Pinel (Apparts 34 &amp; 20)</span>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="map-dest-input" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="map_dest_lbl">Votre destination (campus, hôpital, travail...)</label>
+                  <input id="map-dest-input" type="text" placeholder="Ex : Campus Lyon 2 Bron, Part-Dieu, Bellecour..." data-i18n-placeholder="map_dest_ph" class="w-full text-sm px-3.5 py-2.5 bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                </div>
+
+                <!-- Mode de transport -->
+                <div class="grid grid-cols-4 gap-1.5">
+                  <button type="button" data-mode="transit" onclick="selectTravelMode('transit')" class="map-mode-btn flex-1 py-2 px-2.5 rounded-xl text-xs font-bold bg-brand-600 text-white shadow-sm flex items-center justify-center gap-1.5 transition">
+                    <i data-lucide="train-front" class="w-3.5 h-3.5"></i>
+                    <span data-i18n="map_mode_transit">TCL</span>
+                  </button>
+                  <button type="button" data-mode="walking" onclick="selectTravelMode('walking')" class="map-mode-btn flex-1 py-2 px-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1.5 transition">
+                    <i data-lucide="footprints" class="w-3.5 h-3.5"></i>
+                    <span data-i18n="map_mode_walk">À pied</span>
+                  </button>
+                  <button type="button" data-mode="bicycling" onclick="selectTravelMode('bicycling')" class="map-mode-btn flex-1 py-2 px-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1.5 transition">
+                    <i data-lucide="bike" class="w-3.5 h-3.5"></i>
+                    <span data-i18n="map_mode_bike">Vélo</span>
+                  </button>
+                  <button type="button" data-mode="driving" onclick="selectTravelMode('driving')" class="map-mode-btn flex-1 py-2 px-2.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 flex items-center justify-center gap-1.5 transition">
+                    <i data-lucide="car" class="w-3.5 h-3.5"></i>
+                    <span data-i18n="map_mode_car">Voiture</span>
+                  </button>
+                </div>
+
+                <button type="submit" class="w-full py-3 px-4 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs shadow-md shadow-brand-600/20 transition flex items-center justify-center gap-2">
+                  <i data-lucide="navigation" class="w-4 h-4"></i>
+                  <span data-i18n="map_calc_btn">Calculer le trajet sur Google Maps</span>
+                </button>
+              </form>
+            </div>
+
+            <!-- Trajets fréquents en 1 clic -->
+            <div class="pt-4 border-t border-slate-200/80 space-y-2">
+              <span class="block text-[11px] font-extrabold uppercase tracking-wider text-slate-400" data-i18n="map_shortcuts_lbl">Trajets fréquents en 1 clic (Google Maps TCL)</span>
+              <div id="map-shortcuts-list" class="space-y-1.5">
+                <!-- Rempli dynamiquement selon Bron / Saint-Priest -->
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
