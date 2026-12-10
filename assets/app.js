@@ -346,10 +346,10 @@
           originDisplay: "Bron — Mermoz-Pinel (Apparts 34 & 20)",
           subtitle: "Au pied de la station Mermoz-Pinel (Métro D direct vers Bellecour / Grange Blanche, Tram T6 et Bus C15 Express).",
           shortcuts: [
-            { label: "Université Lyon 1 — La Doua", tag: "Tram T6 direct", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
+            { label: "Université Lyon I — Claude Bernard (Campus de la Doua)", tag: "Tram T6 direct", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
             { label: "Campus Lyon II — Porte des Alpes", tag: "Bus C15 / Tram", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
             { label: "Grange Blanche (Médecine / Hôpitaux Est)", tag: "Métro D • 2 arrêts", dest: "Grange Blanche, Lyon" },
-            { label: "Université Lyon III — Manufacture", tag: "Métro D direct", dest: "Université Jean Moulin Lyon 3 Manufacture des Tabacs, Lyon" },
+            { label: "Université Lyon III — Manufacture des Tabacs", tag: "Métro D direct", dest: "Université Jean Moulin Lyon 3 Manufacture des Tabacs, Lyon" },
             { label: "Place Bellecour (Centre de Lyon)", tag: "Métro D direct", dest: "Place Bellecour, Lyon" },
             { label: "Gare Lyon Part-Dieu", tag: "Transports TCL", dest: "Gare de Lyon Part-Dieu, Lyon" }
           ]
@@ -360,10 +360,10 @@
           originDisplay: "Bron — Mermoz-Pinel (Flats 34 & 20)",
           subtitle: "Steps from Mermoz-Pinel station (direct Metro D to Bellecour / Grange Blanche, Tram T6 & Bus C15 Express).",
           shortcuts: [
-            { label: "Lyon 1 University — La Doua", tag: "Direct Tram T6", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
+            { label: "Lyon I University — Claude Bernard (La Doua Campus)", tag: "Direct Tram T6", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
             { label: "Lyon II Campus — Porte des Alpes", tag: "Bus C15 / Tram", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
             { label: "Grange Blanche (Medical / East Hospitals)", tag: "Metro D • 2 stops", dest: "Grange Blanche, Lyon" },
-            { label: "Lyon III University — Manufacture", tag: "Direct Metro D", dest: "Université Jean Moulin Lyon 3 Manufacture des Tabacs, Lyon" },
+            { label: "Lyon III University — Manufacture des Tabacs", tag: "Direct Metro D", dest: "Université Jean Moulin Lyon 3 Manufacture des Tabacs, Lyon" },
             { label: "Place Bellecour (Lyon City Center)", tag: "Direct Metro D", dest: "Place Bellecour, Lyon" },
             { label: "Lyon Part-Dieu Train Station", tag: "TCL Transit", dest: "Gare de Lyon Part-Dieu, Lyon" }
           ]
@@ -384,7 +384,7 @@
             { label: "Parc Technologique Bron – St-Priest", tag: "Tram T2 • 10 min", dest: "Parc Technologique de Lyon, Saint-Priest" },
             { label: "Campus Lyon II — Porte des Alpes", tag: "Tram T2 • 15 min", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
             { label: "Grange Blanche (Médecine / Hôpitaux)", tag: "Tram T2 • 20 min", dest: "Grange Blanche, Lyon" },
-            { label: "Université Lyon 1 — La Doua", tag: "Tram T2 + T6", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
+            { label: "Université Lyon I — Claude Bernard (Campus de la Doua)", tag: "Tram T2 + T6", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
             { label: "Gare Lyon Perrache", tag: "Tram T2 direct • 40 min", dest: "Gare de Lyon Perrache, Lyon" },
             { label: "Place Bellecour (Centre de Lyon)", tag: "Transports TCL", dest: "Place Bellecour, Lyon" }
           ]
@@ -398,7 +398,7 @@
             { label: "Bron – St-Priest Technology Park", tag: "Tram T2 • 10 min", dest: "Parc Technologique de Lyon, Saint-Priest" },
             { label: "Lyon II Campus — Porte des Alpes", tag: "Tram T2 • 15 min", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
             { label: "Grange Blanche (Medical / Hospitals)", tag: "Tram T2 • 20 min", dest: "Grange Blanche, Lyon" },
-            { label: "Lyon 1 University — La Doua", tag: "Tram T2 + T6", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
+            { label: "Lyon I University — Claude Bernard (La Doua Campus)", tag: "Tram T2 + T6", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
             { label: "Lyon Perrache Train Station", tag: "Direct Tram T2 • 40 min", dest: "Gare de Lyon Perrache, Lyon" },
             { label: "Place Bellecour (Lyon City Center)", tag: "TCL Transit", dest: "Place Bellecour, Lyon" }
           ]
@@ -473,7 +473,7 @@
       faq1_q: "Comment fonctionne le bail individuel ? Y a-t-il une durée minimum de 12 mois ?",
       faq1_a: "Chaque colocataire signe son propre bail meublé pour sa chambre et l'accès aux espaces communs. Il n'y a <strong>aucune clause de solidarité</strong> et <strong>aucune durée minimale imposée de 12 mois</strong> : vous pouvez partir quand vous le souhaitez en respectant le préavis légal meublé d'<strong>1 mois</strong>.",
       faq2_q: "Quelles garanties sont acceptées ? Les logements sont-ils éligibles aux APL ?",
-      faq2_a: "Nous acceptons les <strong>garants physiques</strong> (parents ou proche) ainsi que les organismes certifiés <strong>GarantMe</strong> et <strong>SmartGarant</strong> (très pratiques pour les étudiantes internationales ou sans garant en France). <em>À noter de façon transparente : la garantie Visale n'est pas proposée.</em> Toutes nos chambres sont <strong>éligibles aux APL / CAF</strong> et louées avec <strong>0 € de frais d'agence</strong>.",
+      faq2_a: "Nous acceptons les <strong>garants physiques</strong> (parents ou proche) ainsi que les organismes certifiés <strong>GarantMe</strong> et <strong>SmartGarant</strong> (très pratiques pour les étudiantes internationales ou sans garant en France). <em>À noter de façon transparente : la garantie Visale n'est pas proposée.</em> Toutes nos chambres sont <strong>éligibles aux APL / CAF</strong> et louées avec <strong><span class=\"whitespace-nowrap\">0&nbsp;€</span> de frais d'agence</strong>.",
       faq3_q: "Que comprennent les 460 € charges comprises ? Et pour Internet ?",
       faq3_a: "Les 460 €/mois incluent votre loyer ainsi que les charges essentielles : <strong>chauffage, eau et électricité</strong> (plus le gaz à Bron — détail Bron : 400 € + 60 € de charges). Pour garder un loyer accessible, l'abonnement fibre/box est géré et partagé librement entre les 3 colocataires (quelques euros par mois chacune).",
       faq4_q: "Puis-je rencontrer les colocataires déjà présentes avant de m'engager ?",
@@ -491,7 +491,8 @@
       docs_title: "Pièces utiles pour l'étude du dossier",
       doc_1: "Pièce d'identité en cours de validité",
       doc_2: "Justificatif de situation (carte étudiante / certificat de scolarité, contrat de travail ou convention de stage)",
-      doc_3: "Garant : <strong>garant physique</strong> (pièce d'identité + 3 derniers bulletins de salaire + avis d'imposition) ou attestation <strong>GarantMe</strong> / <strong>SmartGarant</strong>",
+      doc_3: "3 derniers bulletins de salaire et dernier avis d'imposition (selon votre situation)",
+      doc_4: "Garant : <strong>garant physique</strong> (pièce d'identité + justificatif de domicile de moins de 3 mois + 3 derniers bulletins de salaire + dernier avis d'imposition) ou attestation <strong>GarantMe</strong> / <strong>SmartGarant</strong>",
       success_title: "Votre demande a bien été transmise !",
       success_default: "Merci pour votre message. Nous étudions votre demande et revenons vers vous rapidement.",
       success_another: "Envoyer une autre demande",
@@ -714,7 +715,8 @@
       docs_title: "Documents helpful for reviewing your file",
       doc_1: "Valid ID card or passport",
       doc_2: "Proof of status (student ID / enrollment letter, employment contract, or internship agreement)",
-      doc_3: "Guarantor: <strong>personal guarantor</strong> (ID + last 3 payslips + tax notice) or <strong>GarantMe</strong> / <strong>SmartGarant</strong> certificate",
+      doc_3: "Last 3 payslips and latest tax notice (depending on your situation)",
+      doc_4: "Guarantor: <strong>personal guarantor</strong> (ID + proof of address under 3 months old + last 3 payslips + latest tax notice) or <strong>GarantMe</strong> / <strong>SmartGarant</strong> certificate",
       success_title: "Your application has been sent!",
       success_default: "Thank you for your message. We are reviewing your request and will get back to you shortly.",
       success_another: "Send another inquiry",
