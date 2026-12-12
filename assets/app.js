@@ -52,13 +52,13 @@
           deposit: "800 €",
           badge: "1 chambre disponible",
           transportShort: "Au pied du Métro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
-          description: "Chambre meublée à louer au sein d'un appartement lumineux de 75 m² (3 colocataires maximum, 100 % femmes), géré directement par ses propriétaires sans aucun frais d'agence. Vrai salon spacieux et lumineux, espace nuit bien séparé pour le calme de chacune, et rencontre préalable organisée avec les colocataires avant tout engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
+          description: "Chambre meublée à louer en colocation étudiante et jeune active (colocation féminine entre filles, 100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² à Bron Mermoz-Pinel (limite Lyon 8ᵉ), loué de particulier à particulier sans frais d'agence (460 € charges comprises). Idéal étudiante, alternante, stagiaire ou Erasmus : vrai grand salon lumineux, espace nuit bien séparé et rencontre préalable avec les colocataires avant engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
           transports: [
-            "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence",
-            "Bus C15 Express (accès direct Campus Lyon II Bron) & station de covoiturage",
-            "Accès rapide : Lyon II, Lyon III, Fac de Médecine, Écoles d'infirmières, Hôpitaux Est",
-            "Commerces à deux pas : Galeries Lafayette, Intermarché, Auchan",
-            "Proximité immédiate du Parc de Parilly et du Bois des Essarts"
+            "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence (limite Lyon 8ᵉ)",
+            "Tram T6 direct vers l'Université Lyon I — Claude Bernard (Campus de la Doua) & Hôpitaux Est",
+            "Métro D direct : Grange Blanche (Fac de Médecine, IFSI), Lyon III Manufacture des Tabacs, Bellecour",
+            "Bus C15 Express (accès direct Université Lyon II — Porte des Alpes) & station de covoiturage",
+            "Commerces & parcs à deux pas : Galeries Lafayette, Intermarché, Auchan, Parc de Parilly & Bois des Essarts"
           ],
           amenities: [
             "Colocation 100 % femmes (3 max)",
@@ -89,13 +89,13 @@
           deposit: "€800",
           badge: "1 room available",
           transportShort: "Steps from Metro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
-          description: "Furnished bedroom in a bright 75 m² apartment (3 flatmates max, women-only), managed directly by the owners with €0 agency fees. Features a real sunlit living room, well-separated sleeping area for peace and quiet, and a personal meet-and-greet with current flatmates before committing. Bedroom includes a quality single bed, desk, storage, and private lock.",
+          description: "Furnished bedroom for students or young professionals in a women-only shared flat (3 flatmates max, bright 75 m² apartment in Bron Mermoz-Pinel, bordering Lyon 8th), direct from private landlords with no agency fees (€460 utilities included). Ideal for university, internship, or Erasmus stays: real sunlit living room, quiet separated sleeping area, and meet-and-greet before committing. Lockable bedroom with single bed, desk, and storage.",
           transports: [
-            "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep",
-            "Bus C15 Express (direct to Lyon II Bron Campus) & carpool stop",
-            "Quick access to Lyon II, Lyon III, Medical School, Nursing Schools, East Hospitals",
-            "Shops within walking distance: Galeries Lafayette, Intermarché, Auchan",
-            "Right next to Parc de Parilly & Bois des Essarts parks"
+            "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep (bordering Lyon 8th)",
+            "Direct Tram T6 to Lyon I University — Claude Bernard (La Doua Campus) & East Hospitals",
+            "Direct Metro D to Grange Blanche (Medical School, Nursing / IFSI), Lyon III Manufacture des Tabacs & Bellecour",
+            "Bus C15 Express (direct to Lyon II Porte des Alpes Campus) & carpool stop",
+            "Shops & parks nearby: Galeries Lafayette, Intermarché, Auchan, Parc de Parilly & Bois des Essarts"
           ],
           amenities: [
             "Women-only flatshare (3 max)",
@@ -153,13 +153,13 @@
           deposit: "800 € (sans frais d'agence)",
           badge: "2 chambres disponibles",
           transportShort: "Au pied du Tram T2 (Hôtel de Ville) — Parc Tech 10 min, Bron 15 min, Grange Blanche 20 min",
-          description: "Deux chambres meublées disponibles dans un grand appartement T4 de 86 m² avec accès PMR (3 colocataires maximum, 100 % femmes), situé Place Molière au pied du Tram T2 Hôtel de Ville. Très beau salon lumineux, cuisine équipée avec lave-vaisselle, grand cellier, salle de bain, WC séparé et deux balcons (dont un privatif). Espace nuit bien séparé. Chaque chambre ferme à clé et dispose d'un lit double 140 × 190 cm, d'un bureau, d'une table de nuit et d'une commode.",
+          description: "Deux chambres meublées à louer en colocation étudiante et jeune active (colocation féminine entre filles, 100 % femmes, 3 colocataires maximum) dans un grand appartement T4 de 86 m² avec accès PMR, situé Place Molière au pied du Tram T2 Hôtel de Ville à Saint-Priest. Location de particulier à particulier sans frais d'agence (460 € charges comprises), idéale étudiante, alternante, stagiaire ou Erasmus. Très beau salon lumineux, cuisine équipée avec lave-vaisselle, grand cellier, salle de bain, WC séparé et deux balcons (dont un privatif). Chaque chambre ferme à clé avec lit double 140 × 190 cm, bureau, table de nuit et commode.",
           transports: [
-            "Au pied du Tramway T2 (arrêt Hôtel de Ville)",
-            "Parc Technologique de Bron – Saint-Priest à 10 min",
-            "Campus de Bron (Lyon II) à 15 min",
-            "Grange Blanche (Fac de Médecine / Hôpitaux) à 20 min",
-            "Gare de Lyon Perrache en direct en 40 min"
+            "Au pied du Tramway T2 (arrêt Saint-Priest Hôtel de Ville)",
+            "Parc Technologique de Bron – Saint-Priest à 10 min en Tram T2",
+            "Université Lyon II (Campus Porte des Alpes — Bron) à 15 min",
+            "Grange Blanche (Fac de Médecine, IFSI, Hôpitaux Est) à 20 min • Correspondance Tram T6 vers Lyon I La Doua",
+            "Gare de Lyon Perrache en direct (40 min) & accès rapide Lyon 8ᵉ / Bellecour"
           ],
           amenities: [
             "Grand appartement 86 m² • Accès PMR",
@@ -190,13 +190,13 @@
           deposit: "€800 (€0 agency fees)",
           badge: "2 rooms available",
           transportShort: "Right by Tram T2 (Hôtel de Ville) — Tech Park 10 min, Bron 15 min, Grange Blanche 20 min",
-          description: "Two furnished rooms available in a spacious 86 m² accessible (PMR) 3-bedroom apartment (3 flatmates max, women-only), on Place Molière right at the foot of Tram T2 Hôtel de Ville. Real bright living room, equipped kitchen with dishwasher, large pantry, bathroom, separate WC, and two balconies (including one private). Quiet separated sleeping quarters. Each lockable bedroom features a 140 × 190 cm double bed, desk, nightstand, and chest of drawers.",
+          description: "Two furnished rooms for students or young professionals in a women-only shared flat (3 flatmates max, spacious 86 m² step-free PMR apartment) on Place Molière right by Tram T2 Hôtel de Ville in Saint-Priest. Direct from private landlords with no agency fees (€460 utilities included), ideal for university, internship, or Erasmus stays. Bright living room, equipped kitchen with dishwasher, large pantry, bathroom, separate WC, and two balconies (including one private). Each lockable bedroom includes a 140 × 190 cm double bed, desk, nightstand, and dresser.",
           transports: [
-            "Right at the foot of Tram T2 (Hôtel de Ville stop)",
-            "Bron – Saint-Priest Technology Park in 10 min",
-            "Lyon II Bron Campus in 15 min",
-            "Grange Blanche (Medical Faculty / Hospitals) in 20 min",
-            "Direct to Lyon Perrache train station in 40 min"
+            "Right at the foot of Tram T2 (Saint-Priest Hôtel de Ville stop)",
+            "Bron – Saint-Priest Technology Park in 10 min via Tram T2",
+            "Lyon II University (Porte des Alpes Campus — Bron) in 15 min",
+            "Grange Blanche (Medical Faculty, Nursing / IFSI, East Hospitals) in 20 min • Tram T6 connection to Lyon I La Doua",
+            "Direct to Lyon Perrache train station (40 min) & easy access to Lyon 8th / Bellecour"
           ],
           amenities: [
             "Spacious 86 m² flat • Step-free PMR access",
@@ -258,13 +258,13 @@
           deposit: "800 €",
           badge: "Complet • Liste d'attente",
           transportShort: "Même résidence que l'Appart 34 — Métro D, Tram T6 & Bus C15 Express",
-          description: "Appartement de 75 m² (configuration identique à l'Appart 34, 3 colocataires maximum, 100 % femmes) situé au pied du Métro D Mermoz-Pinel et du Tram T6. Grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit séparé et chambres fermant à clé. Actuellement complet : inscrivez-vous sur liste d'attente pour être prévenue en priorité dès qu'une chambre se libère (ou découvrez l'Appart 34 disponible immédiatement dans la même résidence).",
+          description: "Colocation étudiante et jeune active (colocation féminine entre filles, 100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² (configuration identique à l'Appart 34) à Bron Mermoz-Pinel (limite Lyon 8ᵉ), au pied du Métro D et du Tram T6. Loué de particulier à particulier sans frais d'agence (460 € charges comprises) : grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit séparé et chambres fermant à clé. Actuellement complet : inscrivez-vous sur liste d'attente pour être prévenue en priorité dès qu'une chambre se libère (ou découvrez l'Appart 34 disponible immédiatement dans la même résidence).",
           transports: [
-            "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence",
-            "Bus C15 Express (accès direct Campus Lyon II Bron) & station de covoiturage",
-            "Accès rapide : Lyon II, Lyon III, Fac de Médecine, Écoles d'infirmières, Hôpitaux Est",
-            "Commerces à deux pas : Galeries Lafayette, Intermarché, Auchan",
-            "Parc arboré de la résidence, Parc de Parilly & Bois des Essarts à proximité"
+            "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence (limite Lyon 8ᵉ)",
+            "Tram T6 direct vers l'Université Lyon I — Claude Bernard (Campus de la Doua) & Hôpitaux Est",
+            "Métro D direct : Grange Blanche (Fac de Médecine, IFSI), Lyon III Manufacture des Tabacs, Bellecour",
+            "Bus C15 Express (accès direct Université Lyon II — Porte des Alpes) & station de covoiturage",
+            "Parc arboré de la résidence, Galeries Lafayette, Intermarché, Auchan, Parc de Parilly & Bois des Essarts"
           ],
           amenities: [
             "Colocation 100 % femmes (3 max)",
@@ -295,13 +295,13 @@
           deposit: "€800",
           badge: "Full • Waitlist",
           transportShort: "Same residence as Flat 34 — Metro D, Tram T6 & Bus C15 Express",
-          description: "Bright 75 m² apartment (identical layout to Flat 34, 3 flatmates max, women-only) steps from Metro D Mermoz-Pinel and Tram T6. Large sunlit living room with glass partition, modern equipped kitchen, separated sleeping area, and lockable bedrooms. Currently full: join our priority waitlist to be notified first when a room opens up (or explore Flat 34 available right now in the same building).",
+          description: "Student & young professional women-only flatshare (3 flatmates max, bright 75 m² apartment identical to Flat 34) in Bron Mermoz-Pinel (bordering Lyon 8th), steps from Metro D and Tram T6. Direct from private landlords with no agency fees (€460 utilities included): large sunlit living room with glass partition, modern equipped kitchen, separated sleeping area, and lockable bedrooms. Currently full: join our priority waitlist to be notified first when a room opens up (or explore Flat 34 available right now in the same building).",
           transports: [
-            "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep",
-            "Bus C15 Express (direct to Lyon II Bron Campus) & carpool stop",
-            "Quick access to Lyon II, Lyon III, Medical School, Nursing Schools, East Hospitals",
-            "Shops within walking distance: Galeries Lafayette, Intermarché, Auchan",
-            "Wooded residence park, Parc de Parilly & Bois des Essarts nearby"
+            "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep (bordering Lyon 8th)",
+            "Direct Tram T6 to Lyon I University — Claude Bernard (La Doua Campus) & East Hospitals",
+            "Direct Metro D to Grange Blanche (Medical School, Nursing / IFSI), Lyon III Manufacture des Tabacs & Bellecour",
+            "Bus C15 Express (direct to Lyon II Porte des Alpes Campus) & carpool stop",
+            "Wooded residence park, Galeries Lafayette, Intermarché, Auchan, Parc de Parilly & Bois des Essarts nearby"
           ],
           amenities: [
             "Women-only flatshare (3 max)",
@@ -422,10 +422,10 @@
       nav_quick_q: "Question rapide",
       nav_apply: "Candidater",
       // Home Hero
-      home_title: "Coloc & Home | Colocations meublées 100 % femmes à Lyon — Bron Métro D & Saint-Priest Tram T2",
+      home_title: "Coloc & Home | Colocation étudiante & féminine Lyon — Bron (Métro D) & Saint-Priest (Tram T2)",
       hero_pill: "Colocations à taille humaine (3 max) • Location directe propriétaire",
       hero_title: 'Votre chambre meublée à <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, avec un vrai accompagnement.',
-      hero_subtitle: "Appartements lumineux de <strong>3 colocataires maximum</strong> avec un <strong>vrai salon</strong>, au pied du <strong>Métro D Mermoz-Pinel (Bron)</strong> et du <strong>Tram T2 (Saint-Priest)</strong>. Gestion directe par vos propriétaires (0 € de frais d'agence), rencontre avec les colocataires avant engagement, et <strong>bail individuel sans solidarité ni durée minimum de 12 mois</strong>.",
+      hero_subtitle: "Colocations étudiantes et jeunes actives <strong>100 % femmes (entre filles, 3 max)</strong> avec un <strong>vrai salon</strong>, au pied du <strong>Métro D Mermoz-Pinel &amp; Tram T6 (Bron / limite Lyon 8ᵉ)</strong> et du <strong>Tram T2 (Saint-Priest)</strong>. Location de particulier à particulier <strong>sans frais d'agence</strong> (460&nbsp;€ charges comprises), rencontre avant engagement et <strong>bail individuel sans solidarité ni durée minimum de 12 mois</strong>.",
       hero_cta_apply: "Déposer mon dossier",
       hero_cta_question: "Poser une question rapide",
       filter_all: "Tous les logements (3)",
@@ -475,11 +475,13 @@
       faq2_q: "Quelles garanties sont acceptées ? Les logements sont-ils éligibles aux APL ?",
       faq2_a: "Nous acceptons les <strong>garants physiques</strong> (parents ou proche) ainsi que les organismes certifiés <strong>GarantMe</strong> et <strong>SmartGarant</strong> (très pratiques pour les étudiantes internationales ou sans garant en France). <em>À noter de façon transparente : la garantie Visale n'est pas proposée.</em> Toutes nos chambres sont <strong>éligibles aux APL / CAF</strong> et louées avec <strong><span class=\"whitespace-nowrap\">0&nbsp;€</span> de frais d'agence</strong>.",
       faq3_q: "Que comprennent les 460 € charges comprises ? Et pour Internet ?",
-      faq3_a: "Les 460 €/mois incluent votre loyer ainsi que les charges essentielles : <strong>chauffage, eau et électricité</strong> (plus le gaz à Bron — détail Bron : 400 € + 60 € de charges). Pour garder un loyer accessible, l'abonnement fibre/box est géré et partagé librement entre les 3 colocataires (quelques euros par mois chacune).",
+      faq3_a: "Les 460&nbsp;€/mois incluent votre loyer ainsi que les charges essentielles : <strong>chauffage, eau et électricité</strong>. Pour garder un loyer accessible, l'abonnement fibre/box est géré et partagé librement entre les 3 colocataires (quelques euros par mois chacune).",
       faq4_q: "Puis-je rencontrer les colocataires déjà présentes avant de m'engager ?",
       faq4_a: "<strong>Oui, c'est même au cœur de notre fonctionnement !</strong> Avant toute signature, nous organisons une visite sur place ou un échange en visio avec les colocataires en place pour vous assurer que l'ambiance et le rythme de vie vous correspondent.",
       faq5_q: "Comment transmettre mon dossier ou simplement poser une question ?",
       faq5_a: 'Pour une simple question, cliquez sur <strong>« Poser une question rapide »</strong>. Pour candidater, utilisez le formulaire ci-dessous : nous vous conseillons le service public gratuit <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (pièces vérifiées et filigranées) ou l\'envoi de vos justificatifs par email dès notre premier échange.',
+      faq6_q: "Quels campus et profils (étudiantes, alternantes, stagiaires, Erasmus, jeunes actives) accueillez-vous ?",
+      faq6_a: "Nos <strong>colocations filles / femmes</strong> accueillent des <strong>étudiantes</strong>, <strong>alternantes</strong>, <strong>stagiaires</strong>, <strong>étudiantes internationales (Erasmus)</strong> et <strong>jeunes actives</strong>, aussi bien pour une année universitaire que pour un semestre ou un stage (aucune durée minimale de 12 mois). Nos logements de <strong>Bron (limite Lyon 8ᵉ)</strong> et <strong>Saint-Priest</strong> desservent directement l'<strong>Université Lyon I Claude Bernard (Campus de la Doua, Tram T6)</strong>, <strong>Lyon II Porte des Alpes</strong>, <strong>Lyon III Manufacture des Tabacs</strong>, <strong>Grange Blanche (Fac de Médecine, IFSI, Hôpitaux Est)</strong> et le <strong>Parc Technologique de Saint-Priest</strong>.",
       // Form section
       form_badge: "Candidature & Dossier",
       form_title: "Déposez votre dossier ou demandez une visite",
@@ -545,7 +547,7 @@
       ph_phone: "06 12 34 56 78",
       ph_message: "Bonjour, je m'appelle..., je suis étudiante / salariée à..., je recherche une colocation calme et conviviale à partir du...",
       // Footer
-      footer_desc: "Colocations meublées 100 % femmes (3 colocataires max) à Lyon Métropole : Bron (Métro D Mermoz-Pinel & Tram T6) et Saint-Priest (Tram T2 Hôtel de Ville). Gestion directe par vos propriétaires, 0 € de frais d'agence.",
+      footer_desc: "Colocations étudiantes et jeunes actives (colocations femmes & filles, 3 colocataires max) à Lyon Métropole : Bron (Métro D Mermoz-Pinel & Tram T6, limite Lyon 8ᵉ) et Saint-Priest (Tram T2 Hôtel de Ville). Location meublée de particulier à particulier, sans frais d'agence, 460\u00A0€ charges comprises.",
       footer_apts: "Nos appartements",
       footer_apt34: "Bron Mermoz-Pinel — Appart 34",
       footer_sp: "Saint-Priest — Tram T2",
@@ -631,7 +633,11 @@
       map_calc_btn: "Calculer le trajet sur Google Maps",
       map_shortcuts_lbl: "Trajets fréquents en 1 clic (Google Maps TCL)",
       map_privacy_note: "La carte est centrée sur l'arrêt à 100 m (l'adresse exacte est communiquée lors de la prise de visite).",
-      map_err_dest: "Saisissez une destination ou cliquez sur un trajet rapide ci-dessous."
+      map_err_dest: "Saisissez une destination ou cliquez sur un trajet rapide ci-dessous.",
+      map_campus_title: "Campus, facultés & quartiers accessibles en direct",
+      map_campus_1: '<strong class="text-slate-900 block mb-0.5">Université Lyon I — Claude Bernard (La Doua)</strong> Accès direct en <strong>Tram T6</strong> depuis nos colocations de Bron Mermoz-Pinel (correspondance T2 + T6 depuis Saint-Priest).',
+      map_campus_2: '<strong class="text-slate-900 block mb-0.5">Université Lyon II (Porte des Alpes) &amp; Lyon III (Manufacture des Tabacs)</strong> Bus C15 Express &amp; <strong>Métro D direct</strong> depuis Bron (limite <strong>Lyon 8ᵉ</strong>), ou <strong>Tram T2</strong> en 15 min depuis Saint-Priest.',
+      map_campus_3: '<strong class="text-slate-900 block mb-0.5">Grange Blanche (Médecine, IFSI), Hôpitaux Est &amp; Parc Technologique</strong> À 2 arrêts de <strong>Métro D</strong> depuis Bron ou 10 à 20 min en <strong>Tram T2</strong> depuis Saint-Priest.'
     },
     en: {
       top_badge: "3 rooms available now",
@@ -646,10 +652,10 @@
       nav_quick_q: "Quick question",
       nav_apply: "Apply",
       // Home Hero
-      home_title: "Coloc & Home | Furnished Women-Only Flatshares in Lyon — Bron Metro D & Saint-Priest Tram T2",
+      home_title: "Coloc & Home | Women-Only Student & Young Professional Flatshares in Lyon — Bron Metro D & Saint-Priest Tram T2",
       hero_pill: "Human-scale flatshares (3 max) • Direct from owners",
       hero_title: 'Your furnished room in <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, with personal support.',
-      hero_subtitle: "Bright apartments for <strong>3 flatmates max</strong> with a <strong>real living room</strong>, right by <strong>Metro D Mermoz-Pinel (Bron)</strong> and <strong>Tram T2 (Saint-Priest)</strong>. Managed directly by the owners (€0 agency fees), personal introduction to flatmates before committing, and <strong>individual non-joint lease with no 12-month minimum</strong>.",
+      hero_subtitle: "Furnished <strong>women-only flatshares for students &amp; young professionals (3 max)</strong> with a <strong>real living room</strong>, steps from <strong>Metro D Mermoz-Pinel &amp; Tram T6 (Bron / Lyon 8th)</strong> and <strong>Tram T2 (Saint-Priest)</strong>. Direct private landlord with <strong>no agency fees</strong> (€460 utilities included), meet your flatmates before committing, and <strong>individual non-joint lease with no 12-month minimum</strong>.",
       hero_cta_apply: "Submit my application",
       hero_cta_question: "Ask a quick question",
       filter_all: "All apartments (3)",
@@ -699,11 +705,13 @@
       faq2_q: "Which guarantors are accepted? Are rooms eligible for CAF / APL housing aid?",
       faq2_a: "We accept <strong>personal guarantors</strong> (parents or relative) as well as certified services <strong>GarantMe</strong> and <strong>SmartGarant</strong> (ideal for international students or applicants without a French guarantor). <em>Note for clarity: Visale is not offered.</em> All rooms are <strong>CAF / APL eligible</strong> with <strong>€0 agency fees</strong>.",
       faq3_q: "What is included in the €460 rent? How does Internet work?",
-      faq3_a: "The €460 monthly total includes rent plus essential utilities: <strong>heating, water, and electricity</strong> (plus gas in Bron — Bron breakdown: €400 + €60 charges). To keep rent affordable, high-speed Internet is managed and split freely among the 3 flatmates (just a few euros each per month).",
+      faq3_a: "The €460 monthly total includes rent plus essential utilities: <strong>heating, water, and electricity</strong>. To keep rent affordable, high-speed Internet is managed and split freely among the 3 flatmates (just a few euros each per month).",
       faq4_q: "Can I meet the current flatmates before committing?",
       faq4_a: "<strong>Yes—it's a core part of how we do things!</strong> Before signing anything, we arrange an in-person visit or video call with the current flatmates so you can make sure the vibe and lifestyle are a great match.",
       faq5_q: "How do I send my application or ask a quick question?",
       faq5_a: 'For a quick question, click <strong>“Ask a quick question”</strong>. To apply, fill out the form below: we recommend the free French government service <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (verified, watermarked files), or you can email your documents after our first exchange.',
+      faq6_q: "Which universities and profiles (students, interns, Erasmus, young professionals) are welcome?",
+      faq6_a: "Our <strong>women-only shared flats</strong> welcome <strong>students</strong>, <strong>work-study trainees</strong>, <strong>interns</strong>, <strong>international / Erasmus students</strong>, and <strong>young professionals</strong>—whether for a full academic year, a semester, or a short-term internship (no 12-month minimum). Our <strong>Bron (bordering Lyon 8th)</strong> and <strong>Saint-Priest</strong> apartments connect directly to <strong>Lyon I Claude Bernard (La Doua, Tram T6)</strong>, <strong>Lyon II Porte des Alpes</strong>, <strong>Lyon III Manufacture des Tabacs</strong>, <strong>Grange Blanche (Medical School, Nursing / IFSI, East Hospitals)</strong>, and the <strong>Saint-Priest Technology Park</strong>.",
       // Form section
       form_badge: "Application & File Review",
       form_title: "Submit your application or request a viewing",
@@ -769,7 +777,7 @@
       ph_phone: "+33 6 12 34 56 78",
       ph_message: "Hello, my name is..., I'm a student / young professional at..., and I'm looking for a calm, friendly shared flat starting from...",
       // Footer
-      footer_desc: "Furnished women-only flatshares (3 flatmates max) in Greater Lyon: Bron (Metro D Mermoz-Pinel & Tram T6) and Saint-Priest (Tram T2 Hôtel de Ville). Managed directly by the owners, €0 agency fees.",
+      footer_desc: "Furnished women-only student & young professional flatshares (3 flatmates max) in Greater Lyon: Bron (Metro D Mermoz-Pinel & Tram T6, bordering Lyon 8th) and Saint-Priest (Tram T2 Hôtel de Ville). Direct private landlord, no agency fees, €460 utilities included.",
       footer_apts: "Our apartments",
       footer_apt34: "Bron Mermoz-Pinel — Flat 34",
       footer_sp: "Saint-Priest — Tram T2",
@@ -855,7 +863,11 @@
       map_calc_btn: "Calculate route on Google Maps",
       map_shortcuts_lbl: "Popular commutes in 1 click (Google Maps Transit)",
       map_privacy_note: "Map is centered on the transit stop 100 m away (exact building number shared when scheduling a visit).",
-      map_err_dest: "Please enter a destination or click a quick route below."
+      map_err_dest: "Please enter a destination or click a quick route below.",
+      map_campus_title: "Universities, hospitals & districts with direct transit access",
+      map_campus_1: '<strong class="text-slate-900 block mb-0.5">Lyon I University — Claude Bernard (La Doua)</strong> Direct access via <strong>Tram T6</strong> from Bron Mermoz-Pinel (Tram T2 + T6 connection from Saint-Priest).',
+      map_campus_2: '<strong class="text-slate-900 block mb-0.5">Lyon II (Porte des Alpes) &amp; Lyon III (Manufacture des Tabacs)</strong> Bus C15 Express &amp; <strong>direct Metro D</strong> from Bron (bordering <strong>Lyon 8th</strong>), or <strong>Tram T2</strong> in 15 min from Saint-Priest.',
+      map_campus_3: '<strong class="text-slate-900 block mb-0.5">Grange Blanche (Medical, IFSI Nursing), East Hospitals &amp; Tech Park</strong> 2 stops on <strong>Metro D</strong> from Bron, or 10–20 min on <strong>Tram T2</strong> from Saint-Priest.'
     }
   };
 
