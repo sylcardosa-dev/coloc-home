@@ -52,7 +52,7 @@
           deposit: "800 €",
           badge: "1 chambre disponible",
           transportShort: "Au pied du Métro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
-          description: "Chambre meublée à louer en colocation étudiante et jeune active (colocation féminine entre filles, 100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² à Bron Mermoz-Pinel (limite Lyon 8ᵉ), loué de particulier à particulier sans frais d'agence (460 € charges comprises). Idéal étudiante, alternante, stagiaire ou Erasmus : vrai grand salon lumineux, espace nuit bien séparé et rencontre préalable avec les colocataires avant engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
+          description: "Chambre meublée à louer en colocation étudiante et jeune active (100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² à Bron Mermoz-Pinel (limite Lyon 8ᵉ), loué de particulier à particulier sans frais d'agence (460 € charges comprises). Idéal étudiante, alternante, stagiaire ou Erasmus : vrai grand salon lumineux, espace nuit bien séparé et rencontre préalable avec les colocataires avant engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
           transports: [
             "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence (limite Lyon 8ᵉ)",
             "Tram T6 direct vers l'Université Lyon I — Claude Bernard (Campus de la Doua) & Hôpitaux Est",
@@ -153,7 +153,7 @@
           deposit: "800 € (sans frais d'agence)",
           badge: "2 chambres disponibles",
           transportShort: "Au pied du Tram T2 (Hôtel de Ville) — Parc Tech 10 min, Bron 15 min, Grange Blanche 20 min",
-          description: "Deux chambres meublées à louer en colocation étudiante et jeune active (colocation féminine entre filles, 100 % femmes, 3 colocataires maximum) dans un grand appartement T4 de 86 m² avec accès PMR, situé Place Molière au pied du Tram T2 Hôtel de Ville à Saint-Priest. Location de particulier à particulier sans frais d'agence (460 € charges comprises), idéale étudiante, alternante, stagiaire ou Erasmus. Très beau salon lumineux, cuisine équipée avec lave-vaisselle, grand cellier, salle de bain, WC séparé et deux balcons (dont un privatif). Chaque chambre ferme à clé avec lit double 140 × 190 cm, bureau, table de nuit et commode.",
+          description: "Deux chambres meublées à louer en colocation étudiante et jeune active (100 % femmes, 3 colocataires maximum) dans un grand appartement T4 de 86 m² avec accès PMR, situé Place Molière au pied du Tram T2 Hôtel de Ville à Saint-Priest. Location de particulier à particulier sans frais d'agence (460 € charges comprises), idéale étudiante, alternante, stagiaire ou Erasmus. Très beau salon lumineux, cuisine équipée avec lave-vaisselle, grand cellier, salle de bain, WC séparé et deux balcons (dont un privatif). Chaque chambre ferme à clé avec lit double 140 × 190 cm, bureau, table de nuit et commode.",
           transports: [
             "Au pied du Tramway T2 (arrêt Saint-Priest Hôtel de Ville)",
             "Parc Technologique de Bron – Saint-Priest à 10 min en Tram T2",
@@ -258,7 +258,7 @@
           deposit: "800 €",
           badge: "Complet • Liste d'attente",
           transportShort: "Même résidence que l'Appart 34 — Métro D, Tram T6 & Bus C15 Express",
-          description: "Colocation étudiante et jeune active (colocation féminine entre filles, 100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² (configuration identique à l'Appart 34) à Bron Mermoz-Pinel (limite Lyon 8ᵉ), au pied du Métro D et du Tram T6. Loué de particulier à particulier sans frais d'agence (460 € charges comprises) : grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit séparé et chambres fermant à clé. Actuellement complet : inscrivez-vous sur liste d'attente pour être prévenue en priorité dès qu'une chambre se libère (ou découvrez l'Appart 34 disponible immédiatement dans la même résidence).",
+          description: "Colocation étudiante et jeune active (100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² (configuration identique à l'Appart 34) à Bron Mermoz-Pinel (limite Lyon 8ᵉ), au pied du Métro D et du Tram T6. Loué de particulier à particulier sans frais d'agence (460 € charges comprises) : grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit séparé et chambres fermant à clé. Actuellement complet : inscrivez-vous sur liste d'attente pour être prévenue en priorité dès qu'une chambre se libère (ou découvrez l'Appart 34 disponible immédiatement dans la même résidence).",
           transports: [
             "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence (limite Lyon 8ᵉ)",
             "Tram T6 direct vers l'Université Lyon I — Claude Bernard (Campus de la Doua) & Hôpitaux Est",
@@ -425,7 +425,7 @@
       home_title: "Coloc & Home | Colocation étudiante & féminine Lyon — Bron (Métro D) & Saint-Priest (Tram T2)",
       hero_pill: "Colocations à taille humaine (3 max) • Location directe propriétaire",
       hero_title: 'Votre chambre meublée à <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 via-indigo-600 to-emerald-600">Lyon</span>, avec un vrai accompagnement.',
-      hero_subtitle: "Colocations étudiantes et jeunes actives <strong>100 % femmes (entre filles, 3 max)</strong> avec un <strong>vrai salon</strong>, au pied du <strong>Métro D Mermoz-Pinel &amp; Tram T6 (Bron / limite Lyon 8ᵉ)</strong> et du <strong>Tram T2 (Saint-Priest)</strong>. Location de particulier à particulier <strong>sans frais d'agence</strong> (460&nbsp;€ charges comprises), rencontre avant engagement et <strong>bail individuel sans solidarité ni durée minimum de 12 mois</strong>.",
+      hero_subtitle: "Colocations étudiantes et jeunes actives <strong>100 % femmes (3 colocataires max)</strong> avec un <strong>vrai salon</strong>, au pied du <strong>Métro D Mermoz-Pinel &amp; Tram T6 (Bron / limite Lyon 8ᵉ)</strong> et du <strong>Tram T2 (Saint-Priest)</strong>. Location de particulier à particulier <strong>sans frais d'agence</strong> (460&nbsp;€ charges comprises), rencontre avant engagement et <strong>bail individuel sans solidarité ni durée minimum de 12 mois</strong>.",
       hero_cta_apply: "Déposer mon dossier",
       hero_cta_question: "Poser une question rapide",
       filter_all: "Tous les logements (3)",
@@ -481,7 +481,7 @@
       faq5_q: "Comment transmettre mon dossier ou simplement poser une question ?",
       faq5_a: 'Pour une simple question, cliquez sur <strong>« Poser une question rapide »</strong>. Pour candidater, utilisez le formulaire ci-dessous : nous vous conseillons le service public gratuit <a href="https://www.dossierfacile.logement.gouv.fr/" target="_blank" rel="noopener noreferrer" class="text-brand-600 font-bold underline">DossierFacile.logement.gouv.fr</a> (pièces vérifiées et filigranées) ou l\'envoi de vos justificatifs par email dès notre premier échange.',
       faq6_q: "À qui s'adressent les colocations et quels campus sont facilement accessibles ?",
-      faq6_a: "Nos <strong>colocations filles / femmes</strong> accueillent des <strong>étudiantes</strong>, <strong>alternantes</strong>, <strong>stagiaires</strong>, <strong>étudiantes internationales (Erasmus)</strong> et <strong>jeunes actives</strong>, aussi bien pour une année universitaire que pour un semestre ou un stage (aucune durée minimale de 12 mois). Nos logements de <strong>Bron (limite Lyon 8ᵉ)</strong> et <strong>Saint-Priest</strong> desservent directement l'<strong>Université Lyon I Claude Bernard (Campus de la Doua, Tram T6)</strong>, <strong>Lyon II Porte des Alpes</strong>, <strong>Lyon III Manufacture des Tabacs</strong>, <strong>Grange Blanche (Fac de Médecine, IFSI, Hôpitaux Est)</strong> et le <strong>Parc Technologique de Saint-Priest</strong>.",
+      faq6_a: "Nos <strong>colocations féminines</strong> accueillent des <strong>étudiantes</strong>, <strong>alternantes</strong>, <strong>stagiaires</strong>, <strong>étudiantes internationales (Erasmus)</strong> et <strong>jeunes actives</strong>, aussi bien pour une année universitaire que pour un semestre ou un stage (aucune durée minimale de 12 mois). Nos logements de <strong>Bron (limite Lyon 8ᵉ)</strong> et <strong>Saint-Priest</strong> desservent directement l'<strong>Université Lyon I Claude Bernard (Campus de la Doua, Tram T6)</strong>, <strong>Lyon II Porte des Alpes</strong>, <strong>Lyon III Manufacture des Tabacs</strong>, <strong>Grange Blanche (Fac de Médecine, IFSI, Hôpitaux Est)</strong> et le <strong>Parc Technologique de Saint-Priest</strong>.",
       // Form section
       form_badge: "Candidature & Dossier",
       form_title: "Déposez votre dossier ou demandez une visite",
@@ -547,7 +547,7 @@
       ph_phone: "06 12 34 56 78",
       ph_message: "Bonjour, je m'appelle..., je suis étudiante / salariée à..., je recherche une colocation calme et conviviale à partir du...",
       // Footer
-      footer_desc: "Colocations étudiantes et jeunes actives (colocations femmes & filles, 3 colocataires max) à Lyon Métropole : Bron (Métro D Mermoz-Pinel & Tram T6, limite Lyon 8ᵉ) et Saint-Priest (Tram T2 Hôtel de Ville). Location meublée de particulier à particulier, sans frais d'agence, 460\u00A0€ charges comprises.",
+      footer_desc: "Colocations étudiantes et jeunes actives (100 % femmes, 3 colocataires max) à Lyon Métropole : Bron (Métro D Mermoz-Pinel & Tram T6, limite Lyon 8ᵉ) et Saint-Priest (Tram T2 Hôtel de Ville). Location meublée de particulier à particulier, sans frais d'agence, 460\u00A0€ charges comprises.",
       footer_apts: "Nos appartements",
       footer_apt34: "Bron Mermoz-Pinel — Appart 34",
       footer_sp: "Saint-Priest — Tram T2",
