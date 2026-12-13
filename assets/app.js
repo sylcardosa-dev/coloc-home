@@ -52,7 +52,7 @@
           deposit: "800 €",
           badge: "1 chambre disponible",
           transportShort: "Au pied du Métro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
-          description: "Chambre meublée à louer en colocation étudiante et jeune active (100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² à Bron Mermoz-Pinel (limite Lyon 8ᵉ), loué de particulier à particulier sans frais d'agence (460 € charges comprises). Idéal étudiante, alternante, stagiaire ou Erasmus : vrai grand salon lumineux, espace nuit bien séparé et rencontre préalable avec les colocataires avant engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
+          description: "Chambre meublée à louer en colocation 100 % filles (3 colocataires maximum) dans un appartement lumineux de 75 m² à Bron Mermoz-Pinel (limite Lyon 8ᵉ), loué de particulier à particulier sans frais d'agence (460\u00A0€ charges comprises). Idéal étudiante, alternante, stagiaire ou Erasmus : vrai grand salon lumineux, espace nuit bien séparé et rencontre préalable avec les colocataires avant engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
           transports: [
             "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence (limite Lyon 8ᵉ)",
             "Tram T6 direct vers l'Université Lyon I — Claude Bernard (Campus de la Doua) & Hôpitaux Est",
@@ -153,7 +153,7 @@
           deposit: "800 € (sans frais d'agence)",
           badge: "2 chambres disponibles",
           transportShort: "Au pied du Tram T2 (Hôtel de Ville) — Parc Tech 10 min, Bron 15 min, Grange Blanche 20 min",
-          description: "Deux chambres meublées à louer en colocation étudiante et jeune active (100 % femmes, 3 colocataires maximum) dans un grand appartement T4 de 86 m² avec accès PMR, situé Place Molière au pied du Tram T2 Hôtel de Ville à Saint-Priest. Location de particulier à particulier sans frais d'agence (460 € charges comprises), idéale étudiante, alternante, stagiaire ou Erasmus. Très beau salon lumineux, cuisine équipée avec lave-vaisselle, grand cellier, salle de bain, WC séparé et deux balcons (dont un privatif). Chaque chambre ferme à clé avec lit double 140 × 190 cm, bureau, table de nuit et commode.",
+          description: "Chambre meublée à louer en colocation 100 % féminine (3 colocataires maximum) dans un grand appartement T4 de 86 m² avec accès PMR, situé Place Molière au pied du Tram T2 Hôtel de Ville à Saint-Priest. Location de particulier à particulier sans frais d'agence (460\u00A0€ charges comprises), idéale pour une étudiante, alternante, stagiaire ou Erasmus. Très beau salon lumineux, cuisine équipée avec lave-vaisselle, grand cellier, salle de bain, WC séparé et deux balcons (dont un privatif). Chaque chambre ferme à clé avec lit double 140 × 190 cm, bureau, table de nuit et commode.",
           transports: [
             "Au pied du Tramway T2 (arrêt Saint-Priest Hôtel de Ville)",
             "Parc Technologique de Bron – Saint-Priest à 10 min en Tram T2",
@@ -190,7 +190,7 @@
           deposit: "€800 (€0 agency fees)",
           badge: "2 rooms available",
           transportShort: "Right by Tram T2 (Hôtel de Ville) — Tech Park 10 min, Bron 15 min, Grange Blanche 20 min",
-          description: "Two furnished rooms for students or young professionals in a women-only shared flat (3 flatmates max, spacious 86 m² step-free PMR apartment) on Place Molière right by Tram T2 Hôtel de Ville in Saint-Priest. Direct from private landlords with no agency fees (€460 utilities included), ideal for university, internship, or Erasmus stays. Bright living room, equipped kitchen with dishwasher, large pantry, bathroom, separate WC, and two balconies (including one private). Each lockable bedroom includes a 140 × 190 cm double bed, desk, nightstand, and dresser.",
+          description: "Furnished bedroom for rent in a 100% women-only shared flat (3 flatmates max, spacious 86 m² step-free PMR apartment) on Place Molière right by Tram T2 Hôtel de Ville in Saint-Priest. Direct from private landlords with no agency fees (€460 utilities included), ideal for a student, work-study trainee, intern, or Erasmus stay. Bright living room, equipped kitchen with dishwasher, large pantry, bathroom, separate WC, and two balconies (including one private). Each lockable bedroom includes a 140 × 190 cm double bed, desk, nightstand, and dresser.",
           transports: [
             "Right at the foot of Tram T2 (Saint-Priest Hôtel de Ville stop)",
             "Bron – Saint-Priest Technology Park in 10 min via Tram T2",
