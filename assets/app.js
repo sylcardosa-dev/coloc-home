@@ -573,7 +573,7 @@
       // Dedicated apartment page labels
       back_home: "← Tous les logements",
       tab_photos: "Photos",
-      tab_video: "Visite vidéo (sans son)",
+      tab_video: "Visite vidéo",
       video_note: "Visite vidéo filmée dans l'appartement (sans son). Cliquez sur « Photos » pour revenir à la galerie.",
       sec_about: "Présentation du logement",
       sec_transports: "Transports & accès",
@@ -803,7 +803,7 @@
       // Dedicated apartment page labels
       back_home: "← All apartments",
       tab_photos: "Photos",
-      tab_video: "Video tour (muted)",
+      tab_video: "Video tour",
       video_note: "Video tour filmed inside the apartment (muted). Click “Photos” to return to the gallery.",
       sec_about: "About the apartment",
       sec_transports: "Transit & nearby access",
