@@ -31,15 +31,15 @@
       id: 34,
       slug: "/colocation-bron-mermoz-pinel-appart-34",
       sector: "bron",
-      available: true,
-      availableRooms: 1,
-      formOptionValue: "Bron Mermoz-Pinel — Appartement 34 (1 ch. dispo)",
+      available: false,
+      availableRooms: 0,
+      formOptionValue: "Bron Mermoz-Pinel — Appartement 34 (Liste d'attente)",
       city: "Bron",
       neighborhood: "Mermoz-Pinel",
       totalSize: "75 m²",
       price: 460,
       dpe: { letter: "D", value: { fr: "Classe énergie D", en: "Energy rating D" } },
-      badgeColor: "bg-emerald-600",
+      badgeColor: "bg-slate-700",
       video: "media/appart-34/visite.mp4",
       i18n: {
         fr: {
@@ -50,7 +50,7 @@
           chargesIncluded: "Chauffage, eau, gaz et électricité inclus",
           chargesNote: "Box internet partagée librement entre colocataires",
           deposit: "800 €",
-          badge: "1 chambre disponible",
+          badge: "Complet • Liste d'attente",
           transportShort: "Au pied du Métro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
           description: "Chambre meublée à louer en colocation 100 % filles (3 colocataires maximum) dans un appartement lumineux de 75 m² à Bron Mermoz-Pinel (limite Lyon 8ᵉ), loué de particulier à particulier sans frais d'agence (460\u00A0€ charges comprises). Idéal étudiante, alternante, stagiaire ou Erasmus : vrai grand salon lumineux, espace nuit bien séparé et rencontre préalable avec les colocataires avant engagement. Chambre équipée : lit simple de qualité, bureau, rangements et fermeture à clé.",
           transports: [
@@ -73,6 +73,7 @@
             "DPE Classe D • Garant physique, GarantMe ou SmartGarant"
           ],
           rules: [
+            "Actuellement complet — liste d'attente prioritaire ouverte",
             "Colocation exclusivement féminine (3 colocataires max)",
             "Logement non-fumeur • Animaux non acceptés",
             "Garant physique (parents/proche), GarantMe ou SmartGarant (Visale non proposée)",
@@ -87,7 +88,7 @@
           chargesIncluded: "Heating, water, gas & electricity included",
           chargesNote: "High-speed Internet shared freely among flatmates",
           deposit: "€800",
-          badge: "1 room available",
+          badge: "Full • Waitlist",
           transportShort: "Steps from Metro D (Mermoz-Pinel), Tram T6 & Bus C15 Express",
           description: "Furnished bedroom for students or young professionals in a women-only shared flat (3 flatmates max, bright 75 m² apartment in Bron Mermoz-Pinel, bordering Lyon 8th), direct from private landlords with no agency fees (€460 utilities included). Ideal for university, internship, or Erasmus stays: real sunlit living room, quiet separated sleeping area, and meet-and-greet before committing. Lockable bedroom with single bed, desk, and storage.",
           transports: [
@@ -110,6 +111,7 @@
             "Energy Rating D • Individual guarantor, GarantMe or SmartGarant"
           ],
           rules: [
+            "Currently full — priority waitlist open",
             "Women-only shared flat (3 flatmates maximum)",
             "Non-smoking apartment • No pets",
             "Personal guarantor (parents/relative), GarantMe or SmartGarant (Visale not offered)",
@@ -258,7 +260,7 @@
           deposit: "800 €",
           badge: "Complet • Liste d'attente",
           transportShort: "Même résidence que l'Appart 34 — Métro D, Tram T6 & Bus C15 Express",
-          description: "Colocation étudiante et jeune active (100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² (configuration identique à l'Appart 34) à Bron Mermoz-Pinel (limite Lyon 8ᵉ), au pied du Métro D et du Tram T6. Loué de particulier à particulier sans frais d'agence (460 € charges comprises) : grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit séparé et chambres fermant à clé. Actuellement complet : inscrivez-vous sur liste d'attente pour être prévenue en priorité dès qu'une chambre se libère (ou découvrez l'Appart 34 disponible immédiatement dans la même résidence).",
+          description: "Colocation étudiante et jeune active (100 % femmes, 3 colocataires maximum) dans un appartement lumineux de 75 m² (configuration identique à l'Appart 34) à Bron Mermoz-Pinel (limite Lyon 8ᵉ), au pied du Métro D et du Tram T6. Loué de particulier à particulier sans frais d'agence (460 € charges comprises) : grand salon lumineux avec verrière, cuisine moderne équipée, espace nuit séparé et chambres fermant à clé. Actuellement complet : inscrivez-vous sur liste d'attente pour être prévenue en priorité dès qu'une chambre se libère.",
           transports: [
             "Métro D (Mermoz-Pinel) & Tram T6 au pied de la résidence (limite Lyon 8ᵉ)",
             "Tram T6 direct vers l'Université Lyon I — Claude Bernard (Campus de la Doua) & Hôpitaux Est",
@@ -295,7 +297,7 @@
           deposit: "€800",
           badge: "Full • Waitlist",
           transportShort: "Same residence as Flat 34 — Metro D, Tram T6 & Bus C15 Express",
-          description: "Student & young professional women-only flatshare (3 flatmates max, bright 75 m² apartment identical to Flat 34) in Bron Mermoz-Pinel (bordering Lyon 8th), steps from Metro D and Tram T6. Direct from private landlords with no agency fees (€460 utilities included): large sunlit living room with glass partition, modern equipped kitchen, separated sleeping area, and lockable bedrooms. Currently full: join our priority waitlist to be notified first when a room opens up (or explore Flat 34 available right now in the same building).",
+          description: "Student & young professional women-only flatshare (3 flatmates max, bright 75 m² apartment identical to Flat 34) in Bron Mermoz-Pinel (bordering Lyon 8th), steps from Metro D and Tram T6. Direct from private landlords with no agency fees (€460 utilities included): large sunlit living room with glass partition, modern equipped kitchen, separated sleeping area, and lockable bedrooms. Currently full: join our priority waitlist to be notified first when a room opens up.",
           transports: [
             "Metro D (Mermoz-Pinel) & Tram T6 right at the doorstep (bordering Lyon 8th)",
             "Direct Tram T6 to Lyon I University — Claude Bernard (La Doua Campus) & East Hospitals",
@@ -410,7 +412,7 @@
   const I18N = {
     fr: {
       // Global nav & header
-      top_badge: "3 chambres disponibles",
+      top_badge: "2 chambres disponibles",
       top_text: "Colocations 100 % femmes à Bron (Métro D) et Saint-Priest (Tram T2) — Location directe propriétaire, 0 € frais d'agence.",
       logo_sub: "Lyon • Métro D, Tram T2 & T6",
       nav_listings: "Colocations",
@@ -499,7 +501,7 @@
       success_default: "Merci pour votre message. Nous étudions votre demande et revenons vers vous rapidement.",
       success_another: "Envoyer une autre demande",
       lbl_apartment: "Logement souhaité *",
-      opt_apt34: "Bron Mermoz-Pinel — Appart 34 (1 ch. dispo)",
+      opt_apt34: "Bron Mermoz-Pinel — Appart 34 (Liste d'attente)",
       opt_sp: "Saint-Priest — Tram T2 Hôtel de Ville (2 ch. dispo)",
       opt_apt20: "Bron Mermoz-Pinel — Appart 20 (Liste d'attente)",
       opt_any: "Indifférent (Bron ou Saint-Priest)",
@@ -640,7 +642,7 @@
       map_campus_3: '<strong class="text-slate-900 block mb-0.5">Grange Blanche (Médecine, IFSI), Hôpitaux Est &amp; Parc Technologique</strong> À 2 arrêts de <strong>Métro D</strong> depuis Bron ou 10 à 20 min en <strong>Tram T2</strong> depuis Saint-Priest.'
     },
     en: {
-      top_badge: "3 rooms available now",
+      top_badge: "2 rooms available now",
       top_text: "Women-only flatshares in Bron (Metro D) & Saint-Priest (Tram T2) — Direct from owners, €0 agency fees.",
       logo_sub: "Lyon • Metro D, Tram T2 & T6",
       nav_listings: "Flatshares",
@@ -729,7 +731,7 @@
       success_default: "Thank you for your message. We are reviewing your request and will get back to you shortly.",
       success_another: "Send another inquiry",
       lbl_apartment: "Preferred apartment *",
-      opt_apt34: "Bron Mermoz-Pinel — Flat 34 (1 room available)",
+      opt_apt34: "Bron Mermoz-Pinel — Flat 34 (Waitlist)",
       opt_sp: "Saint-Priest — Tram T2 Hôtel de Ville (2 rooms available)",
       opt_apt20: "Bron Mermoz-Pinel — Flat 20 (Waitlist)",
       opt_any: "Flexible (Bron or Saint-Priest)",
@@ -979,7 +981,7 @@
                 <label for="qq-apt" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="qq_apt_lbl">Appartement concerné (facultatif)</label>
                 <select id="qq-apt" name="logement" class="w-full text-sm px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-brand-500">
                   <option value="Question générale" data-i18n="opt_any">Indifférent (Bron ou Saint-Priest)</option>
-                  <option value="Bron Mermoz-Pinel — Appartement 34 (1 ch. dispo)" data-i18n="opt_apt34">Bron Mermoz-Pinel — Appart 34 (1 ch. dispo)</option>
+                  <option value="Bron Mermoz-Pinel — Appartement 34 (Liste d'attente)" data-i18n="opt_apt34">Bron Mermoz-Pinel — Appart 34 (Liste d'attente)</option>
                   <option value="Saint-Priest Hôtel de Ville — Place Molière (2 ch. dispo)" data-i18n="opt_sp">Saint-Priest — Tram T2 Hôtel de Ville (2 ch. dispo)</option>
                   <option value="Bron Mermoz-Pinel — Appartement 20 (Liste d'attente)" data-i18n="opt_apt20">Bron Mermoz-Pinel — Appart 20 (Liste d'attente)</option>
                 </select>
