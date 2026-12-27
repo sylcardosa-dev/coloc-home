@@ -385,7 +385,7 @@
           shortcuts: [
             { label: "Parc Technologique Bron – St-Priest", tag: "Tram T2 • 10 min", dest: "Parc Technologique de Lyon, Saint-Priest" },
             { label: "Campus Lyon II — Porte des Alpes", tag: "Tram T2 • 15 min", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
-            { label: "Grange Blanche (Médecine / Hôpitaux)", tag: "Tram T2 • 20 min", dest: "Grange Blanche, Lyon" },
+            { label: "Grange Blanche (Médecine / Hôpitaux)", tag: "Tram T2 • 30 min", dest: "Grange Blanche, Lyon" },
             { label: "Université Lyon I — Claude Bernard (Campus de la Doua)", tag: "Tram T2 + T6", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
             { label: "Gare Lyon Perrache", tag: "Tram T2 direct • 40 min", dest: "Gare de Lyon Perrache, Lyon" },
             { label: "Place Bellecour (Centre de Lyon)", tag: "Transports TCL", dest: "Place Bellecour, Lyon" }
@@ -399,7 +399,7 @@
           shortcuts: [
             { label: "Bron – St-Priest Technology Park", tag: "Tram T2 • 10 min", dest: "Parc Technologique de Lyon, Saint-Priest" },
             { label: "Lyon II Campus — Porte des Alpes", tag: "Tram T2 • 15 min", dest: "Université Lumière Lyon 2 Campus Porte des Alpes, Bron" },
-            { label: "Grange Blanche (Medical / Hospitals)", tag: "Tram T2 • 20 min", dest: "Grange Blanche, Lyon" },
+            { label: "Grange Blanche (Medical / Hospitals)", tag: "Tram T2 • 30 min", dest: "Grange Blanche, Lyon" },
             { label: "Lyon I University — Claude Bernard (La Doua Campus)", tag: "Tram T2 + T6", dest: "Université Claude Bernard Lyon 1 - Campus de la Doua, Villeurbanne" },
             { label: "Lyon Perrache Train Station", tag: "Direct Tram T2 • 40 min", dest: "Gare de Lyon Perrache, Lyon" },
             { label: "Place Bellecour (Lyon City Center)", tag: "TCL Transit", dest: "Place Bellecour, Lyon" }
